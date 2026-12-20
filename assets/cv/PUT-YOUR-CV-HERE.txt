@@ -1,6 +1,0 @@
-Your CV is in this folder as:
-
-    Christan-Christofer-Asaithambi-CV.pdf
-
-Both "Download CV" buttons on the site point to that exact file name.
-To update it, replace the PDF and keep the same name. You can delete this note.
