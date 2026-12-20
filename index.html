@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christan Christofer Asaithambi – Portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for an early-career business operations and analytics candidate looking for roles in Singapore. Visitors see a portrait and a row of real operations results, read case studies in pop-up windows, watch marketing videos and posters in a gallery with a lightbox, and find sections on work approach, why Singapore and interests. Grand, elegant dark charcoal design with oversized light headlines, a short cinematic opening, scroll animations, a moving strip of video work, a soft warm glow and a single orange accent, like a designer's résumé site or personal homepage.">
+<meta name="description" content="Christan Christofer Asaithambi: business operations, business analytics and business development. MSc International Management, University of Leicester. Singapore Work Holiday Pass holder, available to work full-time in Singapore.">
+<meta property="og:title" content="Christan Christofer Asaithambi – Portfolio">
+<meta property="og:description" content="Business operations, analytics and business development. Singapore Work Holiday Pass holder, available full-time. No sponsorship needed.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#151413">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23151413'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23f27a3c'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* ===== DESIGN TOKENS — change colours and fonts here ===== */
+@font-face{font-family:"Space Grotesk";src:url("assets/fonts/space-grotesk-variable.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Inter";src:url("assets/fonts/inter-variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#151413;--panel:#1c1b19;--raise:#262421;--line:#2f2d2a;--ink:#efece6;--soft:#cfcac1;--mute:#a19d95;--acc:#f27a3c;--acc-hi:#ff8e55;--acc-ink:#1b0e06;--r:16px;--max:1240px;--pad:clamp(18px,4.5vw,48px);--disp:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;--body:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html.locked{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{font-family:var(--disp);font-weight:400;letter-spacing:-.03em;line-height:1.05;margin:0}
+p{margin:0 0 1em}a{color:inherit}img,video{display:block;max-width:100%}ul,ol{margin:0;padding:0}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
+section{padding-block:clamp(96px,13vw,180px);border-top:1px solid var(--line)}
+.photo-only{display:none}
+section h2{font-size:clamp(2.5rem,5.4vw,4.9rem);letter-spacing:-.045em;max-width:15ch}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--line);font:500 15px/1 var(--body);text-decoration:none;background:transparent;color:var(--ink);cursor:pointer;transition:background-color .25s,border-color .25s,color .25s}
+.btn:hover{border-color:var(--ink)}.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}.btn.primary:hover{background:var(--acc-hi);border-color:var(--acc-hi)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+::selection{background:var(--acc);color:var(--acc-ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:8px;font:500 13px/1 var(--body);padding:7px 12px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
+.chip.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+/* ===== MOTION (all of it switches off for people who ask their device to reduce motion) ===== */
+.ease{transition-timing-function:cubic-bezier(.16,.8,.2,1)}
+.motion .rv{opacity:0;transform:translateY(36px);transition:opacity 1s cubic-bezier(.16,.8,.2,1),transform 1.15s cubic-bezier(.16,.8,.2,1);transition-delay:var(--dl,0s)}
+.motion .rv.in{opacity:1;transform:none}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .03em .16em;margin:0 -.03em -.16em}
+.w>span{display:inline-block}
+.motion .sh .w>span{transform:translateY(112%);transition:transform 1.15s cubic-bezier(.16,.8,.2,1);transition-delay:calc(var(--i)*.06s)}
+.motion .sh.in .w>span{transform:none}
+.motion .clip{clip-path:inset(9% 9% 9% 9% round 28px);transition:clip-path 1.6s cubic-bezier(.16,.8,.2,1)}
+.motion .clip.in{clip-path:inset(0 0 0 0 round 28px)}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:70;background:var(--acc);transform-origin:left;transform:scaleX(var(--p,0));pointer-events:none}
+.curtain{display:none}
+.motion:not(.seen) .curtain{display:flex;position:fixed;inset:0;z-index:100;align-items:center;justify-content:center;background:#100f0e;animation:cUp 1s cubic-bezier(.76,0,.24,1) 1.15s forwards}
+.c-in{display:flex;flex-direction:column;align-items:flex-start}
+.c-name{font:300 clamp(26px,4vw,46px)/1.1 var(--disp);letter-spacing:-.04em;color:var(--ink);opacity:0;transform:translateY(18px);animation:cName .8s cubic-bezier(.16,.8,.2,1) .1s forwards}
+.c-line{align-self:stretch;height:1px;margin-top:18px;background:var(--acc);transform:scaleX(0);transform-origin:left;animation:cLine .9s cubic-bezier(.65,0,.35,1) .35s forwards}
+@keyframes cUp{to{transform:translateY(-100%)}}
+@keyframes cName{to{opacity:1;transform:none}}
+@keyframes cLine{to{transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>
+/* boot: decide once, before anything paints, whether to animate and whether to play the opening */
+(function(d){try{var calm=matchMedia("(prefers-reduced-motion:reduce)").matches;if(calm)return;d.classList.add("motion");var seen=false;try{seen=!!sessionStorage.getItem("cca-intro");sessionStorage.setItem("cca-intro","1")}catch(e){seen=true}if(seen)d.classList.add("seen");else d.style.setProperty("--intro","1.35s")}catch(e){}})(document.documentElement);
+</script>
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div class="c-in"><span class="c-name">Christan Christofer Asaithambi</span><span class="c-line"></span></div></div>
+<div class="progress" aria-hidden="true"></div>
+
+<!-- ===== NAVIGATION ===== -->
+<style>
+.nav{position:sticky;top:0;z-index:50;background:rgba(21,20,19,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid transparent;transition:border-color .25s,transform .6s cubic-bezier(.16,.8,.2,1)}
+.nav.hide{transform:translateY(-100%)}
+.nav.scrolled{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.brand{font:500 16px/1 var(--disp);letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:2px;list-style:none}
+.links a{position:relative;display:block;padding:10px 12px;font-size:14px;color:var(--mute);text-decoration:none;border-radius:8px;transition:color .2s}
+.links a:hover,.links a[aria-current]{color:var(--ink)}
+.links a[aria-current]::after{content:"";position:absolute;left:50%;bottom:2px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--acc)}
+.menu{display:none}
+@media (max-width:960px){
+ .menu{display:inline-flex;min-height:44px;padding:0 18px}
+ .links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;padding:6px var(--pad) 18px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .links.open{display:flex}
+ .links a{padding:13px 0;font-size:17px}
+ .links a[aria-current]::after{left:-12px;top:50%;bottom:auto;margin:-2px 0 0}
+}
+</style>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#home">Christan Christofer Asaithambi</a>
+    <nav aria-label="Primary">
+      <button class="btn menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+      <ul class="links" id="links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#creative">Creative Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<style>
+.hero{position:relative;overflow:clip;border-top:0;padding-block:clamp(56px,8vw,120px) clamp(72px,9vw,128px)}
+.hero::before{content:"";position:absolute;pointer-events:none;width:min(1200px,130vw);aspect-ratio:1;right:-30%;top:-50%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,122,60,.17),rgba(242,122,60,0));transform:translate3d(0,calc(var(--sy,0)*.32px),0)}
+.spot{position:absolute;left:0;top:0;z-index:0;width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(242,122,60,.11),rgba(242,122,60,0));opacity:0;transform:translate3d(var(--mx,50vw),var(--my,30vh),0);transition:opacity .6s,transform .35s ease-out}
+.hero:hover .spot{opacity:1}
+.hero::after{content:"";position:absolute;pointer-events:none;width:min(800px,110vw);aspect-ratio:1;left:-25%;bottom:-45%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,122,60,.07),rgba(242,122,60,0))}
+.hero>.wrap{position:relative;z-index:1}
+.hello{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:clamp(32px,4.6vw,60px)}
+.has-photo .avatar{display:block;width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.avail{display:inline-flex;align-items:center;gap:10px;margin:0;padding:9px 17px 9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(21,20,19,.5);font-size:14px;color:var(--soft)}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--acc);animation:pulse 2.8s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,122,60,.5)}70%,100%{box-shadow:0 0 0 9px rgba(242,122,60,0)}}
+.hero h1{font-size:clamp(3rem,7.3vw,7.4rem);font-weight:300;line-height:.97;letter-spacing:-.058em;max-width:16ch;margin-bottom:clamp(40px,5vw,64px)}
+.hero-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px clamp(40px,6vw,96px);align-items:end}
+.lede{font-size:clamp(17px,1.4vw,20px);color:var(--soft);max-width:50ch;margin:0}
+.hero-actions{justify-self:end;display:flex;flex-direction:column;align-items:flex-end;gap:22px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ctas .btn{min-height:54px;padding:0 28px;font-size:16px}
+.social{display:flex;flex-wrap:wrap;gap:6px 24px;margin:0;font-size:15px}
+.social a{color:var(--mute);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:5px;transition:color .2s,text-decoration-color .2s}
+.social a:hover{color:var(--ink);text-decoration-color:var(--acc)}
+.rise{animation:rise 1.2s cubic-bezier(.16,.8,.2,1) both;animation-delay:calc(var(--intro,0s) + var(--dl,0s))}.d2{--dl:.5s}.d3{--dl:.65s}
+.motion .hero h1 .w>span{animation:wordUp 1.25s cubic-bezier(.16,.8,.2,1) both;animation-delay:calc(var(--intro,0s) + .12s + var(--i)*.07s)}
+@keyframes wordUp{from{transform:translateY(112%)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+/* results band */
+.proof{display:grid;grid-template-columns:minmax(0,1.7fr) repeat(4,minmax(0,1fr));margin-top:clamp(72px,9vw,128px);border-top:1px solid var(--line)}
+.proof>div{padding:28px 24px 0 0}
+.proof>div+div{padding-left:24px;border-left:1px solid var(--line)}
+.proof dt{font-size:14px;color:var(--mute);margin-bottom:12px}
+.proof dd{margin:0;font:300 clamp(40px,4.6vw,70px)/1 var(--disp);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.proof em{font-style:normal;color:var(--acc)}
+.arr{font-weight:300;color:var(--mute);margin:0 .1em}
+.bars{display:grid;gap:7px;margin-top:18px;max-width:320px}
+.bar{display:grid;grid-template-columns:48px minmax(0,1fr) 28px;align-items:center;gap:10px;font-size:12.5px;color:var(--mute)}
+.bar i{display:block;height:6px;border-radius:6px;background:var(--raise);position:relative;overflow:hidden}
+.bar i::after{content:"";position:absolute;inset:0;width:var(--w);background:#6b655d;border-radius:6px;transform-origin:left;animation:grow 1.4s .5s cubic-bezier(.2,.7,.2,1) both}
+.bar.after i::after{background:var(--acc)}
+.bar b{font-weight:500;color:var(--soft);text-align:right}
+@keyframes grow{from{transform:scaleX(0)}}
+.motion .proof .bar i::after,.motion .card .bar i::after{animation:none;transform:scaleX(0);transition:transform 1.6s cubic-bezier(.2,.7,.2,1) .4s}
+.motion .proof.in .bar i::after,.motion .card.in .bar i::after{transform:none}
+.proof-note{grid-column:1/-1;margin:24px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:1000px){.proof{grid-template-columns:repeat(2,minmax(0,1fr))}.proof>div:first-child{grid-column:1/-1}.proof>div{padding:24px 0 0;border-left:0!important;padding-left:0!important}.proof>div:nth-child(odd):not(:first-child){padding-right:16px}}
+@media (max-width:860px){.hero-row{grid-template-columns:minmax(0,1fr)}.hero-actions{justify-self:start;align-items:flex-start}}
+</style>
+<section id="home" class="hero" aria-labelledby="hero-h">
+  <div class="spot" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hello rise">
+      <!-- PHOTO: save your portrait as assets/img/christan.jpg and it appears here and in About -->
+      <img class="avatar photo-only" src="assets/img/christan-avatar.jpg" alt="" width="92" height="92">
+      <p class="avail"><span class="dot" aria-hidden="true"></span>Singapore | Work Holiday Pass Holder | <span data-avail="Available Immediately">Available from January 2027</span></p>
+    </div>
+    <h1 id="hero-h"><span class="w"><span style="--i:0">Turning</span></span> <span class="w"><span style="--i:1">business</span></span> <span class="w"><span style="--i:2">challenges</span></span> <span class="w"><span style="--i:3">into</span></span> <span class="w"><span style="--i:4">better</span></span> <span class="w"><span style="--i:5">operations</span></span> <span class="w"><span style="--i:6">&amp;</span></span> <span class="w"><span style="--i:7">smarter</span></span> <span class="w"><span style="--i:8">decisions.</span></span></h1>
+    <div class="hero-row">
+      <p class="lede rise d2">I’m Christan, an MSc International Management graduate with UK experience in business operations, team leadership, process improvement, and digital marketing. I’m building my career at the intersection of business and data analytics.</p>
+      <div class="hero-actions rise d3">
+        <div class="ctas">
+          <a class="btn primary" href="#projects">Explore my work</a>
+          <a class="btn" data-cv="hero" href="assets/cv/Christan-Christofer-Asaithambi-CV.pdf" download>Download CV</a>
+        </div>
+        <p class="social">
+          <a href="https://www.linkedin.com/in/christan-christofer-asaithambi-055506255/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/christanofer" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+    </div>
+
+    <dl class="proof" id="proof" aria-label="Results as Shift Manager at Popeyes Louisiana Kitchen">
+      <div>
+        <dt>Food wastage</dt>
+        <dd>7% <span class="arr" aria-hidden="true">→</span><span class="sr">reduced to</span> <em>2%</em></dd>
+        <div class="bars" aria-hidden="true">
+          <div class="bar"><span>Before</span><i style="--w:100%"></i><b>7%</b></div>
+          <div class="bar after"><span>After</span><i style="--w:28.6%"></i><b>2%</b></div>
+        </div>
+      </div>
+      <div><dt>Efficiency gain</dt><dd data-count="25" data-pre="+" data-suf="%">+25%</dd></div>
+      <div><dt>SOP compliance</dt><dd data-count="100" data-suf="%">100%</dd></div>
+      <div><dt>Staff trained</dt><dd data-count="100" data-suf="+">100+</dd></div>
+      <div><dt>Led per shift</dt><dd data-count="12">12</dd></div>
+      <p class="proof-note">Results from my time as Shift Manager at Popeyes Louisiana Kitchen, Birmingham. Wastage was tracked in Excel, SOP compliance was measured in audits, and staff were trained across three stores. The efficiency gain was a team result I contributed to.</p>
+    </dl>
+  </div>
+</section>
+
+<!-- ===== FILMSTRIP (real ENS work, slowly moving) ===== -->
+<style>
+.band{padding-block:clamp(44px,5.5vw,72px);border-top:1px solid var(--line);overflow:hidden}
+.band-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-bottom:26px}
+.band-head p{margin:0;font-size:15px;color:var(--mute)}
+.band-head a{font-size:15px;font-weight:500;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:5px;text-decoration-thickness:2px}
+.track{display:flex;gap:16px;width:max-content;animation:slide 80s linear infinite}
+.band:hover .track,.track:focus-within{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(calc(-50% - 8px))}}
+.track .m{flex:none;align-items:flex-start}
+.track .m-frame{height:clamp(190px,21vw,280px);border-radius:14px}
+.track .m-cap,.track .play{display:none}
+@media (prefers-reduced-motion:reduce){.band{overflow-x:auto}}
+</style>
+<div class="band" aria-label="Selected creative work, moving strip">
+  <div class="wrap band-head"><p>Selected content I made for ENS: course reels, films and posters</p><a href="#creative">See it all</a></div>
+  <div class="track" id="track"></div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(44px,6vw,104px);align-items:start}
+.has-photo .about{grid-template-columns:minmax(0,4.2fr) minmax(0,7fr)}
+.portrait{position:sticky;top:104px;margin:0;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+.has-photo .portrait{display:block}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.motion .portrait img{transform:scale(1.08) translate3d(0,var(--py,0px),0);will-change:transform}
+.portrait figcaption{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(21,20,19,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:13px}
+.portrait figcaption::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.about h2{margin-bottom:clamp(32px,4vw,52px)}
+.about-text{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 clamp(40px,6vw,104px)}
+.has-photo .about-text{display:block}
+.about-text p{color:var(--soft);max-width:62ch}
+.about-text .lead{font:300 clamp(24px,2.4vw,34px)/1.35 var(--disp);letter-spacing:-.03em;color:var(--ink);max-width:30ch;margin-bottom:1.1em}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin:clamp(40px,5vw,64px) 0 0;border-bottom:1px solid var(--line)}
+.about-body>p:first-child{margin-top:.4em}
+.facts div{padding:16px 0;border-top:1px solid var(--line)}
+.facts dt{font-size:13px;color:var(--mute);margin-bottom:3px}
+.facts dd{margin:0;font-size:15.5px;line-height:1.5}
+.facts small{color:var(--mute);font-size:13.5px}
+@media (max-width:860px){.about-text{display:block}.has-photo .about{grid-template-columns:minmax(0,1fr)}.portrait{position:relative;top:0;max-width:420px}.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" aria-labelledby="about-h">
+  <div class="wrap about">
+    <figure class="portrait photo-only clip">
+      <img src="assets/img/christan.jpg" alt="Portrait of Christan Christofer Asaithambi" width="900" height="1125" loading="lazy">
+      <figcaption>Chennai, moving to Singapore</figcaption>
+    </figure>
+    <div class="about-text">
+      <div class="about-intro">
+      <h2 id="about-h">From the shop floor to the spreadsheet.</h2>
+      <p class="lead">My MSc at the University of Leicester gave me the frameworks. Running shifts in a busy UK restaurant showed me how a business actually works.</p>
+      </div>
+      <div class="about-body">
+      <p>In Birmingham I spent more than two years at a high-volume food and delivery restaurant, joining as a Team Member and promoted to Shift Manager after twelve months. I built rotas, counted and reconciled stock, raised purchase orders, wrote SOPs and trained staff across three stores. It was fast, practical work, and it taught me that small process changes, measured consistently, add up to real results.</p>
+      <p>Tracking wastage and performance in Excel is what pulled me towards data. Seeing a number move because we changed how we worked made me want to get much better at the analysis side. My MSc dissertation already ran on survey data and statistical testing, and I’m now completing the Applied AI &amp; Data Intelligence certification from IIT Patna while building skills in SQL, Python and Power BI.</p>
+      <p>I also worked part-time on the marketing side at Education Network Service, producing course videos and social content and launching the company’s Google Business Profile. I like working where operations, people and numbers meet, and I’m especially keen to join a startup or growing company in Singapore where I can take on responsibility early and help the business run better.</p>
+      <dl class="facts">
+        <div><dt>Education</dt><dd>MSc International Management, University of Leicester, UK, 2022–2023</dd></div>
+        <div><dt>&nbsp;</dt><dd>BBA, Madras Christian College, India, 2019–2022 <small>(CGPA 7.8/10)</small></dd></div>
+        <div><dt>Currently learning</dt><dd>Applied AI &amp; Data Intelligence, IIT Patna <small>(in progress)</small></dd></div>
+        <div><dt>Certifications</dt><dd>Google Digital Marketing &amp; E-commerce; Level 2 Food Hygiene (UK)</dd></div>
+        <div><dt>Work authorisation</dt><dd>Singapore Work Holiday Pass, approved and valid for six months. No sponsorship needed.</dd></div>
+        <div><dt>Availability</dt><dd data-avail="Immediately, full-time">From January 2027, full-time</dd></div>
+        <div><dt>Based in</dt><dd>Chennai, India. Open to relocating to Singapore.</dd></div>
+        <div><dt>Languages</dt><dd>English <small>(professional, C1)</small>, Tamil <small>(native)</small></dd></div>
+      </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW I WORK ===== -->
+<style>
+.approach-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.principle{padding:clamp(26px,3.4vw,44px);border:1px solid var(--line);border-radius:22px;background:var(--panel)}
+.principle h3{font-size:clamp(26px,2.6vw,34px);letter-spacing:-.035em;margin-bottom:16px}
+.principle>p{font-size:17px;color:var(--soft);max-width:46ch}
+.practice{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:15px;line-height:1.6;color:var(--mute)}
+.practice b{display:block;font-weight:500;color:var(--acc);margin-bottom:4px}
+@media (max-width:860px){.approach-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="approach" aria-labelledby="ap-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="ap-h">How I work</h2>
+      <p>Two habits I bring to every role, and where they’ve shown up so far.</p>
+    </div>
+    <div class="approach-grid">
+      <article class="principle">
+        <h3>Measure, then fix.</h3>
+        <p>I find out what’s actually happening before changing anything. Then I make the change, and check the numbers again to see whether it worked.</p>
+        <p class="practice"><b>In practice</b>Tracking wastage in Excel and building weekly KPI reports at Popeyes, where food wastage came down from 7% to 2%.</p>
+      </article>
+      <article class="principle">
+        <h3>Calm under pressure.</h3>
+        <p>Busy shifts and upset customers don’t rattle me. I stay steady, keep the team moving and deal with the problem in front of me.</p>
+        <p class="practice"><b>In practice</b>Running shifts independently for a team of 12 in a high-volume food and delivery restaurant, and handling enquiries and complaints in person, by phone and by email.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<style>
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(48px,6vw,80px)}
+.sec-head p{margin:0;color:var(--soft);max-width:50ch}
+.timeline{list-style:none}
+.job{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(32px,5vw,80px);padding:clamp(36px,4.4vw,56px) 0 clamp(36px,4.4vw,56px) 36px;border-top:1px solid var(--line)}
+.job::before{content:"";position:absolute;left:5px;top:0;bottom:0;width:1px;background:var(--line)}
+.job::after{content:"";position:absolute;left:0;top:calc(clamp(36px,4.4vw,56px) + 9px);width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.co{font:400 clamp(23px,2.3vw,30px)/1.15 var(--disp);letter-spacing:-.03em;margin:0 0 8px}
+.role{margin:0 0 4px;font-weight:500}
+.job-meta .mute{font-size:15px;margin:0}
+.when{margin:14px 0 0;font:400 15px/1.3 var(--disp);color:var(--ink)}
+.job-meta .small{font-size:14px;line-height:1.45;margin-top:6px}
+.job-sum{font-size:clamp(18px,1.6vw,20px);line-height:1.5;color:var(--ink);max-width:52ch}
+.results{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 30px}
+.results li{padding:9px 15px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:14.5px}
+.results strong{color:var(--acc);font-weight:600}
+.duties{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px 32px}
+.duties h3{font:500 14px/1.3 var(--body);letter-spacing:0;color:var(--mute);margin-bottom:10px}
+.duties ul{list-style:none}
+.duties li{position:relative;padding-left:16px;margin-bottom:8px;font-size:15.5px;line-height:1.55;color:var(--soft)}
+.duties li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:1px;background:var(--mute)}
+.textlink{display:inline-block;margin-top:24px;font-weight:500;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:5px;text-decoration-thickness:2px}
+.motion .job::before{transform:scaleY(0);transform-origin:top;transition:transform 1.8s cubic-bezier(.16,.8,.2,1) .1s}
+.motion .job.in::before{transform:none}
+.motion .job::after{transform:scale(0);transition:transform .7s cubic-bezier(.34,1.56,.64,1) .35s}
+.motion .job.in::after{transform:none}
+.job-sm .co{font-size:clamp(20px,1.9vw,24px)}
+.job-sm .job-sum{font-size:16.5px;color:var(--soft)}
+.job-sm::after{border-color:var(--mute)}
+@media (max-width:860px){.sec-head{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="exp-h">Where I’ve worked</h2>
+      <p>Most recently in Birmingham, UK: running restaurant operations and people, with a part-time marketing internship alongside. Before that, sales and operations roles in Chennai.</p>
+    </div>
+    <ol class="timeline">
+      <li class="job">
+        <div class="job-meta">
+          <p class="co">Popeyes Louisiana Kitchen</p>
+          <p class="role">Shift Manager</p>
+          <p class="mute">Birmingham, United Kingdom</p>
+          <p class="when">Sep 2024 – Feb 2026</p>
+          <p class="mute small">Promoted from Team Member (Sep 2023 – Aug 2024) after 12 months</p>
+        </div>
+        <div>
+          <p class="job-sum">Ran shifts independently for a team of 12 in a high-volume food and delivery restaurant, reporting weekly to the senior manager.</p>
+          <ul class="results" aria-label="Results">
+            <li>Helped reduce food wastage from <strong>7% to 2%</strong></li>
+            <li>Contributed to a <strong>25%</strong> improvement in operational efficiency</li>
+            <li>Kept <strong>100%</strong> SOP compliance in audits</li>
+            <li>Built an Excel template that saved about <strong>45 minutes</strong> of manual work</li>
+          </ul>
+          <div class="duties">
+            <div><h3>Operations</h3><ul>
+              <li>Built and adjusted rotas within the labour budget to match busy periods</li>
+              <li>Counted stock weekly and reconciled it against Oracle’s usage report; controlled expiry first in, first out</li>
+              <li>Raised purchase orders for three deliveries a week and checked deliveries against invoices</li>
+              <li>Tracked daily tasks with checklists and a Google Form</li></ul></div>
+            <div><h3>People</h3><ul>
+              <li>Led a team of 12 per shift</li>
+              <li>Trained 100+ staff across 3 stores, including monthly new-product training</li>
+              <li>Supported the management and training of 30+ employees</li>
+              <li>Wrote SOPs, posters and visual guides; handled enquiries and complaints in person, by phone and by email</li></ul></div>
+            <div><h3>Reporting and systems</h3><ul>
+              <li>Built weekly Excel KPI reports and tracked wastage in Excel</li>
+              <li>Worked with sales reports, CRM portals, Oracle and POS systems</li>
+              <li>Used ChatGPT and Claude to draft rotas, checklists and staff communications</li>
+              <li>Basic troubleshooting for laptops, printers and Windows</li></ul></div>
+          </div>
+        </div>
+      </li>
+      <li class="job">
+        <div class="job-meta">
+          <p class="co">Education Network Service Ltd (ENS)</p>
+          <p class="role">Marketing Intern</p>
+          <p class="mute">Birmingham, United Kingdom</p>
+          <p class="when">Jan 2025 – Mar 2025</p>
+          <p class="mute small">Part-time, alongside my Popeyes role</p>
+        </div>
+        <div>
+          <p class="job-sum">Created marketing content for an education services company that guides students through university admissions and student finance.</p>
+          <ul class="results" aria-label="Results">
+            <li>Launched the company’s Google Business Profile, bringing in about <strong>5 enquiries a day</strong></li>
+            <li>Engagement up about <strong>30%</strong> across three social platforms</li>
+          </ul>
+          <div class="duties">
+            <div><h3>Content</h3><ul>
+              <li>Created videos, photos and posts across three social platforms</li>
+              <li>Designed posters and social media creatives in Canva</li>
+              <li>Edited videos in Filmora and Adobe After Effects</li></ul></div>
+            <div><h3>Channels and research</h3><ul>
+              <li>Spotted that customers couldn’t find the office, then suggested and launched the Google listing</li>
+              <li>Supported TikTok and other digital content activities</li>
+              <li>Presented results from four campaigns; marketing research and CRM-related activities</li></ul></div>
+          </div>
+          <a class="textlink" href="#creative">See the videos and posters</a>
+        </div>
+      </li>
+      <li class="job job-sm">
+        <div class="job-meta">
+          <p class="co">Kali Aerated Water Works</p>
+          <p class="role">Operations Intern</p>
+          <p class="mute">Chennai, India</p>
+          <p class="when">May 2022 – Jul 2022</p>
+        </div>
+        <div><p class="job-sum">Kept customer records and business data accurate in SAP ERP, and handled day-to-day administrative tasks.</p></div>
+      </li>
+      <li class="job job-sm">
+        <div class="job-meta">
+          <p class="co">Bharti Airtel Limited</p>
+          <p class="role">Marketing Executive (part-time)</p>
+          <p class="mute">Chennai, India</p>
+          <p class="when">Sep 2021 – Mar 2022</p>
+        </div>
+        <div><p class="job-sum">Won 100+ new customers in about three weeks from lead data, explaining plans and tracking which leads converted.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:border-color .25s}
+.card:hover{border-color:#4a4640}
+.vis{position:relative;aspect-ratio:4/3;background:#191816;border-bottom:1px solid var(--line);overflow:hidden}
+.vis-ops{display:flex;flex-direction:column;justify-content:center;padding:0 clamp(22px,2.6vw,34px)}
+.big{font:300 clamp(36px,3.4vw,48px)/1 var(--disp);letter-spacing:-.04em;margin-bottom:18px}
+.big em{font-style:normal;color:var(--acc)}
+.vis-ops .bars{max-width:none}
+.vis-ops .bar i{height:10px}
+.vis-ops small{display:block;margin-top:14px;font-size:13px;color:var(--mute)}
+.ph{display:grid;place-items:center;text-align:center;padding:20px;font-size:14px;line-height:1.5;color:var(--mute);background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(255,255,255,.025) 12px 24px)}
+.ph span{display:block;padding:14px 18px;border:1px dashed #4a4640;border-radius:12px;background:rgba(21,20,19,.72)}
+.ph strong{display:block;color:var(--soft);font-weight:500;margin-bottom:2px}
+/* real SQL excerpt, used as the analytics card visual and in the case study */
+.code{margin:0;font:400 13px/1.6 ui-monospace,"Cascadia Code",Consolas,"SF Mono",Menlo,monospace;color:var(--soft);white-space:pre;tab-size:2}
+.code .k{color:var(--acc)}.code .f{color:var(--ink)}.code .n{color:#d9b08c}
+.vis-code{display:flex;flex-direction:column;padding:18px clamp(18px,2.2vw,26px) 0}
+.vis-code .file{display:flex;justify-content:space-between;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mute)}
+.vis-code .code{flex:1;overflow:hidden;font-size:clamp(10.5px,.95vw,13px);-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.codebox{margin-top:16px;padding:20px 22px;border:1px solid var(--line);border-radius:var(--r);background:#191816;overflow-x:auto}
+.codebox .file{display:block;margin-bottom:12px;font-size:13px;color:var(--mute)}
+.fan{display:flex;justify-content:center;align-items:center}
+.fan img{width:30%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid rgba(255,255,255,.08);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.fan img:nth-child(1){transform:translateX(14%) rotate(-7deg) scale(.92)}
+.fan img:nth-child(2){position:relative;z-index:1}
+.fan img:nth-child(3){transform:translateX(-14%) rotate(7deg) scale(.92)}
+.card-body{display:flex;flex-direction:column;flex:1;padding:clamp(22px,2.4vw,30px)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;font-size:14px;color:var(--mute)}
+.card h3{font-size:clamp(23px,2.1vw,27px);line-height:1.15;letter-spacing:-.03em;margin-bottom:12px}
+.card p{font-size:15.5px;color:var(--soft)}
+.card .btn{margin-top:auto;align-self:flex-start}
+@media (max-width:980px){.cards{grid-template-columns:minmax(0,1fr)}.vis{aspect-ratio:16/9}.vis-code .code{font-size:clamp(11px,3.3vw,13px)}}
+</style>
+<section id="projects" aria-labelledby="proj-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="proj-h">Selected projects</h2>
+      <p>Three case studies: one from operations, one from analytics that’s still in progress, and one from marketing. Open any of them for the detail.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="vis vis-ops" aria-hidden="true">
+          <strong class="big">7% <span class="arr">→</span> <em>2%</em></strong>
+          <div class="bars">
+            <div class="bar"><span>Before</span><i style="--w:100%"></i><b>7%</b></div>
+            <div class="bar after"><span>After</span><i style="--w:28.6%"></i><b>2%</b></div>
+          </div>
+          <small>Food wastage, as a share of stock</small>
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span>Business operations</span></div>
+          <h3>Restaurant operations &amp; process improvement</h3>
+          <p>How I ran shifts, scheduled people, tracked stock and wastage, and helped bring food wastage down from 7% to 2%.</p>
+          <button class="btn" type="button" data-open="cs-ops">Read case study</button>
+        </div>
+      </article>
+      <article class="card">
+        <!-- ANALYTICS VISUAL: an excerpt of my real MySQL practice queries. When a dashboard is finished,
+             replace this whole .vis block with <div class="vis"><img src="assets/img/your-dashboard.jpg" alt="..." style="width:100%;height:100%;object-fit:cover"></div> -->
+        <div class="vis vis-code" aria-hidden="true">
+          <span class="file"><span>amazon_orders</span><span>MySQL</span></span>
+<pre class="code"><span class="k">alter table</span> orders
+  <span class="k">add column</span> order_date <span class="k">date</span>;
+
+<span class="k">update</span> orders
+<span class="k">set</span> order_date = <span class="f">date_sub</span>(
+  delivery_date, <span class="k">interval</span> <span class="n">5</span> <span class="k">day</span>);
+
+<span class="k">select</span> order_id, product_name, amount,
+  <span class="f">datediff</span>(delivery_date, order_date)
+<span class="k">from</span> orders
+<span class="k">where</span> order_id <span class="k">in</span> (<span class="n">10</span>, <span class="n">20</span>, <span class="n">30</span>, <span class="n">50</span>);</pre>
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span>Business analytics</span><span class="chip live">In progress</span></div>
+          <h3>Business data analytics</h3>
+          <p>A statistics-based MSc dissertation and weekly Excel KPI reporting behind me. Now practising SQL on an orders database I built in MySQL, alongside Python and Power BI through IIT Patna.</p>
+          <button class="btn" type="button" data-open="cs-data">Read case study</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="vis fan" aria-hidden="true">
+          <img src="assets/img/reel-construction.jpg" alt="" loading="lazy">
+          <img src="assets/img/reel-health-care-en.jpg" alt="" loading="lazy">
+          <img src="assets/img/reel-business-tourism.jpg" alt="" loading="lazy">
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span>Marketing and content</span></div>
+          <h3>Digital content &amp; creative marketing</h3>
+          <p>Course reels, brand films and posters made for ENS, plus a Google listing that brought in about 5 enquiries a day.</p>
+          <button class="btn" type="button" data-open="cs-creative">Read case study</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CASE STUDY MODALS ===== -->
+<style>
+dialog{color:var(--ink)}
+dialog::backdrop{background:rgba(8,8,7,.8);backdrop-filter:blur(6px)}
+.cs{width:min(920px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:24px;background:var(--bg);overflow:auto;overscroll-behavior:contain}
+.cs[open]{animation:pop .3s cubic-bezier(.2,.7,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.985)}}
+.cs-close{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:14px 14px 0;pointer-events:none}
+.cs-close .btn{pointer-events:auto;background:var(--panel);min-height:44px}
+.cs-in{padding:0 clamp(22px,5vw,60px) clamp(36px,5vw,60px)}
+.cs-in>.card-top{margin-bottom:12px;justify-content:flex-start;padding-right:90px}
+.cs h2{font-size:clamp(2rem,4.2vw,3.1rem);max-width:20ch;margin-bottom:20px}
+.cs .lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:60ch}
+.cs-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 24px;margin:28px 0 8px}
+.cs-meta div{padding:12px 0;border-top:1px solid var(--line)}
+.cs-meta dt{font-size:13px;color:var(--mute)}
+.cs-meta dd{margin:2px 0 0;font-size:15px}
+.cs h3{font-size:23px;letter-spacing:-.025em;margin:44px 0 16px}
+.cs p,.cs li{color:var(--soft)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.box{padding:20px 22px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+.box h4{margin:0 0 6px;font:500 16px/1.3 var(--body);color:var(--ink)}
+.box p{margin:0;font-size:15px;line-height:1.6}
+.cs .vis-ops{aspect-ratio:auto;padding:26px;border:1px solid var(--line);border-radius:var(--r)}
+.ticks{list-style:none}
+.ticks li{position:relative;padding:11px 0 11px 22px;border-top:1px solid var(--line);font-size:15.5px}
+.ticks li::before{content:"";position:absolute;left:0;top:1.2em;width:8px;height:8px;border-radius:50%;border:2px solid var(--acc)}
+.pipe{list-style:none}
+.pipe li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-top:1px solid var(--line)}
+.pipe li:last-child{border-bottom:1px solid var(--line)}
+.pipe b{font-weight:500;color:var(--ink)}
+.pipe small{display:block;font-size:14px;color:var(--mute)}
+.cs .ph{min-height:200px;border-radius:var(--r);border:1px solid var(--line);margin-top:20px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
+.strip img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.cs-foot{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.cs p code,.cs li code{font:400 .86em/1 ui-monospace,"Cascadia Code",Consolas,Menlo,monospace;color:var(--ink);background:var(--raise);padding:2px 6px;border-radius:6px}
+@media (max-width:560px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<dialog class="cs" id="cs-ops" aria-labelledby="cs-ops-h">
+  <div class="cs-close"><button class="btn" type="button" data-close>Close</button></div>
+  <div class="cs-in">
+    <div class="card-top"><span>Case study: business operations</span></div>
+    <h2 id="cs-ops-h">Restaurant operations &amp; process improvement</h2>
+    <p class="lead">As Shift Manager at a high-volume food and delivery restaurant, I was responsible for the things that decide whether a shift runs well: people, stock, waste, systems and customers.</p>
+    <dl class="cs-meta">
+      <div><dt>Role</dt><dd>Shift Manager, promoted from Team Member</dd></div>
+      <div><dt>When</dt><dd>Sep 2023 – Feb 2026</dd></div>
+      <div><dt>Where</dt><dd>Popeyes Louisiana Kitchen, Birmingham, UK</dd></div>
+      <div><dt>Tools</dt><dd>Excel, Oracle, POS, CRM portals, ChatGPT, Claude</dd></div>
+    </dl>
+
+    <h3>What I was responsible for</h3>
+    <div class="grid2">
+      <div class="box"><h4>Workflow and scheduling</h4><p>Built and adjusted rotas within the labour budget to match busy periods and staff performance, and tracked daily tasks with checklists and a Google Form.</p></div>
+      <div class="box"><h4>Inventory, purchasing and wastage</h4><p>Counted stock every Monday and reconciled it against Oracle’s usage report, controlled expiry first in, first out, raised purchase orders for three deliveries a week, checked deliveries against invoices, and tracked wastage in Excel.</p></div>
+      <div class="box"><h4>Reporting</h4><p>Built weekly Excel KPI reports, worked with sales reports and CRM portals, and reported to the senior manager every week. Built an Excel template that saved about 45 minutes of manual work.</p></div>
+      <div class="box"><h4>People, customers and standards</h4><p>Trained 100+ staff across three stores, including monthly new-product training. Wrote SOPs, posters and visual guides, and handled enquiries and complaints in person, by phone and by email.</p></div>
+    </div>
+
+    <h3>Results</h3>
+    <div class="vis-ops">
+      <strong class="big">Food wastage: 7% <span class="arr" aria-hidden="true">→</span><span class="sr">reduced to</span> <em>2%</em></strong>
+      <div class="bars" aria-hidden="true">
+        <div class="bar"><span>Before</span><i style="--w:100%"></i><b>7%</b></div>
+        <div class="bar after"><span>After</span><i style="--w:28.6%"></i><b>2%</b></div>
+      </div>
+    </div>
+    <ul class="ticks" style="margin-top:16px">
+      <li>Helped reduce food wastage from 7% to 2%.</li>
+      <li>Contributed to a 25% improvement in operational efficiency.</li>
+      <li>Kept 100% SOP compliance in audits.</li>
+      <li>Trained 100+ staff across three stores.</li>
+      <li>Promoted from Team Member to Shift Manager after 12 months.</li>
+    </ul>
+
+    <h3>What carries over</h3>
+    <ul class="ticks">
+      <li>Using operational data, even in a simple spreadsheet, to spot problems and check whether a change worked.</li>
+      <li>Planning schedules and workflows around real constraints: people, stock and demand.</li>
+      <li>Training people and keeping standards consistent across a large, changing team.</li>
+      <li>Staying calm with customers and solving problems within policy.</li>
+      <li>Using AI tools like ChatGPT and Claude to speed up routine planning and communication.</li>
+    </ul>
+    <div class="cs-foot"><a class="btn" href="#experience">See the full role</a></div>
+  </div>
+</dialog>
+
+<dialog class="cs" id="cs-data" aria-labelledby="cs-data-h">
+  <div class="cs-close"><button class="btn" type="button" data-close>Close</button></div>
+  <div class="cs-in">
+    <div class="card-top"><span>Case study: business analytics</span><span class="chip live">In progress</span></div>
+    <h2 id="cs-data-h">Business data analytics</h2>
+    <p class="lead">I’m completing the Applied AI &amp; Data Intelligence certification from IIT Patna, building on the statistics in my MSc and the Excel reporting I did every week at Popeyes. The goal is to answer the kind of questions I dealt with on the shop floor (where’s the waste, what’s slowing us down) properly, with data.</p>
+    <dl class="cs-meta">
+      <div><dt>Programme</dt><dd>Applied AI &amp; Data Intelligence, IIT Patna</dd></div>
+      <div><dt>Status</dt><dd>In progress</dd></div>
+      <div><dt>Tools</dt><dd>Excel (pivot tables, VLOOKUP), SQL / MySQL, Python, Power BI (beginner), SPSS</dd></div>
+    </dl>
+
+    <h3>Analysis I’ve already done</h3>
+    <ul class="pipe">
+      <li><span><b>MSc dissertation, University of Leicester</b><small>Impact of technological advancements on the workplace in the UK IT sector. A survey of 100 professionals, analysed with regression, correlation and chi-square tests.</small></span><span class="chip">Complete</span></li>
+      <li><span><b>Weekly KPI reporting at Popeyes</b><small>Weekly Excel KPI reports, plus a reusable Excel template that saved about 45 minutes of manual work</small></span><span class="chip">Complete</span></li>
+    </ul>
+
+    <h3>Current project: an orders database in MySQL</h3>
+    <ul class="pipe">
+      <li><span><b>Amazon orders SQL practice</b><small>A MySQL database of e-commerce orders, built to practise the queries an analyst uses every day</small></span><span class="chip live">In progress</span></li>
+    </ul>
+    <p style="margin-top:20px">I created an <code>amazon_orders</code> database with an orders table, then wrote sample data for more than 250 orders: products, prices, delivery dates and payment status (paid or pending). The orders are practice data I made up, so there are no business findings to report yet.</p>
+    <ul class="ticks">
+      <li>Designed the table with a primary key, auto-increment IDs, and date and status fields.</li>
+      <li>Added an <code>order_date</code> column with <code>ALTER TABLE</code> and filled it with <code>UPDATE</code> and <code>DATE_SUB</code>.</li>
+      <li>Worked out delivery times with <code>DATEDIFF</code>, and filtered orders with <code>WHERE … IN</code>.</li>
+      <li>Cleaned up product names with <code>LOWER()</code>, and practised updating and checking for missing (<code>NULL</code>) values.</li>
+    </ul>
+    <div class="codebox" role="region" aria-label="SQL excerpt from the orders database" tabindex="0">
+      <span class="file">Excerpt: amazon_orders (MySQL)</span>
+<pre class="code"><code><span class="k">create table</span> orders (
+  order_id <span class="k">int primary key auto_increment</span>,
+  product_name <span class="k">varchar</span>(<span class="n">100</span>),
+  amount <span class="k">float</span>(<span class="n">10</span>,<span class="n">2</span>),
+  delivery_date <span class="k">date</span>,
+  amount_status <span class="k">varchar</span>(<span class="n">20</span>)
+);
+
+<span class="k">alter table</span> orders <span class="k">add column</span> order_date <span class="k">date</span>;
+
+<span class="k">update</span> orders
+<span class="k">set</span> order_date = <span class="f">date_sub</span>(delivery_date, <span class="k">interval</span> <span class="n">5</span> <span class="k">day</span>)
+<span class="k">where</span> order_id &gt; <span class="n">0</span>;
+
+<span class="k">select</span> order_id, product_name, amount, <span class="f">datediff</span>(delivery_date, order_date)
+<span class="k">from</span> orders
+<span class="k">where</span> order_id <span class="k">in</span> (<span class="n">10</span>, <span class="n">20</span>, <span class="n">30</span>, <span class="n">50</span>);</code></pre>
+    </div>
+
+    <h3>Project pipeline</h3>
+    <p>These are listed on my GitHub profile. I’ll add datasets, methods and findings here only once each project is finished.</p>
+    <!-- Add finished projects here. Change the chip to "Complete" and link to the repo.
+         To show a dashboard or notebook screenshot, add: <img src="assets/img/your-dashboard.jpg" alt="..." style="border-radius:16px;margin-top:20px"> -->
+    <ul class="pipe">
+      <li><span><b>Python learning journey</b><small>Exercises and notes as I learn Python for analysis</small></span><span class="chip live">In progress</span></li>
+      <li><span><b>Business sales analysis</b><small>Sales analysis in Python</small></span><span class="chip">Planned</span></li>
+      <li><span><b>Restaurant analytics</b><small>A sales and operations dashboard, drawing on my restaurant experience</small></span><span class="chip">Planned</span></li>
+      <li><span><b>GenAI business assistant</b><small>AI-assisted business analytics</small></span><span class="chip">Planned</span></li>
+    </ul>
+    <div class="cs-foot"><a class="btn primary" href="https://github.com/christanofer" target="_blank" rel="noopener">Follow progress on GitHub</a></div>
+  </div>
+</dialog>
+
+<dialog class="cs" id="cs-creative" aria-labelledby="cs-cr-h">
+  <div class="cs-close"><button class="btn" type="button" data-close>Close</button></div>
+  <div class="cs-in">
+    <div class="card-top"><span>Case study: marketing and content</span></div>
+    <h2 id="cs-cr-h">Digital content &amp; creative marketing</h2>
+    <p class="lead">ENS helps students get into university with free guidance on admissions and student finance. As Marketing Intern I made the videos and graphics that explained its courses and services to prospective students.</p>
+    <dl class="cs-meta">
+      <div><dt>Role</dt><dd>Marketing Intern (part-time)</dd></div>
+      <div><dt>When</dt><dd>Jan 2025 – Mar 2025</dd></div>
+      <div><dt>Where</dt><dd>Education Network Service Ltd, Birmingham, UK</dd></div>
+      <div><dt>Tools</dt><dd>Canva, Filmora, Adobe After Effects</dd></div>
+    </dl>
+    <div class="strip" aria-hidden="true">
+      <img src="assets/img/reel-construction.jpg" alt="" loading="lazy">
+      <img src="assets/img/reel-business-tourism.jpg" alt="" loading="lazy">
+      <img src="assets/img/reel-health-care-en.jpg" alt="" loading="lazy">
+      <img src="assets/img/reel-ens-services.jpg" alt="" loading="lazy">
+    </div>
+
+    <h3>What I made</h3>
+    <ul class="ticks">
+      <li>Five course reels in 9:16: Construction Management, Accounting &amp; Financial Management, Business &amp; Tourism Management, and Health &amp; Social Care in both English and Urdu.</li>
+      <li>A vertical service promo, “From application to admission”.</li>
+      <li>Two 16:9 brand films and two logo animations.</li>
+      <li>Social posters, including an animated version.</li>
+    </ul>
+
+    <h3>How the course reels work</h3>
+    <p>Every course reel follows the same structure, so the series reads as one: a “Why choose…?” hook, four numbered reasons, then an end card with phone numbers, the website and a call to action. The logo and web address sit in the same place on every frame, and the Health &amp; Social Care reel was produced in English and Urdu to reach more of the community.</p>
+
+    <h3>Results</h3>
+    <ul class="ticks">
+      <li>Engagement up about 30% across three social platforms.</li>
+      <li>Presented results from four campaigns.</li>
+    </ul>
+
+    <h3>A quick win beyond content</h3>
+    <p>I noticed that customers struggled to find the ENS office, so I suggested and launched a Google Business Profile listing for the company. It brought in about 5 enquiries a day.</p>
+
+    <h3>Also part of the role</h3>
+    <p>Supporting TikTok and other digital content activities, marketing research, and CRM-related work.</p>
+    <div class="cs-foot"><a class="btn primary" href="#creative">Watch the work</a></div>
+  </div>
+</dialog>
+
+<!-- ===== CREATIVE WORK (real ENS media) ===== -->
+<style>
+.creative .sec-head{margin-bottom:clamp(40px,5vw,64px)}
+.cr-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;list-style:none}
+.feature{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(40px,5vw,64px);margin-bottom:clamp(72px,9vw,120px)}
+.player{margin:0}
+.player video{width:100%;aspect-ratio:16/9;border-radius:28px;background:#000;border:1px solid var(--line);box-shadow:0 60px 120px -60px rgba(242,122,60,.35)}
+.player figcaption{flex-direction:row;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin-top:18px}
+.player figcaption strong{font:400 clamp(20px,2vw,26px)/1.2 var(--disp);letter-spacing:-.03em}
+.player figcaption,.m-cap{display:flex;flex-direction:column;gap:2px;margin-top:12px}
+.player strong,.m-cap strong{font-weight:500;font-size:15.5px;color:var(--ink)}
+.player span,.m-cap span{font-size:14px;color:var(--mute)}
+.side{display:flex;flex-direction:column;gap:18px}
+.side h3,.block h3{font-size:24px;letter-spacing:-.03em;margin-bottom:6px}
+.side>div>p,.block-head p{margin:0;font-size:15px;color:var(--mute);max-width:56ch}
+.side-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.side{gap:24px}
+@media (max-width:760px){.side-list{grid-template-columns:minmax(0,1fr)}}
+.block{margin-bottom:clamp(64px,8vw,104px)}
+.block:last-child{margin-bottom:0}
+.block-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:24px}
+.arrows{display:flex;gap:8px;flex:none}
+.arrows .btn{width:48px;padding:0;font-size:18px}
+.reels{display:grid;align-items:start;grid-auto-flow:column;grid-auto-columns:clamp(190px,21vw,236px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.reels>*{scroll-snap-align:start}
+.posters{display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:820px}
+/* media card */
+.m{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.m-frame{position:relative;display:block;overflow:hidden;border-radius:16px;border:1px solid var(--line);background:#000;transition:border-color .25s}
+.m-frame img,.m-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.m-frame img{transition:transform 1s cubic-bezier(.16,.8,.2,1)}
+.m:hover .m-frame img{transform:scale(1.05)}
+.m-frame video{opacity:0;transition:opacity .25s}
+.m.on .m-frame video{opacity:1}
+.play{position:absolute;left:10px;bottom:10px;padding:7px 12px 7px 26px;border-radius:999px;background:rgba(21,20,19,.82);font-size:13px;font-weight:500;color:var(--ink);transition:background-color .2s,color .2s}
+.play::before{content:"";position:absolute;left:12px;top:50%;margin-top:-5px;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.play.img::before{width:7px;height:7px;border:2px solid currentColor;border-radius:50%;margin-top:-5.5px}
+.m:hover .play,.m:focus-visible .play{background:var(--acc);color:var(--acc-ink)}
+.m:hover .m-frame{border-color:#4a4640}
+@media (max-width:900px){.feature{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.posters{grid-template-columns:minmax(0,1fr)}.block-head{flex-wrap:wrap}}
+</style>
+<section id="creative" class="creative" aria-labelledby="cr-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 id="cr-h">Digital content &amp; creative marketing</h2>
+      </div>
+      <div>
+        <p>Real work from my part-time marketing internship at Education Network Service (ENS) in Birmingham, January to March 2025. Posters were designed in Canva; videos were edited in Filmora and Adobe After Effects.</p>
+        <ul class="cr-facts" aria-label="Formats">
+          <li class="chip">9:16 reels</li><li class="chip">16:9 films</li><li class="chip">1:1 posters</li><li class="chip">English and Urdu</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feature">
+      <figure class="player">
+        <!-- FEATURED VIDEO: swap src/poster to feature a different film -->
+        <video class="clip" controls preload="none" playsinline poster="assets/img/film-ens-brand.jpg" src="assets/video/film-ens-brand.mp4" aria-label="ENS brand film: Unlock the future of education"></video>
+        <figcaption><strong>Unlock the future of education</strong><span>Brand film, 16:9, 0:33</span></figcaption>
+      </figure>
+      <div class="side">
+        <div>
+          <h3>Films and logo animations</h3>
+          <p>Landscape pieces for the website, YouTube and screens.</p>
+        </div>
+        <div class="side-list" id="g-films"></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head">
+        <div>
+          <h3>Course reels</h3>
+          <p>One format across the series: a “Why choose…?” hook, four reasons, and an end card with contact details. Built in 9:16 for short-form social feeds.</p>
+        </div>
+        <div class="arrows">
+          <button class="btn" type="button" data-scroll="-1" aria-label="Previous reels">‹</button>
+          <button class="btn" type="button" data-scroll="1" aria-label="Next reels">›</button>
+        </div>
+      </div>
+      <div class="reels" id="g-reels" tabindex="0" role="region" aria-label="Course reels, scrollable"></div>
+    </div>
+
+    <div class="block">
+      <div class="block-head">
+        <div>
+          <h3>Posters</h3>
+          <p>Square social posters for course and service promotion, one of them animated for video feeds.</p>
+        </div>
+      </div>
+      <div class="posters" id="g-posters"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sk{padding:clamp(24px,2.6vw,34px);border:1px solid var(--line);border-radius:22px;background:var(--panel)}
+.sk h3{font-size:24px;letter-spacing:-.03em;margin-bottom:6px}
+.sk>p{font-size:14px;color:var(--mute);margin-bottom:20px;min-height:2.9em}
+.sk ul{list-style:none}
+.sk li{padding:11px 0;border-top:1px solid var(--line);font-size:16px}
+.sk li small{color:var(--mute);font-size:14px}
+@media (max-width:900px){.skills{grid-template-columns:minmax(0,1fr)}.sk>p{min-height:0}}
+</style>
+<section id="skills" aria-labelledby="sk-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="sk-h">What I work with</h2>
+      <p>The business and creative skills come from day-to-day work in the UK. The data skills are ones I’m actively building through my IIT Patna certification.</p>
+    </div>
+    <div class="skills">
+      <div class="sk">
+        <h3>Business &amp; operations</h3>
+        <p>Used every shift as a Shift Manager.</p>
+        <ul><li>Business operations</li><li>Scheduling and rotas</li><li>Inventory and stock reconciliation</li><li>Purchase orders, delivery checks and invoices</li><li>SOPs and staff training</li><li>Process improvement</li><li>Team leadership</li><li>Operational reporting</li><li>Business development</li><li>Customer experience</li></ul>
+      </div>
+      <div class="sk">
+        <h3>Data &amp; analytics</h3>
+        <p>Developing through IIT Patna’s Applied AI &amp; Data Intelligence certification.</p>
+        <ul><li>Microsoft Excel <small>(pivot tables, VLOOKUP)</small></li><li>SQL / MySQL</li><li>Python</li><li>Power BI <small>(beginner)</small></li><li>SPSS</li><li>Data cleaning and analysis</li><li>Regression, correlation and chi-square tests</li><li>Oracle and SAP ERP</li><li>ChatGPT and Claude</li></ul>
+      </div>
+      <div class="sk">
+        <h3>Digital &amp; creative</h3>
+        <p>Used during my marketing internship.</p>
+        <ul><li>Canva</li><li>Adobe Photoshop</li><li>Adobe After Effects</li><li>Adobe Premiere Pro</li><li>Filmora</li><li>CapCut</li><li>Google Business Profile</li><li>CRM tools</li><li>Google Analytics <small>(basic)</small></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY SINGAPORE + BEYOND WORK ===== -->
+<style>
+.sg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(40px,7vw,120px)}
+.sg h2{margin-bottom:clamp(28px,3.4vw,44px)}
+.sg-text{font:400 clamp(21px,2.1vw,28px)/1.45 var(--disp);letter-spacing:-.02em;color:var(--ink);max-width:34ch;margin:0}
+.sg-text+p{margin-top:24px;font-size:15px;color:var(--mute)}
+.beyond h3{font-size:24px;letter-spacing:-.03em;margin-bottom:8px}
+.beyond>p{font-size:15px;color:var(--mute);margin-bottom:20px}
+.interests{list-style:none}
+.interests li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:17px}
+.interests li:last-child{border-bottom:1px solid var(--line)}
+.interests span{font-size:14px;color:var(--mute);text-align:right}
+@media (max-width:860px){.sg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="singapore" aria-labelledby="sg-h">
+  <div class="wrap sg">
+    <div>
+      <h2 id="sg-h">Why Singapore</h2>
+      <p class="sg-text">Singapore offers a strong international business environment, excellent career opportunities, and exposure to different cultures and industries. I see it as a great place to apply my operations experience, develop my analytical skills, and grow professionally while contributing to a dynamic team.</p>
+      <p>Work Holiday Pass approved. No sponsorship needed. <span data-avail="Available immediately.">Available from January 2027.</span></p>
+    </div>
+    <div class="beyond">
+      <h3>Beyond work</h3>
+      <p>What I’m into when I’m not working.</p>
+      <ul class="interests">
+        <li>Fitness and the gym</li>
+        <li>Travelling and exploring new cultures</li>
+        <li>Discovering new places and food</li>
+        <li>Technology and data analytics</li>
+        <li>Learning new skills</li>
+        <li>Music</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<style>
+.contact{position:relative;overflow:clip}
+.contact::before{content:"";position:absolute;pointer-events:none;width:min(1100px,130vw);aspect-ratio:1;left:-20%;top:-35%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,122,60,.13),rgba(242,122,60,0))}
+.contact>.wrap{position:relative}
+.contact h2{font-size:clamp(2.9rem,7.4vw,7.6rem);font-weight:300;line-height:.97;letter-spacing:-.058em;max-width:15ch;margin-bottom:36px}
+.contact .intro{font-size:clamp(17px,1.4vw,19px);color:var(--soft);max-width:58ch;margin-bottom:clamp(40px,5vw,64px)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;padding:clamp(22px,3vw,34px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.addr{font:400 clamp(20px,3vw,36px)/1.2 var(--disp);letter-spacing:-.03em;text-decoration:none;overflow-wrap:anywhere;margin-right:auto}
+.addr:hover{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:6px}
+.mail-btns{display:flex;flex-wrap:wrap;gap:10px}
+#copied{flex-basis:100%;margin:0;font-size:14px;color:var(--mute);min-height:1.4em}
+.clinks{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+.clinks li{border-bottom:1px solid var(--line)}
+.clinks a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:22px 0;text-decoration:none}
+.clinks a b{font:400 20px/1.2 var(--disp);letter-spacing:-.02em;transition:color .2s}
+.clinks a span{font-size:14px;color:var(--mute);overflow-wrap:anywhere;text-align:right}
+.clinks a:hover b{color:var(--acc)}
+@media (max-width:760px){.clinks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <h2 id="ct-h">Open to opportunities in Singapore. Let’s build something meaningful.</h2>
+    <p class="intro">I’m looking for business operations, business analyst and business development roles, internships and graduate programmes, especially with startups and growing companies. I hold an approved Work Holiday Pass, need no sponsorship, and <span data-avail="can start full-time immediately.">can start full-time from January 2027.</span></p>
+    <div class="mail">
+      <a class="addr" href="mailto:christanchristofera@gmail.com">christanchristofera@gmail.com</a>
+      <div class="mail-btns">
+        <button class="btn primary" type="button" id="copy">Copy email</button>
+        <a class="btn" href="mailto:christanchristofera@gmail.com">Send an email</a>
+      </div>
+      <p id="copied" role="status" aria-live="polite"></p>
+    </div>
+    <ul class="clinks">
+      <li><a href="https://www.linkedin.com/in/christan-christofer-asaithambi-055506255/" target="_blank" rel="noopener"><b>LinkedIn</b><span>christan-christofer-asaithambi</span></a></li>
+      <li><a href="https://github.com/christanofer" target="_blank" rel="noopener"><b>GitHub</b><span>christanofer</span></a></li>
+      <li><a data-cv="contact" href="assets/cv/Christan-Christofer-Asaithambi-CV.pdf" download><b>Download CV</b><span>PDF</span></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<style>
+.foot{border-top:1px solid var(--line);padding-top:clamp(40px,5vw,64px);overflow:hidden;font-size:14px;color:var(--mute)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+.foot p{margin:0}
+.foot a{color:var(--soft);text-underline-offset:4px}
+.sign .w{padding-bottom:.22em;margin-bottom:-.22em}
+.motion .sign .w>span{transform:translateY(105%);transition:transform 1.3s cubic-bezier(.16,.8,.2,1);transition-delay:calc(var(--i)*.06s)}
+.motion .sign.in .w>span{transform:none}
+.sign{display:block;margin:clamp(32px,5vw,64px) 0 -0.16em;font:300 clamp(64px,15.5vw,250px)/.85 var(--disp);letter-spacing:-.065em;white-space:nowrap;text-align:center;color:transparent;-webkit-text-stroke:1px #4a4640;user-select:none}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <p>Christan Christofer Asaithambi</p>
+    <p>Chennai, India. Open to relocating to Singapore.</p>
+    <p><a href="#home">Back to top</a></p>
+  </div>
+  <span class="sign" aria-hidden="true">Christan</span>
+</footer>
+
+<!-- ===== LIGHTBOX ===== -->
+<style>
+.lb{width:min(1100px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;background:transparent;overflow:visible}
+.lb[open]{display:flex;flex-direction:column;gap:12px;animation:pop .25s cubic-bezier(.2,.7,.2,1)}
+.lb-stage{display:grid;place-items:center;min-height:0}
+.lb-stage video,.lb-stage img{max-width:100%;max-height:calc(100dvh - 120px);width:auto;height:auto;border-radius:16px;background:#000}
+.lb-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.lb-cap strong{display:block;font-weight:500}
+.lb-cap span{font-size:14px;color:var(--mute)}
+.lb-ctrl{display:flex;gap:8px}
+.lb-ctrl .btn{min-height:44px;padding:0 16px}
+</style>
+<dialog class="lb" id="lb" aria-label="Media viewer">
+  <div class="lb-stage" id="lb-stage"></div>
+  <div class="lb-bar">
+    <div class="lb-cap" aria-live="polite"><strong id="lb-t"></strong><span id="lb-k"></span></div>
+    <div class="lb-ctrl">
+      <button class="btn" type="button" id="lb-prev">Previous</button>
+      <button class="btn" type="button" id="lb-next">Next</button>
+      <button class="btn primary" type="button" id="lb-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+/* =====================================================================
+   MEDIA LIST — every ENS piece shown in the Creative Work section.
+   To add a piece: put the files in assets/video, assets/img and
+   (optional) assets/preview, then add one line below.
+   group: "films" | "reels" | "posters" | "feature" (the big inline player)
+   ratio: aspect ratio of the piece, e.g. "9/16", "16/9", "1/1"
+   preview:false — skip the hover loop when there's no file in assets/preview
+   ===================================================================== */
+const MEDIA = [
+  {id:"film-ens-brand", group:"feature", type:"video", ratio:"16/9", dur:33, title:"Unlock the future of education", kind:"Brand film", preview:false},
+  {id:"film-why-ens", group:"films", type:"video", ratio:"16/9", dur:51, title:"Why choose ENS?", kind:"Explainer film"},
+  {id:"logo-reveal-3d", group:"films", type:"video", ratio:"16/9", dur:12, title:"3D logo reveal", kind:"Logo animation"},
+  {id:"logo-reveal-chalkboard", group:"films", type:"video", ratio:"16/9", dur:7, title:"Chalkboard logo reveal", kind:"Logo animation"},
+  {id:"reel-construction", group:"reels", type:"video", ratio:"9/16", dur:56, title:"Construction Management", kind:"Course reel"},
+  {id:"reel-accounting-finance", group:"reels", type:"video", ratio:"9/16", dur:59, title:"Accounting & Financial Management", kind:"Course reel"},
+  {id:"reel-business-tourism", group:"reels", type:"video", ratio:"9/16", dur:65, title:"Business & Tourism Management", kind:"Course reel"},
+  {id:"reel-health-care-en", group:"reels", type:"video", ratio:"9/16", dur:19, title:"Health & Social Care", kind:"Course reel, English"},
+  {id:"reel-health-care-ur", group:"reels", type:"video", ratio:"9/16", dur:19, title:"Health & Social Care", kind:"Course reel, Urdu"},
+  {id:"reel-ens-services", group:"reels", type:"video", ratio:"9/16", dur:26, title:"From application to admission", kind:"Service promo"},
+  {id:"poster-study-at-university", group:"posters", type:"video", ratio:"1/1", dur:10, title:"Dream to study at university", kind:"Animated poster"},
+  {id:"poster-business-management", group:"posters", type:"image", ratio:"1/1", title:"Business management courses", kind:"Social poster", thumb:"poster-business-management-sm.jpg", full:"poster-business-management.jpg", alt:"ENS social poster promoting free business management courses, with a student holding notebooks"}
+];
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = s => Math.floor(s/60) + ":" + String(Math.round(s%60)).padStart(2,"0");
+const kindLine = m => m.kind + (m.dur ? ", " + fmt(m.dur) : "");
+
+/* availability: matches the CV ("from January 2027") until then, and reads
+   "immediately" from 1 January 2027 (Singapore time) onwards */
+if (Date.now() >= Date.UTC(2026, 11, 31, 16)) $$("[data-avail]").forEach(el => { el.textContent = el.dataset.avail; });
+
+/* photo: avatar + About portrait appear only once assets/img/christan.jpg exists */
+const probe = new Image();
+probe.onload = () => document.documentElement.classList.add("has-photo");
+probe.src = "assets/img/christan.jpg";
+
+function card(m){
+  const i = MEDIA.indexOf(m), vid = m.type === "video";
+  const thumb = "assets/img/" + (m.thumb || m.id + ".jpg");
+  return `<button class="m" type="button" data-i="${i}" aria-label="${vid ? "Play" : "View"} ${esc(m.title)}, ${esc(kindLine(m))}">
+    <span class="m-frame" style="aspect-ratio:${m.ratio}">
+      <img src="${thumb}" alt="" loading="lazy" decoding="async">
+      ${vid && m.preview !== false ? `<video muted loop playsinline preload="none" data-src="assets/preview/${m.id}.mp4"></video>` : ""}
+      <span class="play${vid ? "" : " img"}" aria-hidden="true">${vid ? "Play" : "View"}</span>
+    </span>
+    <span class="m-cap"><strong>${esc(m.title)}</strong><span>${esc(kindLine(m))}</span></span>
+  </button>`;
+}
+for (const g of ["films","reels","posters"]) {
+  const el = document.getElementById("g-" + g);
+  if (el) el.innerHTML = MEDIA.filter(m => m.group === g).map(card).join("");
+}
+/* filmstrip: every piece, twice, so the loop is seamless (second copy hidden from screen readers) */
+const strip = MEDIA.map(card).join("");
+$("#track").innerHTML = strip + strip.replaceAll('<button class="m"', '<button class="m" tabindex="-1" aria-hidden="true"');
+
+/* hover previews: short muted loops on devices with a mouse */
+const canPreview = matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches;
+if (canPreview) $$(".m").forEach(b => {
+  const v = b.querySelector("video"); if (!v) return;
+  b.addEventListener("pointerenter", () => { if (!v.src) v.src = v.dataset.src; v.play().then(() => b.classList.add("on")).catch(() => {}); });
+  b.addEventListener("pointerleave", () => { b.classList.remove("on"); v.pause(); try { v.currentTime = 0; } catch (e) {} });
+});
+
+/* reels scroller arrows */
+const reels = $("#g-reels");
+$$("[data-scroll]").forEach(b => b.addEventListener("click", () => {
+  const step = (reels.firstElementChild?.offsetWidth || 220) + 16;
+  reels.scrollBy({left: step * 2 * Number(b.dataset.scroll), behavior: "smooth"});
+}));
+reels.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); reels.scrollBy({left:(e.key === "ArrowRight" ? 1 : -1) * 252, behavior:"smooth"}); }
+});
+
+/* lightbox */
+const lb = $("#lb"), stage = $("#lb-stage");
+let cur = 0, opener = null;
+function show(i){
+  cur = (i + MEDIA.length) % MEDIA.length;
+  const m = MEDIA[cur];
+  $$(".player video").forEach(v => v.pause());
+  stage.innerHTML = m.type === "video"
+    ? `<video controls autoplay playsinline poster="assets/img/${m.id}.jpg" src="assets/video/${m.id}.mp4" aria-label="${esc(m.title)}"></video>`
+    : `<img src="assets/img/${m.full}" alt="${esc(m.alt || m.title)}">`;
+  if (motion) stage.animate([{opacity:0, transform:"scale(.985)"}, {opacity:1, transform:"none"}], {duration:450, easing:"cubic-bezier(.16,.8,.2,1)"});
+  $("#lb-t").textContent = m.title;
+  $("#lb-k").textContent = kindLine(m);
+}
+function openLb(i, from){
+  opener = from || document.activeElement;
+  show(i);
+  if (!lb.open) lb.showModal();
+  document.documentElement.classList.add("locked");
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".m[data-i]");
+  if (b) openLb(Number(b.dataset.i), b);
+});
+$("#lb-prev").addEventListener("click", () => show(cur - 1));
+$("#lb-next").addEventListener("click", () => show(cur + 1));
+$("#lb-close").addEventListener("click", () => lb.close());
+lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+lb.addEventListener("keydown", e => {
+  if (e.target.tagName === "VIDEO") return;
+  if (e.key === "ArrowRight") show(cur + 1);
+  if (e.key === "ArrowLeft") show(cur - 1);
+});
+lb.addEventListener("close", () => {
+  stage.innerHTML = "";
+  document.documentElement.classList.remove("locked");
+  opener?.focus?.();
+});
+
+/* case study modals */
+$$("[data-open]").forEach(b => b.addEventListener("click", () => {
+  const d = document.getElementById(b.dataset.open);
+  d.showModal(); d.scrollTop = 0;
+  document.documentElement.classList.add("locked");
+}));
+$$(".cs").forEach(d => {
+  d.addEventListener("click", e => { if (e.target === d) d.close(); });
+  d.addEventListener("close", () => document.documentElement.classList.remove("locked"));
+  d.querySelectorAll("[data-close]").forEach(c => c.addEventListener("click", () => d.close()));
+  d.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => {
+    e.preventDefault(); d.close();
+    document.querySelector(a.getAttribute("href"))?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"});
+  }));
+});
+
+/* navigation: mobile menu, scrolled state, current section */
+const nav = $("#nav"), menu = $(".menu"), links = $("#links");
+menu.addEventListener("click", () => {
+  const open = links.classList.toggle("open");
+  menu.setAttribute("aria-expanded", open);
+  menu.textContent = open ? "Close" : "Menu";
+});
+links.addEventListener("click", e => {
+  if (e.target.closest("a") && links.classList.contains("open")) { links.classList.remove("open"); menu.setAttribute("aria-expanded","false"); menu.textContent = "Menu"; }
+});
+/* scroll: progress line, nav tuck-away, hero glow and portrait drift (one frame at a time) */
+const root = document.documentElement, motion = root.classList.contains("motion");
+const progress = $(".progress"), hero = $("#home"), portraitEl = $(".portrait");
+let lastY = scrollY, ticking = false;
+function frame(){
+  const y = scrollY, max = root.scrollHeight - innerHeight;
+  progress.style.setProperty("--p", max > 0 ? (y / max).toFixed(4) : 0);
+  nav.classList.toggle("scrolled", y > 8);
+  if (!links.classList.contains("open")) nav.classList.toggle("hide", y > lastY + 2 && y > 520);
+  if (y < lastY - 2) nav.classList.remove("hide");
+  lastY = y;
+  if (motion) {
+    if (y < hero.offsetHeight + 200) hero.style.setProperty("--sy", y.toFixed(1));
+    if (portraitEl && root.classList.contains("has-photo")) {
+      const r = portraitEl.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < innerHeight) {
+        const k = (innerHeight - r.top) / (innerHeight + r.height);
+        portraitEl.style.setProperty("--py", ((k - .5) * -36).toFixed(1) + "px");
+      }
+    }
+  }
+  ticking = false;
+}
+addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, {passive:true});
+frame();
+nav.addEventListener("focusin", () => nav.classList.remove("hide"));
+
+if (motion) {
+  /* soft light that follows the mouse across the opening */
+  if (matchMedia("(hover:hover)").matches) {
+    hero.addEventListener("pointermove", e => {
+      const r = hero.getBoundingClientRect();
+      hero.style.setProperty("--mx", (e.clientX - r.left).toFixed(0) + "px");
+      hero.style.setProperty("--my", (e.clientY - r.top).toFixed(0) + "px");
+    });
+  }
+  /* headings: words rise from behind a mask */
+  const splitWords = (el, by = /\s+/) => {
+    const text = el.textContent.trim();
+    const parts = by === "" ? [...text] : text.split(by);
+    el.setAttribute("aria-label", text);
+    el.innerHTML = parts.map((w, i) => `<span class="w" aria-hidden="true"><span style="--i:${i}">${esc(w)}</span></span>`).join(by === "" ? "" : " ");
+    el.classList.add("sh");
+  };
+  $$("main section:not(.hero) h2").forEach(h => splitWords(h));
+  const sign = $(".sign"); if (sign) { splitWords(sign, ""); sign.classList.remove("sh"); }
+
+  /* everything else glides in, a beat apart, as it reaches the screen */
+  const groups = [".sec-head p, .sec-head .cr-facts", ".about-intro .lead, .about-body > p, .facts", ".principle", ".job",
+    ".card", ".side-list .m", "#g-reels .m", "#g-posters .m", ".block-head", ".sk", ".sg-text, .sg-text + p",
+    ".beyond h3, .beyond > p, .interests li", ".contact .intro, .mail, .clinks li", ".proof > div, .proof-note",
+    ".band-head", ".player figcaption"];
+  const revealSpy = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); revealSpy.unobserve(en.target); } });
+  }, {threshold: 0.12, rootMargin: "0px 0px -6% 0px"});
+  groups.forEach(sel => $$(sel).forEach((el, i) => {
+    el.classList.add("rv"); el.style.setProperty("--dl", Math.min(i * 0.08, 0.48) + "s"); revealSpy.observe(el);
+  }));
+  $$(".sh, .clip").forEach(el => revealSpy.observe(el));
+  if (sign) revealSpy.observe(sign);
+  /* the opening curtain leaves the page once it has lifted */
+  const curtain = $(".curtain");
+  if (curtain) curtain.addEventListener("animationend", e => { if (e.animationName === "cUp") curtain.remove(); });
+}
+const navLinks = $$("#links a");
+const sectionSpy = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (!en.isIntersecting) return;
+    const id = en.target.id === "approach" ? "about" : en.target.id === "singapore" ? "contact" : en.target.id;
+    navLinks.forEach(a => a.getAttribute("href") === "#" + id ? a.setAttribute("aria-current","true") : a.removeAttribute("aria-current"));
+  });
+}, {rootMargin: "-45% 0px -50% 0px"});
+$$("main section[id]").forEach(s => sectionSpy.observe(s));
+
+/* results count up once when they scroll into view */
+const counters = $$("[data-count]");
+if (counters.length && matchMedia("(prefers-reduced-motion:no-preference)").matches) {
+  const paint = (el, n) => { el.textContent = (el.dataset.pre || "") + n + (el.dataset.suf || ""); };
+  counters.forEach(el => paint(el, 0));
+  const countSpy = new IntersectionObserver(entries => {
+    if (!entries.some(e => e.isIntersecting)) return;
+    countSpy.disconnect();
+    $("#proof").classList.add("in");
+    const t0 = performance.now();
+    const tick = t => {
+      const k = Math.min(1, (t - t0) / 1600), ease = 1 - (1 - k) ** 3;
+      counters.forEach(el => paint(el, Math.round(Number(el.dataset.count) * ease)));
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }, {threshold: 0.4});
+  countSpy.observe($("#proof"));
+}
+
+/* copy email */
+const EMAIL = "christanchristofera@gmail.com", copyBtn = $("#copy"), status = $("#copied");
+copyBtn.addEventListener("click", async () => {
+  let ok = false;
+  try { await navigator.clipboard.writeText(EMAIL); ok = true; }
+  catch (e) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = EMAIL; ta.setAttribute("readonly",""); ta.style.cssText = "position:fixed;opacity:0";
+      document.body.append(ta); ta.select(); ok = document.execCommand("copy"); ta.remove();
+    } catch (e2) {}
+  }
+  status.textContent = ok ? "Email address copied to your clipboard." : "Copying isn’t allowed here. Select the address above and copy it.";
+  copyBtn.textContent = ok ? "Copied" : "Copy email";
+  clearTimeout(copyBtn.t); copyBtn.t = setTimeout(() => { copyBtn.textContent = "Copy email"; }, 2600);
+});
+
+/* CV: if the PDF isn't on the server, the buttons ask for it by email instead of breaking */
+const CV = "assets/cv/Christan-Christofer-Asaithambi-CV.pdf";
+if (/^https?:$/.test(location.protocol)) {
+  fetch(CV, {method:"HEAD"}).then(r => {
+    if (!r.ok || !/pdf/i.test(r.headers.get("content-type") || "")) throw new Error("no cv");
+  }).catch(() => $$("[data-cv]").forEach(a => {
+    a.removeAttribute("download");
+    if (a.dataset.cv === "hero") { a.textContent = "Request my CV"; a.href = "#contact"; }
+    else { a.href = "mailto:" + EMAIL + "?subject=CV%20request"; a.querySelector("b").textContent = "Request my CV"; a.querySelector("span").textContent = "By email"; }
+  }));
+}
+}
+</script>
+</body>
+</html>
