@@ -58,9 +58,10 @@ async function start() {
   const res = { noise, font, land, calm, renderer, reel: new Reel('assets/gl/wall.mp4', wall, calm), showreel: new Reel('assets/gl/showreel.mp4', still0, calm), tex: { poster, worker } };
   scenes.hero = new Hero(res);
   measure();
-  bornAt = performance.now();
-  // a slow line, or a reader already on the way down, skips the typing
-  if (performance.now() - opened > 3500 || scrollY > 20) bornAt -= 2900;
+  // a slow line, or a reader already on the way down, skips the opening
+  const skip = performance.now() - opened > 3500 || scrollY > 20;
+  tick(0, 0.016); await drawn();             // the clock starts once the first frame is really on screen
+  bornAt = performance.now() - (skip ? 2900 : 0);
   requestAnimationFrame(loop);
 
   // build the other sets one at a time so the opening never stutters
@@ -68,9 +69,33 @@ async function start() {
     await new Promise((r) => setTimeout(r, 60));
     scenes[k] = new C(res);
     scenes[k].resize(view);
-    try { await renderer.compileAsync(scenes[k].scene, scenes[k].camera); } catch { /* compiled on first use instead */ }
+    try { await renderer.compileAsync(scenes[k].scene, scenes[k].camera); await rehearse(scenes[k]); } catch { /* prepared on first use instead */ }
   }
   onWork(scenes.cinema);
+}
+
+/** Resolves when the graphics chip has finished everything asked of it so far (or after two seconds). */
+function drawn() {
+  const gl = renderer.getContext(), f = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0), t0 = performance.now(); gl.flush();
+  return new Promise((ok) => { const look = () => (gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED && performance.now() - t0 < 2000 ? setTimeout(look, 8) : ok(gl.deleteSync(f))); look(); });
+}
+
+/** Graphics drivers only finish preparing a material the first time it is drawn, which freezes the page for a moment on a
+    first visit. So each new set is drawn once where nobody can see it, 4 pixels wide, one kind of material at a time. */
+let backstage;
+async function rehearse({ scene, camera }) {
+  backstage ??= new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 });
+  const kinds = new Map(), mask = camera.layers.mask;
+  scene.updateMatrixWorld(true);
+  scene.traverseVisible((o) => { for (const m of [o.material].flat()) if (m) { const k = `${m.vertexShader}${m.fragmentShader}${m.type}${o.type}${!!o.isInstancedMesh}`; if (!kinds.has(k)) kinds.set(k, o); } });
+  const shoot = () => { const was = renderer.getRenderTarget(); renderer.setRenderTarget(backstage); renderer.clear(); renderer.render(scene, camera); renderer.setRenderTarget(was); };
+  for (const o of kinds.values()) {
+    const m = o.layers.mask, c = o.frustumCulled;
+    o.layers.set(31); camera.layers.set(31); o.frustumCulled = false;
+    try { shoot(); } finally { o.layers.mask = m; o.frustumCulled = c; camera.layers.mask = mask; }
+    await drawn(); await new Promise((ok) => setTimeout(ok, 24));
+  }
+  shoot(); await drawn();
 }
 
 function measure() {
@@ -181,7 +206,7 @@ new ResizeObserver(() => film && layout()).observe(document.querySelector('main'
 
 // For checking single frames: draws the film at a scroll position and time.
 window.__film = {
-  hold() { heldFrame = true; }, ready: () => Object.keys(scenes).length === 5,
+  hold() { heldFrame = true; }, rehearse, ready: () => Object.keys(scenes).length === 5,
   at(pos, t = 8, w = null) { scrollTo(0, pos); y = scrollY; fade = 1; cut = 0; if (w) Object.assign(ptr, w); for (let i = 0; i < (window.__steps||24); i++) tick(t + i * 0.05, 0.05); },
   view: () => view, acts: () => acts,
   run(from, to) { fade = 1; y = scrollY; const r = film.render; film.render = () => {}; for (let k = from; k < to - 0.034; k += 0.0333) tick(k, 0.0333); film.render = r; tick(to, 0.0333); },
