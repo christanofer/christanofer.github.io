@@ -1,7 +1,7 @@
 # Christan Christofer Asaithambi: portfolio
 
-One scroll, five sets: my name with the sun rising behind it and a figure working on top of it, a cinema, a
-restaurant kitchen, a globe that works as a clock, and Singapore at dawn.
+One scroll, five sets: my name with the sun rising behind it and a figure working on top of it, a
+restaurant kitchen, a cinema, a globe that works as a clock, and Singapore at dawn.
 
 ## Run it
 The page needs a small web server (double-clicking index.html will not load the 3D scenes):
@@ -28,6 +28,9 @@ Singapore time (`data-avail` in `index.html`, date in `js/ui.js`).
 
 Full videos are in `assets/video`. The cinema opens on `assets/gl/showreel.mp4`, a 12-second
 cut of the ENS work. The cinema wall plays `assets/gl/wall.mp4`. If you replace a video, remake both.
+
+## Link preview
+LinkedIn and WhatsApp show `assets/img/preview.jpg` when the link is shared.
 
 ## The previous website
 The site that was here before is kept complete in the branch `backup-old-site-2026-12-24`.

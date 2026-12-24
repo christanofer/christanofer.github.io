@@ -18,7 +18,7 @@ const canvas = $('film');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const WARM = new THREE.Color(3.4, 1.42, 0.36), DARK = new THREE.Color(0, 0, 0);
 // what the change into each scene looks like: swallowed by light, or lights off
-const CHANGE = { cinema: WARM, pass: DARK, globe: WARM, skyline: DARK };
+const CHANGE = { pass: DARK, cinema: WARM, globe: WARM, skyline: DARK };
 
 initUI(cutTo);
 
@@ -29,7 +29,7 @@ const texture = (url, srgb = true) => new Promise((ok) => {
   }, undefined, () => ok(new THREE.Texture()));
 });
 
-let film, renderer, scenes = {}, acts = [], view, active = null;
+let film, renderer, running = false, reels = null, scenes = {}, acts = [], view, active = null;
 let fade = 0, cut = 0, cutting = null, quality = 1, slow = 0, frames = 0, heldFrame = false, paused = false, was = '', still = 0;
 const ptr = { x: 0, y: 0, tx: 0, ty: 0, px: 0, py: 0, over: false };
 let y = scrollY, last = 0, bornAt = 0;
@@ -56,16 +56,21 @@ async function start() {
   const noise = makeNoise();
   film = new Film(renderer, noise);
   const res = { noise, font, land, calm, renderer, reel: new Reel('assets/gl/wall.mp4', wall, calm), showreel: new Reel('assets/gl/showreel.mp4', still0, calm), tex: { poster, worker } };
-  scenes.hero = new Hero(res);
+  scenes.hero = new Hero(res); if (!calm) reels = [res.showreel, res.reel];
   measure();
+  // a link straight to one part, including the names the old site used
+  const names = { creative: 'work', projects: 'results', experience: 'journey', ops: 'results' }, name = location.hash.slice(1), aim = name ? $(names[name] || name) : null;
+  if (aim?.closest('main')) arrive(aim);
   // a slow line, or a reader already on the way down, skips the opening
   const skip = performance.now() - opened > 3500 || scrollY > 20;
   tick(0, 0.016); await drawn();             // the clock starts once the first frame is really on screen
   bornAt = performance.now() - (skip ? 2900 : 0);
-  requestAnimationFrame(loop);
+  running = true; requestAnimationFrame(loop);
 
   // build the other sets one at a time so the opening never stutters
-  for (const [k, C] of [['cinema', Cinema], ['pass', Pass], ['globe', Globe], ['skyline', Skyline]]) {
+  const sets = [['pass', Pass], ['cinema', Cinema], ['globe', Globe], ['skyline', Skyline]], here = acts.find((a) => scrollY + view.vh / 2 < a.top + a.h)?.key;
+  sets.sort((a, b) => (b[0] === here) - (a[0] === here));    // whoever arrives halfway gets that set first
+  for (const [k, C] of sets) {
     await new Promise((r) => setTimeout(r, 60));
     scenes[k] = new C(res);
     scenes[k].resize(view);
@@ -153,6 +158,8 @@ function tick(t, dt) {
   root.style.setProperty('--flood', Math.max(flood, cut).toFixed(3));
 
   document.body.classList.toggle('deep', scrollY > view.vh * 0.5);
+  // the two big videos are only fetched once the screening room is near
+  if (reels) { const room = acts.find((a) => a.key === 'cinema'); if (room && y > room.top - view.vh * 2.5) { reels.forEach((r) => r.load()); reels = null; } }
 
 
   const sc = scenes[act.key];
@@ -176,13 +183,15 @@ function adapt(dt) {
   if (performance.now() - bornAt > 4800 && avg > 0.025 && view.dpr > 0.9) { quality *= Math.max(avg > 0.04 ? 0.7 : 0.84, 0.85 / view.dpr); measure(); }
 }
 
+function arrive(el) {
+  const into = { home: 0, work: 0.42, results: 0.06, skills: 0.18, about: 0.2, contact: 1 }[el.id] ?? 0.04;   // how far inside the scene to land
+  scrollTo(0, el.getBoundingClientRect().top + scrollY + into * innerHeight);
+  y = scrollY;
+}
+
 /** Menu links cut to a scene like an edit, instead of rushing the film past. */
 function cutTo(el) {
-  const go = () => {
-    const into = { home: 0, work: 0.42, results: 0.06, skills: 0.18, about: 0.2, contact: 1 }[el.id] ?? 0.04;   // how far inside the scene to land
-    scrollTo(0, el.getBoundingClientRect().top + scrollY + into * innerHeight);
-    y = scrollY;
-  };
+  const go = () => arrive(el);
   if (!view || calm) return go();
   cutting = () => { cutting = null; go(); };
 }
@@ -215,5 +224,5 @@ window.__film = {
 
 start().catch((e) => {           // anything missing: fall back to the plain, readable page
   console.warn('The film could not start:', e.message);
-  if (!scenes.hero) { document.body.classList.remove('gl'); document.querySelector('.hero .pane').style.opacity = ''; }
+  if (!running) { document.body.classList.remove('gl'); document.querySelector('.hero .pane').style.opacity = ''; }
 });
