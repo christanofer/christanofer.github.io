@@ -2,1398 +2,258 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Christan Christofer Asaithambi – Portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for an early-career business operations and analytics candidate looking for roles in Singapore. Visitors see a portrait and a row of real operations results, read case studies in pop-up windows, watch marketing videos and posters in a gallery with a lightbox, and find sections on work approach, why Singapore and interests. Grand, elegant dark charcoal design with oversized light headlines, a short cinematic opening, scroll animations, a moving strip of video work, a soft warm glow and a single orange accent, like a designer's résumé site or personal homepage.">
-<meta name="description" content="Christan Christofer Asaithambi: business operations, business analytics and business development. MSc International Management, University of Leicester. Singapore Work Holiday Pass holder, available to work full-time in Singapore.">
+<title>Christan Christofer Asaithambi</title>
+<meta name="claude:search" content="A cinematic personal portfolio website for Christan Christofer Asaithambi, covering creative video work, restaurant operations results, skills, career journey and contact details. Visitors scroll through one continuous 3D film in black and warm orange: a name in black letters on the horizon at sunrise with a silhouetted figure working on a laptop on top of it, a screening room of playing reels, a kitchen pass with order tickets, a globe with a clock dial, and a city skyline at dawn.">
+<meta name="description" content="Christan is an MSc International Management graduate with UK experience in restaurant operations and marketing content. Open to roles in Singapore.">
 <meta property="og:title" content="Christan Christofer Asaithambi – Portfolio">
-<meta property="og:description" content="Business operations, analytics and business development. Singapore Work Holiday Pass holder, available full-time. No sponsorship needed.">
+<meta property="og:description" content="Restaurant operations and marketing content. Singapore Work Holiday Pass holder, no sponsorship needed.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#151413">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23151413'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23f27a3c'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-/* ===== DESIGN TOKENS — change colours and fonts here ===== */
-@font-face{font-family:"Space Grotesk";src:url("assets/fonts/space-grotesk-variable.woff2") format("woff2");font-weight:300 700;font-display:swap}
-@font-face{font-family:"Inter";src:url("assets/fonts/inter-variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:dark;--bg:#151413;--panel:#1c1b19;--raise:#262421;--line:#2f2d2a;--ink:#efece6;--soft:#cfcac1;--mute:#a19d95;--acc:#f27a3c;--acc-hi:#ff8e55;--acc-ink:#1b0e06;--r:16px;--max:1240px;--pad:clamp(18px,4.5vw,48px);--disp:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;--body:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-html.locked{overflow:hidden}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-h1,h2,h3{font-family:var(--disp);font-weight:400;letter-spacing:-.03em;line-height:1.05;margin:0}
-p{margin:0 0 1em}a{color:inherit}img,video{display:block;max-width:100%}ul,ol{margin:0;padding:0}
-.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
-section{padding-block:clamp(96px,13vw,180px);border-top:1px solid var(--line)}
-.photo-only{display:none}
-section h2{font-size:clamp(2.5rem,5.4vw,4.9rem);letter-spacing:-.045em;max-width:15ch}
-.mute{color:var(--mute)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--line);font:500 15px/1 var(--body);text-decoration:none;background:transparent;color:var(--ink);cursor:pointer;transition:background-color .25s,border-color .25s,color .25s}
-.btn:hover{border-color:var(--ink)}.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}.btn.primary:hover{background:var(--acc-hi);border-color:var(--acc-hi)}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
-::selection{background:var(--acc);color:var(--acc-ink)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.chip{display:inline-flex;align-items:center;gap:8px;font:500 13px/1 var(--body);padding:7px 12px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
-.chip.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
-/* ===== MOTION (all of it switches off for people who ask their device to reduce motion) ===== */
-.ease{transition-timing-function:cubic-bezier(.16,.8,.2,1)}
-.motion .rv{opacity:0;transform:translateY(36px);transition:opacity 1s cubic-bezier(.16,.8,.2,1),transform 1.15s cubic-bezier(.16,.8,.2,1);transition-delay:var(--dl,0s)}
-.motion .rv.in{opacity:1;transform:none}
-.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .03em .16em;margin:0 -.03em -.16em}
-.w>span{display:inline-block}
-.motion .sh .w>span{transform:translateY(112%);transition:transform 1.15s cubic-bezier(.16,.8,.2,1);transition-delay:calc(var(--i)*.06s)}
-.motion .sh.in .w>span{transform:none}
-.motion .clip{clip-path:inset(9% 9% 9% 9% round 28px);transition:clip-path 1.6s cubic-bezier(.16,.8,.2,1)}
-.motion .clip.in{clip-path:inset(0 0 0 0 round 28px)}
-.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:70;background:var(--acc);transform-origin:left;transform:scaleX(var(--p,0));pointer-events:none}
-.curtain{display:none}
-.motion:not(.seen) .curtain{display:flex;position:fixed;inset:0;z-index:100;align-items:center;justify-content:center;background:#100f0e;animation:cUp .6s cubic-bezier(.76,0,.24,1) .55s forwards}
-.c-in{display:flex;flex-direction:column;align-items:flex-start}
-.c-name{font:300 clamp(26px,4vw,46px)/1.1 var(--disp);letter-spacing:-.04em;color:var(--ink);opacity:0;transform:translateY(18px);animation:cName .45s cubic-bezier(.16,.8,.2,1) .05s forwards}
-.c-line{align-self:stretch;height:1px;margin-top:18px;background:var(--acc);transform:scaleX(0);transform-origin:left;animation:cLine .45s cubic-bezier(.65,0,.35,1) .1s forwards}
-@keyframes cUp{to{transform:translateY(-100%)}}
-@keyframes cName{to{opacity:1;transform:none}}
-@keyframes cLine{to{transform:none}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-<script>
-/* boot: decide once, before anything paints, whether to animate and whether to play the opening */
-(function(d){try{var calm=matchMedia("(prefers-reduced-motion:reduce)").matches;if(calm)return;d.classList.add("motion");var seen=false;try{seen=!!sessionStorage.getItem("cca-intro");sessionStorage.setItem("cca-intro","1")}catch(e){seen=true}if(seen)d.classList.add("seen");else d.style.setProperty("--intro","0.75s")}catch(e){}})(document.documentElement);
-</script>
+<meta property="og:url" content="https://christanofer.github.io/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080504">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080504'/%3E%3Ccircle cx='16' cy='17' r='9' fill='%23f27a3c'/%3E%3Crect y='20' width='32' height='12' fill='%23080504'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="curtain" aria-hidden="true"><div class="c-in"><span class="c-name">Christan Christofer Asaithambi</span><span class="c-line"></span></div></div>
-<div class="progress" aria-hidden="true"></div>
 
-<!-- ===== NAVIGATION ===== -->
-<style>
-.nav{position:sticky;top:0;z-index:50;background:rgba(21,20,19,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid transparent;transition:border-color .25s,transform .6s cubic-bezier(.16,.8,.2,1)}
-.nav.hide{transform:translateY(-100%)}
-.nav.scrolled{border-bottom-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
-.brand{font:500 16px/1 var(--disp);letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.links{display:flex;gap:2px;list-style:none}
-.links a{position:relative;display:block;padding:10px 12px;font-size:14px;color:var(--mute);text-decoration:none;border-radius:8px;transition:color .2s}
-.links a:hover,.links a[aria-current]{color:var(--ink)}
-.links a[aria-current]::after{content:"";position:absolute;left:50%;bottom:2px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--acc)}
-.menu{display:none}
-@media (max-width:960px){
- .menu{display:inline-flex;min-height:44px;padding:0 18px}
- .links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;padding:6px var(--pad) 18px;background:var(--bg);border-bottom:1px solid var(--line)}
- .links.open{display:flex}
- .links a{padding:13px 0;font-size:17px}
- .links a[aria-current]::after{left:-12px;top:50%;bottom:auto;margin:-2px 0 0}
-}
-</style>
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a class="brand" href="#home">Christan Christofer Asaithambi</a>
-    <nav aria-label="Primary">
-      <button class="btn menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
-      <ul class="links" id="links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#creative">Creative Work</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
+<a class="skip" href="#work">Skip to the work</a>
+<canvas id="film" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="brand" href="#home">Christan Christofer Asaithambi</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#work">Creative work</a>
+    <a href="#results">Operations</a>
+    <a href="#skills">Skills</a>
+    <a href="#journey">Journey</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <main>
 
-<!-- ===== HERO ===== -->
-<style>
-.hero{position:relative;overflow:clip;border-top:0;padding-block:clamp(56px,8vw,120px) clamp(72px,9vw,128px)}
-.hero::before{content:"";position:absolute;pointer-events:none;width:min(1200px,130vw);aspect-ratio:1;right:-30%;top:-50%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,122,60,.17),rgba(242,122,60,0));transform:translate3d(0,calc(var(--sy,0)*.32px),0)}
-.spot{position:absolute;left:0;top:0;z-index:0;width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(242,122,60,.11),rgba(242,122,60,0));opacity:0;transform:translate3d(var(--mx,50vw),var(--my,30vh),0);transition:opacity .6s,transform .35s ease-out}
-.hero:hover .spot{opacity:1}
-.hero::after{content:"";position:absolute;pointer-events:none;width:min(800px,110vw);aspect-ratio:1;left:-25%;bottom:-45%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,122,60,.07),rgba(242,122,60,0))}
-.hero>.wrap{position:relative;z-index:1}
-.hello{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:clamp(32px,4.6vw,60px)}
-.has-photo .avatar{display:block;width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
-.avail{display:inline-flex;align-items:center;gap:10px;margin:0;padding:9px 17px 9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(21,20,19,.5);font-size:14px;color:var(--soft)}
-.dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--acc);animation:pulse 2.8s ease-out infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,122,60,.5)}70%,100%{box-shadow:0 0 0 9px rgba(242,122,60,0)}}
-.hero h1{font-size:clamp(3rem,7.3vw,7.4rem);font-weight:300;line-height:.97;letter-spacing:-.058em;max-width:16ch;margin-bottom:clamp(40px,5vw,64px)}
-.hero-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px clamp(40px,6vw,96px);align-items:end}
-.lede{font-size:clamp(17px,1.4vw,20px);color:var(--soft);max-width:50ch;margin:0}
-.hero-actions{justify-self:end;display:flex;flex-direction:column;align-items:flex-end;gap:22px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.ctas .btn{min-height:54px;padding:0 28px;font-size:16px}
-.social{display:flex;flex-wrap:wrap;gap:6px 24px;margin:0;font-size:15px}
-.social a{color:var(--mute);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:5px;transition:color .2s,text-decoration-color .2s}
-.social a:hover{color:var(--ink);text-decoration-color:var(--acc)}
-.rise{animation:rise 1.2s cubic-bezier(.16,.8,.2,1) both;animation-delay:calc(var(--intro,0s) + var(--dl,0s))}.d2{--dl:.5s}.d3{--dl:.65s}
-.motion .hero h1 .w>span{animation:wordUp 1.25s cubic-bezier(.16,.8,.2,1) both;animation-delay:calc(var(--intro,0s) + .12s + var(--i)*.07s)}
-@keyframes wordUp{from{transform:translateY(112%)}}
-@keyframes rise{from{opacity:0;transform:translateY(28px)}}
-/* results band */
-.proof{display:grid;grid-template-columns:minmax(0,1.7fr) repeat(4,minmax(0,1fr));margin-top:clamp(72px,9vw,128px);border-top:1px solid var(--line)}
-.proof>div{padding:28px 24px 0 0}
-.proof>div+div{padding-left:24px;border-left:1px solid var(--line)}
-.proof dt{font-size:14px;color:var(--mute);margin-bottom:12px}
-.proof dd{margin:0;font:300 clamp(40px,4.6vw,70px)/1 var(--disp);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
-.proof em{font-style:normal;color:var(--acc)}
-.arr{font-weight:300;color:var(--mute);margin:0 .1em}
-.bars{display:grid;gap:7px;margin-top:18px;max-width:320px}
-.bar{display:grid;grid-template-columns:48px minmax(0,1fr) 28px;align-items:center;gap:10px;font-size:12.5px;color:var(--mute)}
-.bar i{display:block;height:6px;border-radius:6px;background:var(--raise);position:relative;overflow:hidden}
-.bar i::after{content:"";position:absolute;inset:0;width:var(--w);background:#6b655d;border-radius:6px;transform-origin:left;animation:grow 1.4s .5s cubic-bezier(.2,.7,.2,1) both}
-.bar.after i::after{background:var(--acc)}
-.bar b{font-weight:500;color:var(--soft);text-align:right}
-@keyframes grow{from{transform:scaleX(0)}}
-.motion .proof .bar i::after,.motion .card .bar i::after{animation:none;transform:scaleX(0);transition:transform 1.6s cubic-bezier(.2,.7,.2,1) .4s}
-.motion .proof.in .bar i::after,.motion .card.in .bar i::after{transform:none}
-.proof-note{grid-column:1/-1;margin:24px 0 0;font-size:13.5px;color:var(--mute)}
-@media (max-width:1000px){.proof{grid-template-columns:repeat(2,minmax(0,1fr))}.proof>div:first-child{grid-column:1/-1}.proof>div{padding:24px 0 0;border-left:0!important;padding-left:0!important}.proof>div:nth-child(odd):not(:first-child){padding-right:16px}}
-@media (max-width:860px){.hero-row{grid-template-columns:minmax(0,1fr)}.hero-actions{justify-self:start;align-items:flex-start}}
-</style>
-<section id="home" class="hero" aria-labelledby="hero-h">
-  <div class="spot" aria-hidden="true"></div>
-  <div class="wrap">
-    <div class="hello rise">
-      <!-- PHOTO: save your portrait as assets/img/christan.jpg and it appears here and in About -->
-      <img class="avatar photo-only" src="assets/img/christan-avatar.jpg" alt="" width="92" height="92">
-      <p class="avail"><span class="dot" aria-hidden="true"></span>Singapore | Work Holiday Pass Holder | <span data-avail="Available Immediately">Available from January 2027</span></p>
-    </div>
-    <h1 id="hero-h"><span class="w"><span style="--i:0">Content</span></span> <span class="w"><span style="--i:1">that</span></span> <span class="w"><span style="--i:2">connects.</span></span><br><span class="w"><span style="--i:3">Operations</span></span> <span class="w"><span style="--i:4">that</span></span> <span class="w"><span style="--i:5">work.</span></span></h1>
-    <div class="hero-row">
-      <p class="lede rise d2">I’m Christan, an MSc International Management graduate. In the UK, I made course reels, films and posters for an education company, and I ran busy restaurant shifts as a Shift Manager. Now I want to bring both skills to a growing team in Singapore.</p>
-      <div class="hero-actions rise d3">
-        <div class="ctas">
-          <a class="btn primary" href="#creative">Explore my work</a>
-        </div>
-        <p class="social">
-          <a href="https://www.linkedin.com/in/christan-christofer-asaithambi-055506255/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/christanofer" target="_blank" rel="noopener">GitHub</a>
-        </p>
-      </div>
-    </div>
-
-    <dl class="proof" id="proof" aria-label="Results as Shift Manager at Popeyes Louisiana Kitchen">
-      <div>
-        <dt>Food wastage</dt>
-        <dd>7% <span class="arr" aria-hidden="true">→</span><span class="sr">reduced to</span> <em>2%</em></dd>
-        <div class="bars" aria-hidden="true">
-          <div class="bar"><span>Before</span><i style="--w:100%"></i><b>7%</b></div>
-          <div class="bar after"><span>After</span><i style="--w:28.6%"></i><b>2%</b></div>
-        </div>
-      </div>
-      <div><dt>Efficiency gain</dt><dd data-count="25" data-pre="+" data-suf="%">+25%</dd></div>
-      <div><dt>SOP compliance</dt><dd data-count="100" data-suf="%">100%</dd></div>
-      <div><dt>Staff trained</dt><dd data-count="100" data-suf="+">100+</dd></div>
-      <div><dt>Led per shift</dt><dd data-count="12">12</dd></div>
-      <p class="proof-note">Results from my time as Shift Manager at Popeyes Louisiana Kitchen, Birmingham. Wastage was tracked in Excel, SOP compliance was measured in audits, and staff were trained across three stores. The efficiency gain was a team result I contributed to.</p>
-    </dl>
+<!-- ================= Opening ================= -->
+<section class="act hero" id="home" data-act="hero">
+  <div class="pane">
+    <h1><span>Content that connects.</span> <span>Operations that work.</span></h1>
+    <p class="who">I’m Christan, an MSc International Management graduate with more than two years in UK restaurant operations and hands-on marketing work.</p>
+    <p class="right"><b>Singapore Work Holiday Pass holder</b>Approved, no sponsorship needed.<br><span data-avail="Available immediately, full-time.">Available from January 2027, full-time.</span></p>
+    <p class="links"><a class="btn" href="#work">See my work</a> <a class="btn quiet" href="#contact">Contact me</a></p>
   </div>
 </section>
 
-<!-- ===== FILMSTRIP (real ENS work, slowly moving) ===== -->
-<style>
-.band{display:none}
-.band-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-bottom:26px}
-.band-head p{margin:0;font-size:15px;color:var(--mute)}
-.band-head a{font-size:15px;font-weight:500;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:5px;text-decoration-thickness:2px}
-.track{display:flex;gap:16px;width:max-content;animation:slide 80s linear infinite}
-.band:hover .track,.track:focus-within{animation-play-state:paused}
-@keyframes slide{to{transform:translateX(calc(-50% - 8px))}}
-.track .m{flex:none;align-items:flex-start}
-.track .m-frame{height:clamp(190px,21vw,280px);border-radius:14px}
-.track .m-cap,.track .play{display:none}
-@media (prefers-reduced-motion:reduce){.band{overflow-x:auto}}
-</style>
-<div class="band" aria-label="Selected creative work, moving strip">
-  <div class="wrap band-head"><p>Selected content I made for ENS: course reels, films and posters</p><a href="#creative">See it all</a></div>
-  <div class="track" id="track"></div>
+<!-- ================= Screening room ================= -->
+<section class="act" id="work" data-act="cinema">
+  <div class="pane cine">
+    <div class="lede">
+      <h2>Content that connects</h2>
+      <p>As a part-time marketing intern at Education Network Service (ENS) in Birmingham, I made reels, films, logo animations and posters in English and Urdu. Engagement went up about 30% across three social platforms.</p>
+      <p class="links"><button class="btn quiet" data-open="creative">Read the case study</button></p>
+    </div>
+    <div class="now" id="now">
+      <p><b id="nowTitle">Unlock the future of education</b><span id="nowKind">Brand film, 0:33</span></p>
+      <button class="btn" id="nowPlay">Play with sound</button>
+      <button class="btn quiet" data-open="all">See all 12 pieces</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Kitchen pass: results, then skills ================= -->
+<div class="act" data-act="pass">
+  <section id="results">
+    <div class="pane results">
+      <div class="lede">
+        <h2>Operations that work</h2>
+        <p class="drop"><span id="waste">7%</span> <small>of stock wasted</small></p>
+        <p>Each box is 1% of our stock at Popeyes in Birmingham. The glowing ones went in the bin. I counted stock every Monday, checked it against Oracle, used the oldest first and tracked wastage in Excel.</p>
+        <ul class="facts">
+          <li><b>25%</b> better operational efficiency, a team result I contributed to</li>
+          <li><b>100%</b> SOP compliance in audits</li>
+          <li><b>100+</b> staff trained across three stores</li>
+          <li><b>12</b> people led on each shift</li>
+        </ul>
+        <p class="links"><button class="btn" data-open="ops">Read the case study</button></p>
+      </div>
+    </div>
+  </section>
+  <section id="skills">
+    <div class="pane skills">
+      <h2 class="sr">What I work with</h2>
+      <div class="group" data-group="0"><h3>Business and operations</h3><p>What I used to run shifts: rotas, stock, purchase orders, SOPs, training and weekly reports.</p></div>
+      <div class="group" data-group="1"><h3>Data and analytics</h3><p>I’m building these through the Applied AI &amp; Data Intelligence certification from IIT Patna. <button class="text" data-open="data">Read the case study</button></p></div>
+      <div class="group" data-group="2"><h3>Digital and creative</h3><p>Used during my marketing internship at ENS, for reels, films, posters and the company’s Google listing.</p></div>
+      <ul id="toolList" class="toolbox"></ul>
+    </div>
+  </section>
 </div>
 
-<!-- ===== CREATIVE WORK (real ENS media) ===== -->
-<style>
-.creative .sec-head{margin-bottom:clamp(40px,5vw,64px)}
-.cr-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;list-style:none}
-.feature{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(40px,5vw,64px);margin-bottom:clamp(72px,9vw,120px)}
-.player{margin:0}
-.player video{width:100%;aspect-ratio:16/9;border-radius:28px;background:#000;border:1px solid var(--line);box-shadow:0 60px 120px -60px rgba(242,122,60,.35)}
-.player figcaption{flex-direction:row;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin-top:18px}
-.player figcaption strong{font:400 clamp(20px,2vw,26px)/1.2 var(--disp);letter-spacing:-.03em}
-.player figcaption,.m-cap{display:flex;flex-direction:column;gap:2px;margin-top:12px}
-.player strong,.m-cap strong{font-weight:500;font-size:15.5px;color:var(--ink)}
-.player span,.m-cap span{font-size:14px;color:var(--mute)}
-.side{display:flex;flex-direction:column;gap:18px}
-.side h3,.block h3{font-size:24px;letter-spacing:-.03em;margin-bottom:6px}
-.side>div>p,.block-head p{margin:0;font-size:15px;color:var(--mute);max-width:56ch}
-.side-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.side{gap:24px}
-@media (max-width:760px){.side-list{grid-template-columns:minmax(0,1fr)}}
-.block{margin-bottom:clamp(64px,8vw,104px)}
-.block:last-child{margin-bottom:0}
-.block-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:24px}
-.arrows{display:flex;gap:8px;flex:none}
-.arrows .btn{width:48px;padding:0;font-size:18px}
-.reels{display:grid;align-items:start;grid-auto-flow:column;grid-auto-columns:clamp(190px,21vw,236px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
-.reels>*{scroll-snap-align:start}
-.posters{display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:820px}
-/* media card */
-.m{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
-.m-frame{position:relative;display:block;overflow:hidden;border-radius:16px;border:1px solid var(--line);background:#000;transition:border-color .25s}
-.m-frame img,.m-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.m-frame img{transition:transform 1s cubic-bezier(.16,.8,.2,1)}
-.m:hover .m-frame img{transform:scale(1.05)}
-.m-frame video{opacity:0;transition:opacity .25s}
-.m.on .m-frame video{opacity:1}
-.play{position:absolute;left:10px;bottom:10px;padding:7px 12px 7px 26px;border-radius:999px;background:rgba(21,20,19,.82);font-size:13px;font-weight:500;color:var(--ink);transition:background-color .2s,color .2s}
-.play::before{content:"";position:absolute;left:12px;top:50%;margin-top:-5px;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
-.play.img::before{width:7px;height:7px;border:2px solid currentColor;border-radius:50%;margin-top:-5.5px}
-.m:hover .play,.m:focus-visible .play{background:var(--acc);color:var(--acc-ink)}
-.m:hover .m-frame{border-color:#4a4640}
-/* tools: "Made with" cards that highlight the work made with each tool */
-.kit{margin:0 0 clamp(56px,7vw,88px)}
-.kit-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 20px;margin-bottom:18px}
-.kit-head h3{font-size:24px;letter-spacing:-.03em;margin:0}
-.kit-head p{margin:0;font-size:14px;color:var(--mute)}
-.kit-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.tool{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);font:inherit;text-align:left;cursor:pointer;overflow:hidden;transition:border-color .3s,background-color .3s,transform .35s cubic-bezier(.16,.8,.2,1)}
-.tool:hover{border-color:#4a4640;transform:translateY(-3px)}
-.tool:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.tool::after{content:"";position:absolute;inset:0;background:radial-gradient(140px 70px at var(--gx,50%) 0%,rgba(242,122,60,.2),transparent 70%);opacity:0;transition:opacity .35s;pointer-events:none}
-.tool:hover::after,.tool[aria-pressed="true"]::after{opacity:1}
-.tool .ic{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:12px;background:var(--raise);color:var(--soft);transition:background-color .35s,color .35s,transform .45s cubic-bezier(.34,1.56,.64,1)}
-.tool:hover .ic{transform:rotate(-6deg) scale(1.06)}
-.tool .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.tool b{display:block;font-weight:500;font-size:15px;line-height:1.25}
-.tool small{display:block;font-size:12.5px;line-height:1.3;color:var(--mute)}
-.tool .n{font:400 24px/1 var(--disp);letter-spacing:-.03em;color:var(--mute);transition:color .35s}
-.tool[aria-pressed="true"]{border-color:var(--acc);background:var(--raise)}
-.tool[aria-pressed="true"] .ic{background:var(--acc);color:var(--acc-ink)}
-.tool[aria-pressed="true"] .n{color:var(--acc)}
-.motion .tool[aria-pressed="true"] .ic svg *{stroke-dasharray:1;animation:draw .8s cubic-bezier(.65,0,.35,1)}
-.tool .ic.lg,.tool[aria-pressed="true"] .ic.lg{background:none}
-.tool .ic.lg img{display:block;width:100%;height:100%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))}
-.motion .tool[aria-pressed="true"] .ic.lg{animation:pop .6s cubic-bezier(.34,1.56,.64,1)}
-@keyframes pop{0%{transform:scale(.7)}60%{transform:scale(1.14)}100%{transform:none}}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-.motion .kit-row .tool{animation:toolIn .9s cubic-bezier(.16,.8,.2,1) backwards paused;animation-delay:calc(var(--k,0)*90ms)}
-.motion .kit-row.in .tool{animation-play-state:running}
-@keyframes toolIn{from{opacity:0;transform:translateY(28px) scale(.94)}to{opacity:1;transform:none}}
-.kit-status{min-height:1.5em;margin:14px 0 0;font-size:14px;color:var(--soft)}
-.kit-status b{font-weight:500;color:var(--acc)}
-/* made-with line under each piece */
-.m-cap .m-tools,.player .m-tools{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12.5px;color:var(--soft)}
-.player .m-tools{flex-basis:100%;margin-top:2px}
-.m-tools i{display:inline-flex;align-items:center;gap:6px;font-style:normal;transition:color .3s}
-.m-tools i::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--mute);transition:background-color .3s,transform .3s}
-.m-tools i.on{color:var(--ink)}
-.m-tools i.on::before{background:var(--acc);transform:scale(1.4)}
-.m-tools i.lg::before{display:none}
-.m-tools i img{display:block;width:16px;height:16px;transition:transform .3s}
-.m-tools i.on img{transform:scale(1.2)}
-/* highlight and dim */
-.m-frame{transition:border-color .3s,opacity .5s cubic-bezier(.16,.8,.2,1),filter .5s,transform .5s cubic-bezier(.16,.8,.2,1),box-shadow .5s}
-.m-cap{transition:opacity .5s}
-.m.dim .m-frame{opacity:.22;filter:grayscale(1);transform:scale(.96)}
-.m.dim .m-cap{opacity:.4}
-.m.dim:hover .m-frame{opacity:.6}
-.m.hit .m-frame{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 28px 60px -30px rgba(242,122,60,.6)}
-.player video,.motion .player video.clip{transition:clip-path 1.6s cubic-bezier(.16,.8,.2,1),opacity .5s,filter .5s,border-color .3s,box-shadow .5s}
-.player.dim video{opacity:.22;filter:grayscale(1)}
-.player.dim figcaption>*{opacity:.4;transition:opacity .5s}
-.player.hit video{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 60px 120px -60px rgba(242,122,60,.5)}
-@media (max-width:640px){.kit-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tool{padding:12px 14px;gap:10px;grid-template-columns:auto minmax(0,1fr);row-gap:12px}.tool .ic{width:40px;height:40px}.tool .n{font-size:20px;grid-column:2;grid-row:1;justify-self:end}.tool .tx{grid-column:1/-1;grid-row:2}}
-@media (max-width:900px){.feature{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:560px){.posters{grid-template-columns:minmax(0,1fr)}.block-head{flex-wrap:wrap}}
-</style>
-<section id="creative" class="creative" aria-labelledby="cr-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <h2 id="cr-h">Digital content &amp; creative marketing</h2>
-      </div>
-      <div>
-        <p>Real work from my part-time marketing internship at Education Network Service (ENS) in Birmingham, January to March 2025. Course reels were made in Canva, posters in Canva and Photoshop, and films and logo animations in Adobe Premiere Pro and After Effects, with Filmora for music, quick edits and final renders.</p>
-        <ul class="cr-facts" aria-label="Formats">
-          <li class="chip">9:16 reels</li><li class="chip">16:9 films</li><li class="chip">1:1 posters</li><li class="chip">English and Urdu</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="kit" id="kit">
-      <div class="kit-head">
-        <h3>Made with</h3>
-        <p>Tap a tool to see the work I made with it.</p>
-      </div>
-      <div class="kit-row" id="kit-row" role="group" aria-label="Show work by tool"></div>
-      <p class="kit-status" id="kit-status" aria-live="polite"></p>
-    </div>
-
-    <div class="feature">
-      <figure class="player">
-        <!-- FEATURED VIDEO: swap src/poster to feature a different film -->
-        <video class="clip" controls preload="none" playsinline poster="assets/img/film-ens-brand.jpg" src="assets/video/film-ens-brand.mp4" aria-label="ENS brand film: Unlock the future of education"></video>
-        <figcaption><strong>Unlock the future of education</strong><span>Brand film, 16:9, 0:33</span></figcaption>
-      </figure>
-      <div class="side">
-        <div>
-          <h3>Films and logo animations</h3>
-          <p>Landscape pieces for the website, YouTube and screens.</p>
-        </div>
-        <div class="side-list" id="g-films"></div>
-      </div>
-    </div>
-
-    <div class="block">
-      <div class="block-head">
-        <div>
-          <h3>Course reels</h3>
-          <p>One format across the series: a “Why choose…?” hook, four reasons, and an end card with contact details. Built in 9:16 for short-form social feeds.</p>
-        </div>
-        <div class="arrows">
-          <button class="btn" type="button" data-scroll="-1" aria-label="Previous reels">‹</button>
-          <button class="btn" type="button" data-scroll="1" aria-label="Next reels">›</button>
-        </div>
-      </div>
-      <div class="reels" id="g-reels" tabindex="0" role="region" aria-label="Course reels, scrollable"></div>
-    </div>
-
-    <div class="block">
-      <div class="block-head">
-        <div>
-          <h3>Posters</h3>
-          <p>Square social posters for course and service promotion, one of them animated for video feeds.</p>
-        </div>
-      </div>
-      <div class="posters" id="g-posters"></div>
-    </div>
+<!-- ================= Globe ================= -->
+<section class="act" id="journey" data-act="globe">
+  <div class="stops" id="stops">
+    <article class="open"><div>
+      <h2>From the shop floor to the spreadsheet</h2>
+      <p>Three cities so far, and Singapore next. The hand around the globe points to the year.</p>
+    </div></article>
+    <article data-lat="13.08" data-lon="80.27" data-year="2019"><div>
+      <h3>Chennai</h3>
+      <p class="when">2019 to 2022</p>
+      <p><b>BBA, Madras Christian College.</b> CGPA 7.8 out of 10.</p>
+      <p><b>Marketing Executive (part-time), Bharti Airtel.</b> Won 100+ new customers in about three weeks from lead data.</p>
+      <p><b>Operations Intern, Kali Aerated Water Works.</b> Kept customer records and business data accurate in SAP ERP.</p>
+    </div></article>
+    <article data-lat="52.64" data-lon="-1.13" data-year="2022.7"><div>
+      <h3>Leicester</h3>
+      <p class="when">2022 to 2023</p>
+      <p><b>MSc International Management, University of Leicester.</b> My MSc gave me the frameworks.</p>
+      <p>My dissertation looked at how technological change affects the workplace in the UK IT sector. I surveyed 100 professionals and analysed the answers with regression, correlation and chi-square tests.</p>
+    </div></article>
+    <article data-lat="52.48" data-lon="-1.9" data-year="2023.67"><div>
+      <h3>Birmingham</h3>
+      <p class="when">September 2023 to August 2024</p>
+      <p><b>Team Member, Popeyes Louisiana Kitchen.</b> A high-volume food and delivery restaurant. It was fast, practical work, and it showed me how a business actually works.</p>
+      <p>I was promoted after twelve months.</p>
+    </div></article>
+    <article data-lat="52.48" data-lon="-1.9" data-year="2024.67"><div>
+      <h3>Birmingham</h3>
+      <p class="when">September 2024 to February 2026</p>
+      <p><b>Shift Manager, Popeyes Louisiana Kitchen.</b> I ran shifts independently for a team of 12 and reported weekly to the senior manager.</p>
+      <p>I built rotas within the labour budget, counted stock every week against Oracle, raised purchase orders for three deliveries a week, wrote SOPs and trained staff.</p>
+      <p class="links"><button class="btn quiet" data-open="ops">See the full role</button></p>
+    </div></article>
+    <article data-lat="52.48" data-lon="-1.9" data-year="2025"><div>
+      <h3>Birmingham</h3>
+      <p class="when">January to March 2025, alongside Popeyes</p>
+      <p><b>Marketing Intern (part-time), Education Network Service.</b> Customers couldn’t find the office, so I suggested and launched the company’s Google Business Profile. It brought in about 5 enquiries a day.</p>
+      <p>Engagement went up about 30% across three social platforms.</p>
+    </div></article>
+    <article data-lat="13.08" data-lon="80.27" data-year="2026.6"><div>
+      <h3>Chennai</h3>
+      <p class="when">Now</p>
+      <p><b>Applied AI &amp; Data Intelligence, IIT Patna (in progress).</b> Seeing a number move because we changed how we worked made me want to get much better at the analysis side.</p>
+      <p>I’m building skills in SQL, Python and Power BI.</p>
+    </div></article>
+    <article data-lat="1.35" data-lon="103.82" data-year="2027"><div>
+      <h3>Singapore</h3>
+      <p class="when">From January 2027</p>
+      <p>I hold an approved Work Holiday Pass, valid for six months, and need no sponsorship.</p>
+      <p>I’m especially keen to join a startup or growing company where I can take on responsibility early and help the business run better.</p>
+    </div></article>
   </div>
 </section>
 
-<!-- ===== ABOUT ===== -->
-<style>
-.about{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(44px,6vw,104px);align-items:start}
-.has-photo .about{grid-template-columns:minmax(0,4.2fr) minmax(0,7fr)}
-.portrait{position:sticky;top:104px;margin:0;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
-.has-photo .portrait{display:block}
-.portrait img{width:100%;height:100%;object-fit:cover}
-.motion .portrait img{transform:scale(1.08) translate3d(0,var(--py,0px),0);will-change:transform}
-.portrait figcaption{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(21,20,19,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:13px}
-.portrait figcaption::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
-.about h2{margin-bottom:clamp(32px,4vw,52px)}
-.about-text{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 clamp(40px,6vw,104px)}
-.has-photo .about-text{display:block}
-.about-text p{color:var(--soft);max-width:62ch}
-.about-text .lead{font:300 clamp(24px,2.4vw,34px)/1.35 var(--disp);letter-spacing:-.03em;color:var(--ink);max-width:30ch;margin-bottom:1.1em}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin:clamp(40px,5vw,64px) 0 0;border-bottom:1px solid var(--line)}
-.about-body>p:first-child{margin-top:.4em}
-.facts div{padding:16px 0;border-top:1px solid var(--line)}
-.facts dt{font-size:13px;color:var(--mute);margin-bottom:3px}
-.facts dd{margin:0;font-size:15.5px;line-height:1.5}
-.facts small{color:var(--mute);font-size:13.5px}
-@media (max-width:860px){.about-text{display:block}.has-photo .about{grid-template-columns:minmax(0,1fr)}.portrait{position:relative;top:0;max-width:420px}.facts{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="about" aria-labelledby="about-h">
-  <div class="wrap about">
-    <figure class="portrait photo-only clip">
-      <img src="assets/img/christan.jpg" alt="Portrait of Christan Christofer Asaithambi" width="900" height="1125" loading="lazy">
-      <figcaption>Chennai, moving to Singapore</figcaption>
-    </figure>
-    <div class="about-text">
-      <div class="about-intro">
-      <h2 id="about-h">From the shop floor to the spreadsheet.</h2>
-      <p class="lead">My MSc at the University of Leicester gave me the frameworks. Running shifts in a busy UK restaurant showed me how a business actually works.</p>
+<!-- ================= Skyline: about, then contact ================= -->
+<div class="act" data-act="skyline">
+  <section id="about">
+    <div class="about">
+      <img src="assets/img/christan.jpg" width="900" height="1125" alt="Portrait of Christan, smiling, in a black sweatshirt" loading="lazy">
+      <div>
+        <h2>Small process changes, measured consistently, add up to real results.</h2>
+        <p>That’s what running a busy restaurant taught me. I like working where operations, people and numbers meet.</p>
+        <h3>How I work</h3>
+        <p><b>Measure, then fix.</b> I find out what’s actually happening before changing anything. Then I make the change, and check the numbers again to see whether it worked.</p>
+        <p><b>Calm under pressure.</b> Busy shifts and upset customers don’t rattle me. I stay steady, keep the team moving and deal with the problem in front of me.</p>
+        <h3>Why Singapore</h3>
+        <p>It’s an international business hub, and I see it as the right place to use my operations experience, develop my analytical skills and grow with a good team.</p>
       </div>
-      <div class="about-body">
-      <p>In Birmingham I spent more than two years at a high-volume food and delivery restaurant, joining as a Team Member and promoted to Shift Manager after twelve months. I built rotas, counted and reconciled stock, raised purchase orders, wrote SOPs and trained staff across three stores. It was fast, practical work, and it taught me that small process changes, measured consistently, add up to real results.</p>
-      <p>Tracking wastage and performance in Excel is what pulled me towards data. Seeing a number move because we changed how we worked made me want to get much better at the analysis side. My MSc dissertation already ran on survey data and statistical testing, and I’m now completing the Applied AI &amp; Data Intelligence certification from IIT Patna while building skills in SQL, Python and Power BI.</p>
-      <p>I also worked part-time on the marketing side at Education Network Service, producing course videos and social content and launching the company’s Google Business Profile. I like working where operations, people and numbers meet, and I’m especially keen to join a startup or growing company in Singapore where I can take on responsibility early and help the business run better.</p>
-      <dl class="facts">
-        <div><dt>Education</dt><dd>MSc International Management, University of Leicester, UK, 2022–2023</dd></div>
-        <div><dt>&nbsp;</dt><dd>BBA, Madras Christian College, India, 2019–2022 <small>(CGPA 7.8/10)</small></dd></div>
-        <div><dt>Currently learning</dt><dd>Applied AI &amp; Data Intelligence, IIT Patna <small>(in progress)</small></dd></div>
-        <div><dt>Certifications</dt><dd>Google Digital Marketing &amp; E-commerce; Level 2 Food Hygiene (UK)</dd></div>
-        <div><dt>Work authorisation</dt><dd>Singapore Work Holiday Pass, approved and valid for six months. No sponsorship needed.</dd></div>
-        <div><dt>Availability</dt><dd data-avail="Immediately, full-time">From January 2027, full-time</dd></div>
-        <div><dt>Based in</dt><dd>Chennai, India. Open to relocating to Singapore.</dd></div>
-        <div><dt>Languages</dt><dd>English <small>(professional, C1)</small>, Tamil <small>(native)</small></dd></div>
+      <dl>
+        <div><dt>Education</dt><dd>MSc International Management, University of Leicester, 2022–2023</dd><dd>BBA, Madras Christian College, 2019–2022</dd></div>
+        <div><dt>Certifications</dt><dd>Google Digital Marketing &amp; E-commerce</dd><dd>Level 2 Food Hygiene (UK)</dd><dd>Applied AI &amp; Data Intelligence, IIT Patna (in progress)</dd></div>
+        <div><dt>Languages</dt><dd>English (professional, C1)</dd><dd>Tamil (native)</dd></div>
+        <div><dt>Beyond work</dt><dd>The gym, travel, new food, music and learning new skills</dd></div>
       </dl>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="pane contact">
+      <div class="lede">
+        <h2>Open to opportunities in Singapore. Let’s build something meaningful.</h2>
+        <p>I’m looking for business operations, business analyst and business development roles, internships and graduate programmes. I hold an approved Work Holiday Pass, need no sponsorship, and <span data-avail="can start full-time immediately.">can start full-time from January 2027.</span></p>
+        <p class="mail"><a href="mailto:christanchristofera@gmail.com">christanchristofera@gmail.com</a> <button class="btn" id="copy">Copy email</button></p>
       </div>
+      <footer>
+        <p><a href="https://www.linkedin.com/in/christan-christofer-asaithambi-055506255/">LinkedIn</a> <a href="https://github.com/christanofer">GitHub</a> <a href="#home">Back to the start</a></p>
+        <p>Chennai, India. Open to relocating to Singapore.</p>
+      </footer>
     </div>
-  </div>
-</section>
-
-<!-- ===== HOW I WORK ===== -->
-<style>
-.approach-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.principle{padding:clamp(26px,3.4vw,44px);border:1px solid var(--line);border-radius:22px;background:var(--panel)}
-.principle h3{font-size:clamp(26px,2.6vw,34px);letter-spacing:-.035em;margin-bottom:16px}
-.principle>p{font-size:17px;color:var(--soft);max-width:46ch}
-.practice{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:15px;line-height:1.6;color:var(--mute)}
-.practice b{display:block;font-weight:500;color:var(--acc);margin-bottom:4px}
-@media (max-width:860px){.approach-grid{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="approach" aria-labelledby="ap-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="ap-h">How I work</h2>
-      <p>Two habits I bring to every role, and where they’ve shown up so far.</p>
-    </div>
-    <div class="approach-grid">
-      <article class="principle">
-        <h3>Measure, then fix.</h3>
-        <p>I find out what’s actually happening before changing anything. Then I make the change, and check the numbers again to see whether it worked.</p>
-        <p class="practice"><b>In practice</b>Tracking wastage in Excel and building weekly KPI reports at Popeyes, where food wastage came down from 7% to 2%.</p>
-      </article>
-      <article class="principle">
-        <h3>Calm under pressure.</h3>
-        <p>Busy shifts and upset customers don’t rattle me. I stay steady, keep the team moving and deal with the problem in front of me.</p>
-        <p class="practice"><b>In practice</b>Running shifts independently for a team of 12 in a high-volume food and delivery restaurant, and handling enquiries and complaints in person, by phone and by email.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== EXPERIENCE ===== -->
-<style>
-.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(48px,6vw,80px)}
-.sec-head p{margin:0;color:var(--soft);max-width:50ch}
-.timeline{list-style:none}
-.job{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(32px,5vw,80px);padding:clamp(36px,4.4vw,56px) 0 clamp(36px,4.4vw,56px) 36px;border-top:1px solid var(--line)}
-.job::before{content:"";position:absolute;left:5px;top:0;bottom:0;width:1px;background:var(--line)}
-.job::after{content:"";position:absolute;left:0;top:calc(clamp(36px,4.4vw,56px) + 9px);width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
-.co{font:400 clamp(23px,2.3vw,30px)/1.15 var(--disp);letter-spacing:-.03em;margin:0 0 8px}
-.role{margin:0 0 4px;font-weight:500}
-.job-meta .mute{font-size:15px;margin:0}
-.when{margin:14px 0 0;font:400 15px/1.3 var(--disp);color:var(--ink)}
-.job-meta .small{font-size:14px;line-height:1.45;margin-top:6px}
-.job-sum{font-size:clamp(18px,1.6vw,20px);line-height:1.5;color:var(--ink);max-width:52ch}
-.results{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 30px}
-.results li{padding:9px 15px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:14.5px}
-.results strong{color:var(--acc);font-weight:600}
-.duties{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px 32px}
-.duties h3{font:500 14px/1.3 var(--body);letter-spacing:0;color:var(--mute);margin-bottom:10px}
-.duties ul{list-style:none}
-.duties li{position:relative;padding-left:16px;margin-bottom:8px;font-size:15.5px;line-height:1.55;color:var(--soft)}
-.duties li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:1px;background:var(--mute)}
-.textlink{display:inline-block;margin-top:24px;font-weight:500;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:5px;text-decoration-thickness:2px}
-.motion .job::before{transform:scaleY(0);transform-origin:top;transition:transform 1.8s cubic-bezier(.16,.8,.2,1) .1s}
-.motion .job.in::before{transform:none}
-.motion .job::after{transform:scale(0);transition:transform .7s cubic-bezier(.34,1.56,.64,1) .35s}
-.motion .job.in::after{transform:none}
-.job-sm .co{font-size:clamp(20px,1.9vw,24px)}
-.job-sm .job-sum{font-size:16.5px;color:var(--soft)}
-.job-sm::after{border-color:var(--mute)}
-@media (max-width:860px){.sec-head{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="experience" aria-labelledby="exp-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="exp-h">Where I’ve worked</h2>
-      <p>Most recently in Birmingham, UK: running restaurant operations and people, with a part-time marketing internship alongside. Before that, sales and operations roles in Chennai.</p>
-    </div>
-    <ol class="timeline">
-      <li class="job">
-        <div class="job-meta">
-          <p class="co">Popeyes Louisiana Kitchen</p>
-          <p class="role">Shift Manager</p>
-          <p class="mute">Birmingham, United Kingdom</p>
-          <p class="when">Sep 2024 – Feb 2026</p>
-          <p class="mute small">Promoted from Team Member (Sep 2023 – Aug 2024) after 12 months</p>
-        </div>
-        <div>
-          <p class="job-sum">Ran shifts independently for a team of 12 in a high-volume food and delivery restaurant, reporting weekly to the senior manager.</p>
-          <ul class="results" aria-label="Results">
-            <li>Helped reduce food wastage from <strong>7% to 2%</strong></li>
-            <li>Contributed to a <strong>25%</strong> improvement in operational efficiency</li>
-            <li>Kept <strong>100%</strong> SOP compliance in audits</li>
-            <li>Built an Excel template that saved about <strong>45 minutes</strong> of manual work</li>
-          </ul>
-          <div class="duties">
-            <div><h3>Operations</h3><ul>
-              <li>Built and adjusted rotas within the labour budget to match busy periods</li>
-              <li>Counted stock weekly and reconciled it against Oracle’s usage report; controlled expiry first in, first out</li>
-              <li>Raised purchase orders for three deliveries a week and checked deliveries against invoices</li>
-              <li>Tracked daily tasks with checklists and a Google Form</li></ul></div>
-            <div><h3>People</h3><ul>
-              <li>Led a team of 12 per shift</li>
-              <li>Trained 100+ staff across 3 stores, including monthly new-product training</li>
-              <li>Supported the management and training of 30+ employees</li>
-              <li>Wrote SOPs, posters and visual guides; handled enquiries and complaints in person, by phone and by email</li></ul></div>
-            <div><h3>Reporting and systems</h3><ul>
-              <li>Built weekly Excel KPI reports and tracked wastage in Excel</li>
-              <li>Worked with sales reports, CRM portals, Oracle and POS systems</li>
-              <li>Used ChatGPT and Claude to draft rotas, checklists and staff communications</li>
-              <li>Basic troubleshooting for laptops, printers and Windows</li></ul></div>
-          </div>
-        </div>
-      </li>
-      <li class="job">
-        <div class="job-meta">
-          <p class="co">Education Network Service Ltd (ENS)</p>
-          <p class="role">Marketing Intern</p>
-          <p class="mute">Birmingham, United Kingdom</p>
-          <p class="when">Jan 2025 – Mar 2025</p>
-          <p class="mute small">Part-time, alongside my Popeyes role</p>
-        </div>
-        <div>
-          <p class="job-sum">Created marketing content for an education services company that guides students through university admissions and student finance.</p>
-          <ul class="results" aria-label="Results">
-            <li>Launched the company’s Google Business Profile, bringing in about <strong>5 enquiries a day</strong></li>
-            <li>Engagement up about <strong>30%</strong> across three social platforms</li>
-          </ul>
-          <div class="duties">
-            <div><h3>Content</h3><ul>
-              <li>Created videos, photos and posts across three social platforms</li>
-              <li>Designed posters and social media creatives in Canva</li>
-              <li>Edited videos in Filmora and Adobe After Effects</li></ul></div>
-            <div><h3>Channels and research</h3><ul>
-              <li>Spotted that customers couldn’t find the office, then suggested and launched the Google listing</li>
-              <li>Supported TikTok and other digital content activities</li>
-              <li>Presented results from four campaigns; marketing research and CRM-related activities</li></ul></div>
-          </div>
-          <a class="textlink" href="#creative">See the videos and posters</a>
-        </div>
-      </li>
-      <li class="job job-sm">
-        <div class="job-meta">
-          <p class="co">Kali Aerated Water Works</p>
-          <p class="role">Operations Intern</p>
-          <p class="mute">Chennai, India</p>
-          <p class="when">May 2022 – Jul 2022</p>
-        </div>
-        <div><p class="job-sum">Kept customer records and business data accurate in SAP ERP, and handled day-to-day administrative tasks.</p></div>
-      </li>
-      <li class="job job-sm">
-        <div class="job-meta">
-          <p class="co">Bharti Airtel Limited</p>
-          <p class="role">Marketing Executive (part-time)</p>
-          <p class="mute">Chennai, India</p>
-          <p class="when">Sep 2021 – Mar 2022</p>
-        </div>
-        <div><p class="job-sum">Won 100+ new customers in about three weeks from lead data, explaining plans and tracking which leads converted.</p></div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ===== PROJECTS ===== -->
-<style>
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:border-color .25s}
-.card:hover{border-color:#4a4640}
-.vis{position:relative;aspect-ratio:4/3;background:#191816;border-bottom:1px solid var(--line);overflow:hidden}
-.vis-ops{display:flex;flex-direction:column;justify-content:center;padding:0 clamp(22px,2.6vw,34px)}
-.big{font:300 clamp(36px,3.4vw,48px)/1 var(--disp);letter-spacing:-.04em;margin-bottom:18px}
-.big em{font-style:normal;color:var(--acc)}
-.vis-ops .bars{max-width:none}
-.vis-ops .bar i{height:10px}
-.vis-ops small{display:block;margin-top:14px;font-size:13px;color:var(--mute)}
-.ph{display:grid;place-items:center;text-align:center;padding:20px;font-size:14px;line-height:1.5;color:var(--mute);background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(255,255,255,.025) 12px 24px)}
-.ph span{display:block;padding:14px 18px;border:1px dashed #4a4640;border-radius:12px;background:rgba(21,20,19,.72)}
-.ph strong{display:block;color:var(--soft);font-weight:500;margin-bottom:2px}
-/* real SQL excerpt, used as the analytics card visual and in the case study */
-.code{margin:0;font:400 13px/1.6 ui-monospace,"Cascadia Code",Consolas,"SF Mono",Menlo,monospace;color:var(--soft);white-space:pre;tab-size:2}
-.code .k{color:var(--acc)}.code .f{color:var(--ink)}.code .n{color:#d9b08c}
-.vis-code{display:flex;flex-direction:column;padding:18px clamp(18px,2.2vw,26px) 0}
-.vis-code .file{display:flex;justify-content:space-between;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mute)}
-.vis-code .code{flex:1;overflow:hidden;font-size:clamp(10.5px,.95vw,13px);-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
-.codebox{margin-top:16px;padding:20px 22px;border:1px solid var(--line);border-radius:var(--r);background:#191816;overflow-x:auto}
-.codebox .file{display:block;margin-bottom:12px;font-size:13px;color:var(--mute)}
-.fan{display:flex;justify-content:center;align-items:center}
-.fan img{width:30%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid rgba(255,255,255,.08);box-shadow:0 18px 40px rgba(0,0,0,.45)}
-.fan img:nth-child(1){transform:translateX(14%) rotate(-7deg) scale(.92)}
-.fan img:nth-child(2){position:relative;z-index:1}
-.fan img:nth-child(3){transform:translateX(-14%) rotate(7deg) scale(.92)}
-.card-body{display:flex;flex-direction:column;flex:1;padding:clamp(22px,2.4vw,30px)}
-.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;font-size:14px;color:var(--mute)}
-.card h3{font-size:clamp(23px,2.1vw,27px);line-height:1.15;letter-spacing:-.03em;margin-bottom:12px}
-.card p{font-size:15.5px;color:var(--soft)}
-.card .btn{margin-top:auto;align-self:flex-start}
-@media (max-width:980px){.cards{grid-template-columns:minmax(0,1fr)}.vis{aspect-ratio:16/9}.vis-code .code{font-size:clamp(11px,3.3vw,13px)}}
-</style>
-<section id="projects" aria-labelledby="proj-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="proj-h">Selected projects</h2>
-      <p>Three case studies: one from operations, one from analytics that’s still in progress, and one from marketing. Open any of them for the detail.</p>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <div class="vis vis-ops" aria-hidden="true">
-          <strong class="big">7% <span class="arr">→</span> <em>2%</em></strong>
-          <div class="bars">
-            <div class="bar"><span>Before</span><i style="--w:100%"></i><b>7%</b></div>
-            <div class="bar after"><span>After</span><i style="--w:28.6%"></i><b>2%</b></div>
-          </div>
-          <small>Food wastage, as a share of stock</small>
-        </div>
-        <div class="card-body">
-          <div class="card-top"><span>Business operations</span></div>
-          <h3>Restaurant operations &amp; process improvement</h3>
-          <p>How I ran shifts, scheduled people, tracked stock and wastage, and helped bring food wastage down from 7% to 2%.</p>
-          <button class="btn" type="button" data-open="cs-ops">Read case study</button>
-        </div>
-      </article>
-      <article class="card">
-        <!-- ANALYTICS VISUAL: an excerpt of my real MySQL practice queries. When a dashboard is finished,
-             replace this whole .vis block with <div class="vis"><img src="assets/img/your-dashboard.jpg" alt="..." style="width:100%;height:100%;object-fit:cover"></div> -->
-        <div class="vis vis-code" aria-hidden="true">
-          <span class="file"><span>amazon_orders</span><span>MySQL</span></span>
-<pre class="code"><span class="k">alter table</span> orders
-  <span class="k">add column</span> order_date <span class="k">date</span>;
-
-<span class="k">update</span> orders
-<span class="k">set</span> order_date = <span class="f">date_sub</span>(
-  delivery_date, <span class="k">interval</span> <span class="n">5</span> <span class="k">day</span>);
-
-<span class="k">select</span> order_id, product_name, amount,
-  <span class="f">datediff</span>(delivery_date, order_date)
-<span class="k">from</span> orders
-<span class="k">where</span> order_id <span class="k">in</span> (<span class="n">10</span>, <span class="n">20</span>, <span class="n">30</span>, <span class="n">50</span>);</pre>
-        </div>
-        <div class="card-body">
-          <div class="card-top"><span>Business analytics</span><span class="chip live">In progress</span></div>
-          <h3>Business data analytics</h3>
-          <p>A statistics-based MSc dissertation and weekly Excel KPI reporting behind me. Now practising SQL on an orders database I built in MySQL, alongside Python and Power BI through IIT Patna.</p>
-          <button class="btn" type="button" data-open="cs-data">Read case study</button>
-        </div>
-      </article>
-      <article class="card">
-        <div class="vis fan" aria-hidden="true">
-          <img src="assets/img/reel-construction.jpg" alt="" loading="lazy">
-          <img src="assets/img/reel-health-care-en.jpg" alt="" loading="lazy">
-          <img src="assets/img/reel-business-tourism.jpg" alt="" loading="lazy">
-        </div>
-        <div class="card-body">
-          <div class="card-top"><span>Marketing and content</span></div>
-          <h3>Digital content &amp; creative marketing</h3>
-          <p>Course reels, brand films and posters made for ENS, plus a Google listing that brought in about 5 enquiries a day.</p>
-          <button class="btn" type="button" data-open="cs-creative">Read case study</button>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CASE STUDY MODALS ===== -->
-<style>
-dialog{color:var(--ink)}
-dialog::backdrop{background:rgba(8,8,7,.8);backdrop-filter:blur(6px)}
-.cs{width:min(920px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:24px;background:var(--bg);overflow:auto;overscroll-behavior:contain}
-.cs[open]{animation:pop .3s cubic-bezier(.2,.7,.2,1)}
-@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.985)}}
-.cs-close{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:14px 14px 0;pointer-events:none}
-.cs-close .btn{pointer-events:auto;background:var(--panel);min-height:44px}
-.cs-in{padding:0 clamp(22px,5vw,60px) clamp(36px,5vw,60px)}
-.cs-in>.card-top{margin-bottom:12px;justify-content:flex-start;padding-right:90px}
-.cs h2{font-size:clamp(2rem,4.2vw,3.1rem);max-width:20ch;margin-bottom:20px}
-.cs .lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:60ch}
-.cs-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 24px;margin:28px 0 8px}
-.cs-meta div{padding:12px 0;border-top:1px solid var(--line)}
-.cs-meta dt{font-size:13px;color:var(--mute)}
-.cs-meta dd{margin:2px 0 0;font-size:15px}
-.cs h3{font-size:23px;letter-spacing:-.025em;margin:44px 0 16px}
-.cs p,.cs li{color:var(--soft)}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-.box{padding:20px 22px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
-.box h4{margin:0 0 6px;font:500 16px/1.3 var(--body);color:var(--ink)}
-.box p{margin:0;font-size:15px;line-height:1.6}
-.cs .vis-ops{aspect-ratio:auto;padding:26px;border:1px solid var(--line);border-radius:var(--r)}
-.ticks{list-style:none}
-.ticks li{position:relative;padding:11px 0 11px 22px;border-top:1px solid var(--line);font-size:15.5px}
-.ticks li::before{content:"";position:absolute;left:0;top:1.2em;width:8px;height:8px;border-radius:50%;border:2px solid var(--acc)}
-.pipe{list-style:none}
-.pipe li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-top:1px solid var(--line)}
-.pipe li:last-child{border-bottom:1px solid var(--line)}
-.pipe b{font-weight:500;color:var(--ink)}
-.pipe small{display:block;font-size:14px;color:var(--mute)}
-.cs .ph{min-height:200px;border-radius:var(--r);border:1px solid var(--line);margin-top:20px}
-.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
-.strip img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
-.cs-foot{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
-.cs p code,.cs li code{font:400 .86em/1 ui-monospace,"Cascadia Code",Consolas,Menlo,monospace;color:var(--ink);background:var(--raise);padding:2px 6px;border-radius:6px}
-@media (max-width:560px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-
-<dialog class="cs" id="cs-ops" aria-labelledby="cs-ops-h">
-  <div class="cs-close"><button class="btn" type="button" data-close>Close</button></div>
-  <div class="cs-in">
-    <div class="card-top"><span>Case study: business operations</span></div>
-    <h2 id="cs-ops-h">Restaurant operations &amp; process improvement</h2>
-    <p class="lead">As Shift Manager at a high-volume food and delivery restaurant, I was responsible for the things that decide whether a shift runs well: people, stock, waste, systems and customers.</p>
-    <dl class="cs-meta">
-      <div><dt>Role</dt><dd>Shift Manager, promoted from Team Member</dd></div>
-      <div><dt>When</dt><dd>Sep 2023 – Feb 2026</dd></div>
-      <div><dt>Where</dt><dd>Popeyes Louisiana Kitchen, Birmingham, UK</dd></div>
-      <div><dt>Tools</dt><dd>Excel, Oracle, POS, CRM portals, ChatGPT, Claude</dd></div>
-    </dl>
-
-    <h3>What I was responsible for</h3>
-    <div class="grid2">
-      <div class="box"><h4>Workflow and scheduling</h4><p>Built and adjusted rotas within the labour budget to match busy periods and staff performance, and tracked daily tasks with checklists and a Google Form.</p></div>
-      <div class="box"><h4>Inventory, purchasing and wastage</h4><p>Counted stock every Monday and reconciled it against Oracle’s usage report, controlled expiry first in, first out, raised purchase orders for three deliveries a week, checked deliveries against invoices, and tracked wastage in Excel.</p></div>
-      <div class="box"><h4>Reporting</h4><p>Built weekly Excel KPI reports, worked with sales reports and CRM portals, and reported to the senior manager every week. Built an Excel template that saved about 45 minutes of manual work.</p></div>
-      <div class="box"><h4>People, customers and standards</h4><p>Trained 100+ staff across three stores, including monthly new-product training. Wrote SOPs, posters and visual guides, and handled enquiries and complaints in person, by phone and by email.</p></div>
-    </div>
-
-    <h3>Results</h3>
-    <div class="vis-ops">
-      <strong class="big">Food wastage: 7% <span class="arr" aria-hidden="true">→</span><span class="sr">reduced to</span> <em>2%</em></strong>
-      <div class="bars" aria-hidden="true">
-        <div class="bar"><span>Before</span><i style="--w:100%"></i><b>7%</b></div>
-        <div class="bar after"><span>After</span><i style="--w:28.6%"></i><b>2%</b></div>
-      </div>
-    </div>
-    <ul class="ticks" style="margin-top:16px">
-      <li>Helped reduce food wastage from 7% to 2%.</li>
-      <li>Contributed to a 25% improvement in operational efficiency.</li>
-      <li>Kept 100% SOP compliance in audits.</li>
-      <li>Trained 100+ staff across three stores.</li>
-      <li>Promoted from Team Member to Shift Manager after 12 months.</li>
-    </ul>
-
-    <h3>What carries over</h3>
-    <ul class="ticks">
-      <li>Using operational data, even in a simple spreadsheet, to spot problems and check whether a change worked.</li>
-      <li>Planning schedules and workflows around real constraints: people, stock and demand.</li>
-      <li>Training people and keeping standards consistent across a large, changing team.</li>
-      <li>Staying calm with customers and solving problems within policy.</li>
-      <li>Using AI tools like ChatGPT and Claude to speed up routine planning and communication.</li>
-    </ul>
-    <div class="cs-foot"><a class="btn" href="#experience">See the full role</a></div>
-  </div>
-</dialog>
-
-<dialog class="cs" id="cs-data" aria-labelledby="cs-data-h">
-  <div class="cs-close"><button class="btn" type="button" data-close>Close</button></div>
-  <div class="cs-in">
-    <div class="card-top"><span>Case study: business analytics</span><span class="chip live">In progress</span></div>
-    <h2 id="cs-data-h">Business data analytics</h2>
-    <p class="lead">I’m completing the Applied AI &amp; Data Intelligence certification from IIT Patna, building on the statistics in my MSc and the Excel reporting I did every week at Popeyes. The goal is to answer the kind of questions I dealt with on the shop floor (where’s the waste, what’s slowing us down) properly, with data.</p>
-    <dl class="cs-meta">
-      <div><dt>Programme</dt><dd>Applied AI &amp; Data Intelligence, IIT Patna</dd></div>
-      <div><dt>Status</dt><dd>In progress</dd></div>
-      <div><dt>Tools</dt><dd>Excel (pivot tables, VLOOKUP), SQL / MySQL, Python, Power BI (beginner), SPSS</dd></div>
-    </dl>
-
-    <h3>Analysis I’ve already done</h3>
-    <ul class="pipe">
-      <li><span><b>MSc dissertation, University of Leicester</b><small>Impact of technological advancements on the workplace in the UK IT sector. A survey of 100 professionals, analysed with regression, correlation and chi-square tests.</small></span><span class="chip">Complete</span></li>
-      <li><span><b>Weekly KPI reporting at Popeyes</b><small>Weekly Excel KPI reports, plus a reusable Excel template that saved about 45 minutes of manual work</small></span><span class="chip">Complete</span></li>
-    </ul>
-
-    <h3>Current project: an orders database in MySQL</h3>
-    <ul class="pipe">
-      <li><span><b>Amazon orders SQL practice</b><small>A MySQL database of e-commerce orders, built to practise the queries an analyst uses every day</small></span><span class="chip live">In progress</span></li>
-    </ul>
-    <p style="margin-top:20px">I created an <code>amazon_orders</code> database with an orders table, then wrote sample data for more than 250 orders: products, prices, delivery dates and payment status (paid or pending). The orders are practice data I made up, so there are no business findings to report yet.</p>
-    <ul class="ticks">
-      <li>Designed the table with a primary key, auto-increment IDs, and date and status fields.</li>
-      <li>Added an <code>order_date</code> column with <code>ALTER TABLE</code> and filled it with <code>UPDATE</code> and <code>DATE_SUB</code>.</li>
-      <li>Worked out delivery times with <code>DATEDIFF</code>, and filtered orders with <code>WHERE … IN</code>.</li>
-      <li>Cleaned up product names with <code>LOWER()</code>, and practised updating and checking for missing (<code>NULL</code>) values.</li>
-    </ul>
-    <div class="codebox" role="region" aria-label="SQL excerpt from the orders database" tabindex="0">
-      <span class="file">Excerpt: amazon_orders (MySQL)</span>
-<pre class="code"><code><span class="k">create table</span> orders (
-  order_id <span class="k">int primary key auto_increment</span>,
-  product_name <span class="k">varchar</span>(<span class="n">100</span>),
-  amount <span class="k">float</span>(<span class="n">10</span>,<span class="n">2</span>),
-  delivery_date <span class="k">date</span>,
-  amount_status <span class="k">varchar</span>(<span class="n">20</span>)
-);
-
-<span class="k">alter table</span> orders <span class="k">add column</span> order_date <span class="k">date</span>;
-
-<span class="k">update</span> orders
-<span class="k">set</span> order_date = <span class="f">date_sub</span>(delivery_date, <span class="k">interval</span> <span class="n">5</span> <span class="k">day</span>)
-<span class="k">where</span> order_id &gt; <span class="n">0</span>;
-
-<span class="k">select</span> order_id, product_name, amount, <span class="f">datediff</span>(delivery_date, order_date)
-<span class="k">from</span> orders
-<span class="k">where</span> order_id <span class="k">in</span> (<span class="n">10</span>, <span class="n">20</span>, <span class="n">30</span>, <span class="n">50</span>);</code></pre>
-    </div>
-
-    <h3>Project pipeline</h3>
-    <p>These are listed on my GitHub profile. I’ll add datasets, methods and findings here only once each project is finished.</p>
-    <!-- Add finished projects here. Change the chip to "Complete" and link to the repo.
-         To show a dashboard or notebook screenshot, add: <img src="assets/img/your-dashboard.jpg" alt="..." style="border-radius:16px;margin-top:20px"> -->
-    <ul class="pipe">
-      <li><span><b>Python learning journey</b><small>Exercises and notes as I learn Python for analysis</small></span><span class="chip live">In progress</span></li>
-      <li><span><b>Business sales analysis</b><small>Sales analysis in Python</small></span><span class="chip">Planned</span></li>
-      <li><span><b>Restaurant analytics</b><small>A sales and operations dashboard, drawing on my restaurant experience</small></span><span class="chip">Planned</span></li>
-      <li><span><b>GenAI business assistant</b><small>AI-assisted business analytics</small></span><span class="chip">Planned</span></li>
-    </ul>
-    <div class="cs-foot"><a class="btn primary" href="https://github.com/christanofer" target="_blank" rel="noopener">Follow progress on GitHub</a></div>
-  </div>
-</dialog>
-
-<dialog class="cs" id="cs-creative" aria-labelledby="cs-cr-h">
-  <div class="cs-close"><button class="btn" type="button" data-close>Close</button></div>
-  <div class="cs-in">
-    <div class="card-top"><span>Case study: marketing and content</span></div>
-    <h2 id="cs-cr-h">Digital content &amp; creative marketing</h2>
-    <p class="lead">ENS helps students get into university with free guidance on admissions and student finance. As Marketing Intern I made the videos and graphics that explained its courses and services to prospective students.</p>
-    <dl class="cs-meta">
-      <div><dt>Role</dt><dd>Marketing Intern (part-time)</dd></div>
-      <div><dt>When</dt><dd>Jan 2025 – Mar 2025</dd></div>
-      <div><dt>Where</dt><dd>Education Network Service Ltd, Birmingham, UK</dd></div>
-      <div><dt>Tools</dt><dd>Canva, Filmora, Adobe After Effects</dd></div>
-    </dl>
-    <div class="strip" aria-hidden="true">
-      <img src="assets/img/reel-construction.jpg" alt="" loading="lazy">
-      <img src="assets/img/reel-business-tourism.jpg" alt="" loading="lazy">
-      <img src="assets/img/reel-health-care-en.jpg" alt="" loading="lazy">
-      <img src="assets/img/reel-ens-services.jpg" alt="" loading="lazy">
-    </div>
-
-    <h3>What I made</h3>
-    <ul class="ticks">
-      <li>Five course reels in 9:16: Construction Management, Accounting &amp; Financial Management, Business &amp; Tourism Management, and Health &amp; Social Care in both English and Urdu.</li>
-      <li>A vertical service promo, “From application to admission”.</li>
-      <li>Two 16:9 brand films and two logo animations.</li>
-      <li>Social posters, including an animated version.</li>
-    </ul>
-
-    <h3>How the course reels work</h3>
-    <p>Every course reel follows the same structure, so the series reads as one: a “Why choose…?” hook, four numbered reasons, then an end card with phone numbers, the website and a call to action. The logo and web address sit in the same place on every frame, and the Health &amp; Social Care reel was produced in English and Urdu to reach more of the community.</p>
-
-    <h3>Results</h3>
-    <ul class="ticks">
-      <li>Engagement up about 30% across three social platforms.</li>
-      <li>Presented results from four campaigns.</li>
-    </ul>
-
-    <h3>A quick win beyond content</h3>
-    <p>I noticed that customers struggled to find the ENS office, so I suggested and launched a Google Business Profile listing for the company. It brought in about 5 enquiries a day.</p>
-
-    <h3>Also part of the role</h3>
-    <p>Supporting TikTok and other digital content activities, marketing research, and CRM-related work.</p>
-    <div class="cs-foot"><a class="btn primary" href="#creative">Watch the work</a></div>
-  </div>
-</dialog>
-
-<!-- ===== SKILLS ===== -->
-<style>
-.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.sk{padding:clamp(24px,2.6vw,34px);border:1px solid var(--line);border-radius:22px;background:var(--panel)}
-.sk h3{font-size:24px;letter-spacing:-.03em;margin-bottom:6px}
-.sk>p{font-size:14px;color:var(--mute);margin-bottom:20px;min-height:2.9em}
-.sk ul{list-style:none}
-.sk li{padding:11px 0;border-top:1px solid var(--line);font-size:16px}
-.sk li small{color:var(--mute);font-size:14px}
-@media (max-width:900px){.skills{grid-template-columns:minmax(0,1fr)}.sk>p{min-height:0}}
-/* software row */
-.sw{margin:0 0 clamp(36px,4.5vw,56px)}
-.sw>h3{font-size:24px;letter-spacing:-.03em;margin:0 0 16px}
-.sw-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
-.sw-row li{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:18px 16px;border:1px solid var(--line);border-radius:18px;background:var(--panel);transition:border-color .3s,transform .35s cubic-bezier(.16,.8,.2,1)}
-.sw-row li:hover{border-color:#4a4640;transform:translateY(-3px)}
-.sw-row .lg{display:block;flex:none;width:52px;height:52px;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
-.sw-row .lg img{display:block;width:100%;height:100%;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
-.sw-row li:hover .lg{transform:rotate(-6deg) scale(1.08)}
-.sw-row .swp{display:grid;place-items:center;border-radius:14px;background:var(--raise);color:var(--soft)}
-.sw-row .swp svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.sw-row b{display:block;font-weight:500;font-size:15px;line-height:1.25}
-.sw-row small{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:var(--mute)}
-.sw-credit{margin:12px 0 0;font-size:12.5px;color:var(--mute)}
-.sw-credit a{color:inherit}
-.motion .sw-row li{animation:toolIn .9s cubic-bezier(.16,.8,.2,1) backwards paused;animation-delay:calc(var(--k,0)*80ms)}
-.motion .sw-row.in li{animation-play-state:running}
-@media (max-width:1060px){.sw-row{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media (max-width:640px){.sw-row{grid-template-columns:minmax(0,1fr);gap:10px}.sw-row li{flex-direction:row;align-items:center;padding:12px 14px}.sw-row .lg{width:42px;height:42px}}
-</style>
-<section id="skills" aria-labelledby="sk-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="sk-h">What I work with</h2>
-      <p>The business and creative skills come from day-to-day work in the UK. The data skills are ones I’m actively building through my IIT Patna certification.</p>
-    </div>
-    <div class="sw">
-      <h3>Software I use</h3>
-      <ul class="sw-row" id="sw-row"></ul>
-      <p class="sw-credit">Logo images from <a href="https://www.vecteezy.com" rel="noopener">Vecteezy</a></p>
-    </div>
-    <div class="skills">
-      <div class="sk">
-        <h3>Business &amp; operations</h3>
-        <p>Used every shift as a Shift Manager.</p>
-        <ul><li>Business operations</li><li>Scheduling and rotas</li><li>Inventory and stock reconciliation</li><li>Purchase orders, delivery checks and invoices</li><li>SOPs and staff training</li><li>Process improvement</li><li>Team leadership</li><li>Operational reporting</li><li>Business development</li><li>Customer experience</li></ul>
-      </div>
-      <div class="sk">
-        <h3>Data &amp; analytics</h3>
-        <p>Developing through IIT Patna’s Applied AI &amp; Data Intelligence certification.</p>
-        <ul><li>Microsoft Excel <small>(pivot tables, VLOOKUP)</small></li><li>SQL / MySQL</li><li>Python</li><li>Power BI <small>(beginner)</small></li><li>SPSS</li><li>Data cleaning and analysis</li><li>Regression, correlation and chi-square tests</li><li>Oracle and SAP ERP</li><li>ChatGPT and Claude</li></ul>
-      </div>
-      <div class="sk">
-        <h3>Digital &amp; creative</h3>
-        <p>Used during my marketing internship.</p>
-        <ul><li>Canva</li><li>Adobe Photoshop</li><li>Adobe After Effects</li><li>Adobe Premiere Pro</li><li>Filmora</li><li>CapCut</li><li>Google Business Profile</li><li>CRM tools</li><li>Google Analytics <small>(basic)</small></li></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== WHY SINGAPORE + BEYOND WORK ===== -->
-<style>
-.sg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(40px,7vw,120px)}
-.sg h2{margin-bottom:clamp(28px,3.4vw,44px)}
-.sg-text{font:400 clamp(21px,2.1vw,28px)/1.45 var(--disp);letter-spacing:-.02em;color:var(--ink);max-width:34ch;margin:0}
-.sg-text+p{margin-top:24px;font-size:15px;color:var(--mute)}
-.beyond h3{font-size:24px;letter-spacing:-.03em;margin-bottom:8px}
-.beyond>p{font-size:15px;color:var(--mute);margin-bottom:20px}
-.interests{list-style:none}
-.interests li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:17px}
-.interests li:last-child{border-bottom:1px solid var(--line)}
-.interests span{font-size:14px;color:var(--mute);text-align:right}
-@media (max-width:860px){.sg{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="singapore" aria-labelledby="sg-h">
-  <div class="wrap sg">
-    <div>
-      <h2 id="sg-h">Why Singapore</h2>
-      <p class="sg-text">Singapore offers a strong international business environment, excellent career opportunities, and exposure to different cultures and industries. I see it as a great place to apply my operations experience, develop my analytical skills, and grow professionally while contributing to a dynamic team.</p>
-      <p>Work Holiday Pass approved. No sponsorship needed. <span data-avail="Available immediately.">Available from January 2027.</span></p>
-    </div>
-    <div class="beyond">
-      <h3>Beyond work</h3>
-      <p>What I’m into when I’m not working.</p>
-      <ul class="interests">
-        <li>Fitness and the gym</li>
-        <li>Travelling and exploring new cultures</li>
-        <li>Discovering new places and food</li>
-        <li>Technology and data analytics</li>
-        <li>Learning new skills</li>
-        <li>Music</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CONTACT ===== -->
-<style>
-.contact{position:relative;overflow:clip}
-.contact::before{content:"";position:absolute;pointer-events:none;width:min(1100px,130vw);aspect-ratio:1;left:-20%;top:-35%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,122,60,.13),rgba(242,122,60,0))}
-.contact>.wrap{position:relative}
-.contact h2{font-size:clamp(2.9rem,7.4vw,7.6rem);font-weight:300;line-height:.97;letter-spacing:-.058em;max-width:15ch;margin-bottom:36px}
-.contact .intro{font-size:clamp(17px,1.4vw,19px);color:var(--soft);max-width:58ch;margin-bottom:clamp(40px,5vw,64px)}
-.mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;padding:clamp(22px,3vw,34px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.addr{font:400 clamp(20px,3vw,36px)/1.2 var(--disp);letter-spacing:-.03em;text-decoration:none;overflow-wrap:anywhere;margin-right:auto}
-.addr:hover{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:6px}
-.mail-btns{display:flex;flex-wrap:wrap;gap:10px}
-#copied{flex-basis:100%;margin:0;font-size:14px;color:var(--mute);min-height:1.4em}
-.clinks{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
-.clinks li{border-bottom:1px solid var(--line)}
-.clinks a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:22px 0;text-decoration:none}
-.clinks a b{font:400 20px/1.2 var(--disp);letter-spacing:-.02em;transition:color .2s}
-.clinks a span{font-size:14px;color:var(--mute);overflow-wrap:anywhere;text-align:right}
-.clinks a:hover b{color:var(--acc)}
-@media (max-width:760px){.clinks{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="contact" class="contact" aria-labelledby="ct-h">
-  <div class="wrap">
-    <h2 id="ct-h">Open to opportunities in Singapore. Let’s build something meaningful.</h2>
-    <p class="intro">I’m looking for business operations, business analyst and business development roles, internships and graduate programmes, especially with startups and growing companies. I hold an approved Work Holiday Pass, need no sponsorship, and <span data-avail="can start full-time immediately.">can start full-time from January 2027.</span></p>
-    <div class="mail">
-      <a class="addr" href="mailto:christanchristofera@gmail.com">christanchristofera@gmail.com</a>
-      <div class="mail-btns">
-        <button class="btn primary" type="button" id="copy">Copy email</button>
-        <a class="btn" href="mailto:christanchristofera@gmail.com">Send an email</a>
-      </div>
-      <p id="copied" role="status" aria-live="polite"></p>
-    </div>
-    <ul class="clinks">
-      <li><a href="https://www.linkedin.com/in/christan-christofer-asaithambi-055506255/" target="_blank" rel="noopener"><b>LinkedIn</b><span>christan-christofer-asaithambi</span></a></li>
-      <li><a href="https://github.com/christanofer" target="_blank" rel="noopener"><b>GitHub</b><span>christanofer</span></a></li>
-    </ul>
-  </div>
-</section>
-
+  </section>
+</div>
 </main>
 
-<!-- ===== FOOTER ===== -->
-<style>
-.foot{border-top:1px solid var(--line);padding-top:clamp(40px,5vw,64px);overflow:hidden;font-size:14px;color:var(--mute)}
-.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
-.foot p{margin:0}
-.foot a{color:var(--soft);text-underline-offset:4px}
-.sign .w{padding-bottom:.22em;margin-bottom:-.22em}
-.motion .sign .w>span{transform:translateY(105%);transition:transform 1.3s cubic-bezier(.16,.8,.2,1);transition-delay:calc(var(--i)*.06s)}
-.motion .sign.in .w>span{transform:none}
-.sign{display:block;margin:clamp(32px,5vw,64px) 0 -0.16em;font:300 clamp(64px,15.5vw,250px)/.85 var(--disp);letter-spacing:-.065em;white-space:nowrap;text-align:center;color:transparent;-webkit-text-stroke:1px #4a4640;user-select:none}
-</style>
-<footer class="foot">
-  <div class="wrap">
-    <p>Christan Christofer Asaithambi</p>
-    <p>Chennai, India. Open to relocating to Singapore.</p>
-    <p><a href="#home">Back to top</a></p>
-  </div>
-  <span class="sign" aria-hidden="true">Christan</span>
-</footer>
-
-<!-- ===== LIGHTBOX ===== -->
-<style>
-.lb{width:min(1100px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;background:transparent;overflow:visible}
-.lb[open]{display:flex;flex-direction:column;gap:12px;animation:pop .25s cubic-bezier(.2,.7,.2,1)}
-.lb-stage{display:grid;place-items:center;min-height:0}
-.lb-stage video,.lb-stage img{max-width:100%;max-height:calc(100dvh - 120px);width:auto;height:auto;border-radius:16px;background:#000}
-.lb-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
-.lb-cap strong{display:block;font-weight:500}
-.lb-cap span{font-size:14px;color:var(--mute)}
-.lb-ctrl{display:flex;gap:8px}
-.lb-ctrl .btn{min-height:44px;padding:0 16px}
-</style>
-<dialog class="lb" id="lb" aria-label="Media viewer">
-  <div class="lb-stage" id="lb-stage"></div>
-  <div class="lb-bar">
-    <div class="lb-cap" aria-live="polite"><strong id="lb-t"></strong><span id="lb-k"></span></div>
-    <div class="lb-ctrl">
-      <button class="btn" type="button" id="lb-prev">Previous</button>
-      <button class="btn" type="button" id="lb-next">Next</button>
-      <button class="btn primary" type="button" id="lb-close">Close</button>
-    </div>
+<!-- ================= Panels ================= -->
+<dialog id="d-player" aria-labelledby="playerTitle">
+  <div class="player"><div id="screen"></div>
+    <div class="bar"><p><b id="playerTitle"></b><span id="playerKind"></span></p><button class="btn quiet" data-step="-1">Previous</button><button class="btn quiet" data-step="1">Next</button><button class="btn" data-close>Close</button></div>
   </div>
 </dialog>
 
-<script>
-{
-/* =====================================================================
-   MEDIA LIST — every ENS piece shown in the Creative Work section.
-   To add a piece: put the files in assets/video, assets/img and
-   (optional) assets/preview, then add one line below.
-   group: "films" | "reels" | "posters" | "feature" (the big inline player)
-   ratio: aspect ratio of the piece, e.g. "9/16", "16/9", "1/1"
-   preview:false — skip the hover loop when there's no file in assets/preview
-   ===================================================================== */
-const MEDIA = [
-  {id:"film-ens-brand", tools:["ae","fm"], group:"feature", type:"video", ratio:"16/9", dur:33, title:"Unlock the future of education", kind:"Brand film", preview:false},
-  {id:"film-why-ens", tools:["pr"], group:"films", type:"video", ratio:"16/9", dur:51, title:"Why choose ENS?", kind:"Explainer film"},
-  {id:"logo-reveal-3d", tools:["ae","fm"], group:"films", type:"video", ratio:"16/9", dur:12, title:"3D logo reveal", kind:"Logo animation"},
-  {id:"logo-reveal-chalkboard", tools:["ae","fm"], group:"films", type:"video", ratio:"16/9", dur:7, title:"Chalkboard logo reveal", kind:"Logo animation"},
-  {id:"reel-construction", tools:["canva"], group:"reels", type:"video", ratio:"9/16", dur:56, title:"Construction Management", kind:"Course reel"},
-  {id:"reel-accounting-finance", tools:["canva"], group:"reels", type:"video", ratio:"9/16", dur:59, title:"Accounting & Financial Management", kind:"Course reel"},
-  {id:"reel-business-tourism", tools:["canva"], group:"reels", type:"video", ratio:"9/16", dur:65, title:"Business & Tourism Management", kind:"Course reel"},
-  {id:"reel-health-care-en", tools:["canva"], group:"reels", type:"video", ratio:"9/16", dur:19, title:"Health & Social Care", kind:"Course reel, English"},
-  {id:"reel-health-care-ur", tools:["canva"], group:"reels", type:"video", ratio:"9/16", dur:19, title:"Health & Social Care", kind:"Course reel, Urdu"},
-  {id:"reel-ens-services", tools:["pr"], group:"reels", type:"video", ratio:"9/16", dur:26, title:"From application to admission", kind:"Service promo"},
-  {id:"poster-study-at-university", tools:["canva","ps"], group:"posters", type:"video", ratio:"1/1", dur:10, title:"Dream to study at university", kind:"Animated poster"},
-  {id:"poster-business-management", tools:["canva","ps"], group:"posters", type:"image", ratio:"1/1", title:"Business management courses", kind:"Social poster", thumb:"poster-business-management-sm.jpg", full:"poster-business-management.jpg", alt:"ENS social poster promoting free business management courses, with a student holding notebooks"}
-];
+<dialog id="d-all" class="sheet" aria-labelledby="allTitle">
+  <div class="head"><h2 id="allTitle">All 12 pieces</h2><button class="btn quiet" data-close>Close</button></div>
+  <div class="grid" id="grid"></div>
+</dialog>
 
-/* TOOLS — software used for the pieces above (simple line icons, not brand logos) */
-const P = 'pathLength="1"';
-const TOOLS = {
-  canva: {name:"Canva", role:"Design and layout", logo:"canva", icon:`<svg viewBox="0 0 24 24"><rect ${P} x="3.5" y="3.5" width="17" height="17" rx="3"/><path ${P} d="M3.5 9.5h17M10 9.5v11"/></svg>`},
-  ae:    {name:"After Effects", role:"Motion graphics", logo:"after-effects", icon:`<svg viewBox="0 0 24 24"><path ${P} d="M15 3.5l1.6 4.4 4.4 1.6-4.4 1.6L15 15.5l-1.6-4.4L9 9.5l4.4-1.6z"/><path ${P} d="M3.5 15.5h5M5.5 19.5h7"/></svg>`},
-  pr:    {name:"Premiere Pro", role:"Video editing", logo:"premiere-pro", icon:`<svg viewBox="0 0 24 24"><rect ${P} x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path ${P} d="M10.2 9.3v5.4l4.4-2.7z"/></svg>`},
-  fm:    {name:"Filmora", role:"Music and final render", logo:"filmora", icon:""},
-  ps:    {name:"Photoshop", role:"Photo editing", logo:"photoshop", icon:`<svg viewBox="0 0 24 24"><rect ${P} x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle ${P} cx="9" cy="9.8" r="1.8"/><path ${P} d="M4 17.5l5-4.5 3.5 3 3-2.5 4.5 4"/></svg>`}
-};
-const ALL_ICON = `<svg viewBox="0 0 24 24"><rect ${P} x="4" y="4" width="7" height="7" rx="1.6"/><rect ${P} x="13" y="4" width="7" height="7" rx="1.6"/><rect ${P} x="4" y="13" width="7" height="7" rx="1.6"/><rect ${P} x="13" y="13" width="7" height="7" rx="1.6"/></svg>`;
-/* ICON — tool logos, stored inside the page (128px WebP); a tool without one shows its line icon */
-const ICON = {
-  "all-work":"data:image/webp;base64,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",
-  "canva":"data:image/webp;base64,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",
-  "after-effects":"data:image/webp;base64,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",
-  "filmora":"data:image/webp;base64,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",
-  "premiere-pro":"data:image/webp;base64,UklGRq4RAABXRUJQVlA4WAoAAAAQAAAAfwAAfwAAQUxQSCQHAAABH8egbSRH5yx/1N8LgIjI5Ve5nauxi+xGDklD9mPsgmwhk5OQuwkFjSQ1HPd08C/4W4KCiP5PQDEBoAQJ2yI9kQwUQ5ipV85K1Ayq+dFdbcbWalMiXKuJiEeSqlvM3KvgCdu2Y3K2/dv247yqquPuTu7YeGybU9u2Rtbctm3bth07Fad5N+/UdZ3HoFx1nc8zjYgJ4H92SaiNO+4JkQwv6Fomd/fyM/OC5rXrN4yvW10TvjQ/OzExtUBzkJWaZQCVfbe59e6t68crdLo8PXH+7MGDpwpQZiWlTMAt7nuXW+w2mj3iLSSjZePMkT/vB5SpfCwAd3r9905nQOGSEJ06HlEATn7rVbcDgpVLMNj64m/X6/V6Lkn02j2qXq+f/cbzN4FZeZhH7vy0B45BbhL99ugZTPzsM//CiKUgRe730keK3IwB9Uig+OnHf0+IPnyh4K7PerAoTAyyFxn86L3/JAybie1PfgBeBAbeo6nxtbddNhuqDB5yv0AMDGcRuPxByIZHgVt96QbywNB6kfHZAwQNSYDnH67ngaH2ov6fZ4INRcboh+r1M2LYz9Tr711FNgzs2kdulKDl7N/BMO7eCqIUBVt2DZpg2xpEaYrRLQPmjBFFiSra+ECJEaIoVTkjg+PgIMrW8YGBm3BKeWlgJlFJMTEQznlESas4j/fNODUnLyu36TNYn2TnLplT2q5Ll4L6k3EMp8Sdo2R9CTyb0n80oQ+mfUfk5RbtX1tlvQt8uR4pea9/itCzwLPqpyn90/VHE3rk9u0Ji+WHbntBvYma+JlFyl9x7cZl6wn6eG6eAMTNz6AeFHboFxZJQqxunjHvDr03ijSKfadQd/b3n1qeipiNTVhXxlsagVRKuw66dZMd+arydBSVbDbrQrxhMvNkIO70HdRZxruJJCS/YYSsM+PPViQEdGusI+NAbqTUuPkOrJOMlylPivIVLyDrxPh6ViQF9HmsA2P7seBpMQ5tRO0ynlCPpFVF/WGEdnBPUoNzT9SusFuS4NtStLG4dU96jL0bXa3ErUaiUqO45hZYu9sQSW7k1qgV7CXJ+2kb2YrSI7YSWyhWNqZpo0U1wehYmsbX0FKMrybJ68ZQqzFzpUdURmm7lhjSQ2QNahIrSbKzmrYr8RRB1s5IdAW1SrbTNqI05XiTs0iSxU20TRTMt5vFUmTM4U3OdJSnx1meoaUzPUeSZ2fwJpiZwtPjTM+3cjWupumyGy0Dl9J0gTZwiiSfxFtFDmLpCRxq5xxdME+Na+pEB3bhNMkpOHk1tCHkB4mpyTnoRlvnzyg1kT/h7aL9aS54WlyTfw2xnVfr/yampbDbztXoNP4eT4vYkAd1UIQfL2WeEs+mZ1AnsXb8Lx5TUthfpqp04HjxI5FS8+81gujQ85EfXQwxHTE7dariHeHZlZ+QENePqKgj97z2pYXgqfAw/eMRunSvXV5fLZQGFSNj16qgjoji6m5SoT2X1dyRu1cvram4UqBYXXWl5tAZLll9G2lg69mA6Nbx6hWrucpPvsKvVVxSF4BXjo6JBNq6Y1XH6VoizE2OevnF8WsLAUldAV475laUXWH5yREHeoLboVWuchMrDwanp2rKZs5vilZmKraeu7GFumv2OHLsjniJyXX7k7VIjwUQK2v2ohJj/6pqxEG9ABzHN21CZSW23OB4U28F7kUWt65zlRSjWzwrHFBvWrpl2jjipSRfsZEsOH12C0GjVkqejSqY9UeAzCyMlBK1EIIJUO8ASTILQiXjQmYmSfS9yXQ9yktFjYZJJtE/tbb5Zbw8nKUbzUyS6LsAhGRTM5TozLSBBKB+tRSCbOIq5mUQjStTGUCLgVQLz6bPoTh8Lj83mzkIaVCaHWJYOn6ZGIcrigvHrofIMLoX6NjhPYrS0LiLwydF4e4D5+4eY1G5umLzqEVpKDwGjv9rspJHd9wHDnAvcsW51VtHLEoD5zEw+beDKI9NDBzg7jE2surSfG1L1aI0UJHA3B//OJs1GkX0pmF0PBaFqRJm58OGdbhLA+IuMfWbX1/MiutFUURnSMBjjCZT1WYm73mXHRCR+uaOwZm//eys+fL1vIjRnWF13KNaVszHb3eHW60Fj5J65u4mmDn0j//OmC9fbzRa4EPi4O6t8BWVWN16q5vvWw8QXQh14DguA5g4eeTQ5YYai8vXG3kR3d3Bh6PZAdFcra2oyasb9uzetWWctt5CtJ26dObM3Oi+W2+Mi24mM5MoQYGcSrVarY5U5TYyunnjxvHRNatrgdbFTQtzM5NXr16eWfa9Y76UK2BmMkk+ZE5rJ8uySqVSrVSrmRxVqitXrlgRqkYsGktLC4vXG448bywXBJlMMkMSPlyAEICFkGVZVqlklaxSCUGic/eiaDTyRm6YhMmEDDml6LijZpPJZDK1buGto0ePHjILIZiZxP+p6pMnoHQBVlA4IGQKAACQMgCdASqAAIAAPjEWiUMiISEUyUY4IAMEsQBlOuWtXzD/Zfk57Rdnf0P4s54A3/b/zGfDP1s/dj6ofT/8z37Dfsd7r/+w/XL3m+gB/TOoz/cX2AP1s9Nb9sPgp/bf9zPgL/l3+K/73WAcDu/pq6zG4q3scPoVZ4/qv/v+4R/M/7J/zOxR6IH7boT5EwTn1WQBl13H/UQyS62HKn9LGQfIK7LjTbC/YmetkHJKyLGkueyqef/WRPfA10ru6POS4CcaW4RyghrKvFS1n5GCRKF73Az7syXU044QdnZ93WCFjSx0d/5CRICZKpKSqc08NgZpiYg9zqDvD6KecKNtt8XCPiyv8MmoKh9EWWh2a4TVjtMUGBRMR7zNHA7qkpGgdofZPBdEBWkr3ZL6ferjVnj7kXd86MqAWxhR9pghWzMgijDv85ZZTQoEQfPYimteAN3PTUB12486G9dZ9JbNEVgP0wKZVy4n9ea9LmwOQGF/3hHHJ+0/3GhosRMMipLJ7MohVhXHSZFXA9Pi9j9F22cnJcuLYvCyonK0Td1hAAD+/u6qSuqmGvYdCAllMhpn/sOrb/GFzJWe5HX+Ztud9KpP/EMS2F1zsX5/KI1odbUoUglgDfPa5PXuODRrcevHNs5kHFFg7IY0FPHL5oP47T/7rXWv08ESt5P/jDY71NrlAjevknL5OmZnAZjcBgymu5WjsJjMPt+haxnRNnkfw9rJ6zR8UyCCYS7yn/aRPfoeV6pyrjKqWPJ8f5Ii//+aviG0Zp+Z2ShrjpnMClyenRm1xz7N0kwEaxZFKozKqPe4yrBiNF9ubCdVhrLa/eW0tGbAGSFBz3TqX3/NYfBhFe/7hFJ6s2KXlK2pxakeph0eFx+aXKBx2Jhkz4vEzFrwBakB7p5i0Im7XSRciRDk2nTgKFt0n9fJfnyAuDM0fLfsFtGuIquZt/tUZEtLhZMd8NrD/p5vD9GG5E3z8/1TxaPF/w6sCUdoIT3aui/7NyiW3zbXdflSakzLEAiBCl5WXgb7M/98WXeoYLcUPcrAg4t3z40aA/KpQ2WdEfEfHV0HpBg15a/+aL/ol2vgqy6/J0JVzZs7q+PJRDBJnNfxIUzc2rldNF+SZq0/B3o9nRN3exLfoKtiS8hyB9BcW749A5IN7CWlUn+r/6LEPBEhXWPkbHWlML58sVdtCAfkFkFxWMjw81G6Qiu0kuOmkW9S7Kqn13tsaTo4VdY13A4s6+Ny3VeRocNVr57b1qa+Uj5HrVq3GvGnkP415/gvNEAsPP65WZJKCH9Fz53IBLXo/RdSX+B7A+oz+8Ax99y8GHiqlDFI7WyicpIZOgqo+bZuAvsz6VBTF4GLee1VKNDQsaa6ps5x08Oisu6HuB894I64CzXjFcPtDJsLvEZWS+Dm13dUDyfm/53RrRTZQ01wLs7QTqaydE4jaGEd1Bjc2hEPU7TbFiP2LYCyco1WT+4f+Qvjf4NfwYjbqKnjBfKiXX2o0h1Z9ydL5gZ5/Ryo6CTmf6dn/dfKv29U81sCzOlf3mdcbjW+glstr4YGVZoXcSsUj5AW7Edq+mac/UnsaPmiFbl5K/9ma5LH2TcZj5/IFcD5R9IQJ9Qdy8KQLOzqxLhgfrexwHi12bgFf9WvNURs/eraA4ELUOKH8Q/aRbI3qTcAO7TxF8YtDy3vtIayr76LGJpN7U+Wq5sh2mbxmNBQCdmQdwu+6IINAYdziNfRHMV1kUgcyeti+qiJqtCxjPkeJ8aCh9s+XpAWTBdk3N6LTyH3n/5AtqFAPkr+mOKXI2Zdq3f/F9Z1HLizeFBPUZJX8H5uZXv9+S7HN/2NYokQZnDu7fLOn7zLrl8Q1qdMNK9HLiILGmo+SeQsJxFHriXMrdd/dX4vpnZEAMKHmciRf/eCBQmKlnwayAwQLa1PLmv3DC4UTTP//YvD8DUZbK/6RnB6PkxaIT0L0BuiLkVSvFCKVf9CcdRILtCf6s/92ZF8QO4YC62LZbQ/pgr5U/a8RCWq8xFEW1/UansbGY+Czg44UcGYh9yq4LOuhBSP3E7bXldMUdjfW+eX8dv53fWEJ4W6TTiJU8lJwDmLCa4OhSwVOy8MCysOWT9d77ahJrJRdGT61KfecPKG2/4wEZdOUc6dQQEi/OBf9hq8x34sAGTOvnV2HkfMHEwaY/+CB7F/9wOHR0T/EHYTOVsp7TaVXn6JgtgZxZlkf8F/6+2wtEklbKel58IWZS1m0ymVhvRsxYzi8ch8i8Ru/WHMdkTKv+Lg+LG04dGf7NY58WDlue6D8ZVeBjTTY13WSxXNFuR4OdzffXZMr5Z7REz+7JyeozPbIsRi4CTxQBbVU5HPRZS4PEqNPqpmnwgL68AHzQjUk4PdrYQrYJwBqUanuR7mp8tdHpGdNHxajpRMO59Hbs4MR8Ce+XVgyhiP0RFleFyZpAKcHuYToKCktCN1S2IBv9sjPB9dRCI1t96RHhs61WT7IBdVSaT4fvOn3J8PM2u+Uvo2QxfnFQdZbF+tXVPXJe0IKhP/Tm/++TX9eywbfXu82mreEea3DfFqOctku13yT9l38f/+0sa7/71MzgzRAznhCHYyTdY2YeJmTVdGUkgwVYHdKzgYwltGFzYbahLSEMrciFUXY6ilGd/+Tb/4vca2Uepd4k6rC690NXZPOxHLJrTZ6VcLOUKj5IXxMjQhaa0Y67Ejo855aJaNY0YVpd6T4357OMxVU6wOH8CIO7zP0eVeX/x4HY4+bDGdQQNu863xN+WnZ03LHcR7AgAd+IdH2IOF/HhNNs1cnGL4r8TKc1eVcJ7sG09ry2Ygywsf9jqvMNONupF18Kiv0Fnh7pfEtQemes/t+FXKZ4eWlzYDVyjA6Qm2MSlScwIhf7uPXcLsa/OV/clAXNZE3KmU5j+tXlLSlmDzvASecNbaSeDERzfcP9sYDUfPVWcCUA8NAnWLFENLC4buEOdiBYf4Pfh6nHRTVfhhDBiF751Mutf1jgzGRq/Tzmgr9RZQAF+Dq4z583rPCecd03bil6Y/HpeZtn2wauh89RyHVKzHwbjRWCVDWjzgTXmhWu+jDRKj4frKzy4kXb2VKTKLE4DC45cMKvAphY1X3l1/frxfBWQ7Lndfjh1WqqD00/i+Y3kYDtjA7VhM20stdIam7U4mBL53F51Z96Ww5xxkou2eChIwFkSCy3EzcNrh/krVVUh12rySqC0v2E6gqM71Gwcqlk6nOdyuYEWJ6svLLv8FDswfZkshdh8NHPchww2jOS+xOLoOwLFTK7wVzo+R1F3ARXjMAlMc6xeQOgxYAbgYzvBWPVtfKGSb2GqsJWi1HVfEJVIEU9jFQVso1ATewbWbnIBqZt0jzkeQRl2MDbbcmxU9rnCHr1VN4wLbkmUFKzxLK0OEdYXStXq4dAevqBBfrDaF1w9xjKnRdaxZXcR2VawKBbE0I4uVcZ1pAjoVn6iSCYThZXTRZeHKmP3nDBcymYsI6loTIPMlhrC2I3IXObwmSCJkySOw3VrDBT6KMUTAxFozv84wlS7svhvh0k5AAAAAAA==",
-  "photoshop":"data:image/webp;base64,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",
-  "excel":"data:image/webp;base64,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",
-  "powerpoint":"data:image/webp;base64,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"
-};
-const logoImg = (file, size) => `<img src="${ICON[file]}" alt="" width="${size}" height="${size}" decoding="async">`;
-const toolIcon = t => t.logo ? logoImg(t.logo, 46) : t.icon;
-/* SOFTWARE — the "Software I use" row in Skills */
-const SOFTWARE = [
-  {logo:"excel", name:"Excel", use:"Checklists, stock data, KPI reports"},
-  {logo:"powerpoint", name:"PowerPoint", use:"Presentation slides"},
-  {logo:"canva", name:"Canva", use:"Reels and posters"},
-  {logo:"photoshop", name:"Photoshop", use:"Poster editing"},
-  {logo:"after-effects", name:"After Effects", use:"Brand film, logo animations"},
-  {logo:"premiere-pro", name:"Premiere Pro", use:"Film and promo edits"},
-  {logo:"filmora", name:"Filmora", use:"Music, edits, final renders"}
-];
-const toolNames = m => (m.tools || []).map(t => TOOLS[t].name).join(" and ");
-const toolLine = m => m.tools ? `<span class="m-tools">${m.tools.map(t => TOOLS[t].logo
-  ? `<i data-t="${t}" class="lg">${logoImg(TOOLS[t].logo, 16)}${TOOLS[t].name}</i>`
-  : `<i data-t="${t}">${TOOLS[t].name}</i>`).join("")}</span>` : "";
+<dialog id="d-creative" class="sheet" aria-labelledby="crTitle">
+  <div class="head"><h2 id="crTitle">Digital content and creative marketing</h2><button class="btn quiet" data-close>Close</button></div>
+  <p>ENS helps students get into university with free guidance on admissions and student finance. As Marketing Intern I made the videos and graphics that explained its courses and services to prospective students.</p>
+  <dl class="meta"><div><dt>Role</dt><dd>Marketing Intern (part-time)</dd></div><div><dt>When</dt><dd>January to March 2025</dd></div><div><dt>Where</dt><dd>Education Network Service Ltd, Birmingham, UK</dd></div><div><dt>Tools</dt><dd>Canva, Photoshop, Premiere Pro, After Effects, Filmora</dd></div></dl>
+  <h3>What I made</h3>
+  <ul><li>Five course reels in 9:16: Construction Management, Accounting &amp; Financial Management, Business &amp; Tourism Management, and Health &amp; Social Care in both English and Urdu.</li><li>A vertical service promo, “From application to admission”.</li><li>Two 16:9 brand films and two logo animations.</li><li>Social posters, including an animated version.</li></ul>
+  <h3>How the course reels work</h3>
+  <p>Every reel follows the same structure, so the series reads as one: a “Why choose…?” hook, four numbered reasons, then an end card with phone numbers, the website and a call to action. The Health &amp; Social Care reel was produced in English and Urdu to reach more of the community.</p>
+  <h3>Results</h3>
+  <ul><li>Engagement up about 30% across three social platforms.</li><li>Presented results from four campaigns.</li></ul>
+  <h3>A quick win beyond content</h3>
+  <p>I noticed that customers struggled to find the ENS office, so I suggested and launched a Google Business Profile listing. It brought in about 5 enquiries a day.</p>
+</dialog>
 
-const $ = s => document.querySelector(s);
-const $$ = s => [...document.querySelectorAll(s)];
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmt = s => Math.floor(s/60) + ":" + String(Math.round(s%60)).padStart(2,"0");
-const kindLine = m => m.kind + (m.dur ? ", " + fmt(m.dur) : "");
+<dialog id="d-ops" class="sheet" aria-labelledby="opTitle">
+  <div class="head"><h2 id="opTitle">Restaurant operations and process improvement</h2><button class="btn quiet" data-close>Close</button></div>
+  <p>As Shift Manager at a high-volume food and delivery restaurant, I was responsible for the things that decide whether a shift runs well: people, stock, waste, systems and customers.</p>
+  <dl class="meta"><div><dt>Role</dt><dd>Shift Manager, promoted from Team Member</dd></div><div><dt>When</dt><dd>September 2023 to February 2026</dd></div><div><dt>Where</dt><dd>Popeyes Louisiana Kitchen, Birmingham, UK</dd></div><div><dt>Tools</dt><dd>Excel, Oracle, POS, CRM portals, ChatGPT, Claude</dd></div></dl>
+  <h3>What I was responsible for</h3>
+  <p><b>Workflow and scheduling.</b> Built and adjusted rotas within the labour budget to match busy periods and staff performance, and tracked daily tasks with checklists and a Google Form.</p>
+  <p><b>Inventory, purchasing and wastage.</b> Counted stock every Monday and reconciled it against Oracle’s usage report, controlled expiry first in, first out, raised purchase orders for three deliveries a week, checked deliveries against invoices, and tracked wastage in Excel.</p>
+  <p><b>Reporting.</b> Built weekly Excel KPI reports, worked with sales reports and CRM portals, and reported to the senior manager every week. Built an Excel template that saved about 45 minutes of manual work.</p>
+  <p><b>People, customers and standards.</b> Trained 100+ staff across three stores, including monthly new-product training. Wrote SOPs, posters and visual guides, and handled enquiries and complaints in person, by phone and by email.</p>
+  <h3>Results</h3>
+  <ul><li>Helped reduce food wastage from 7% to 2%.</li><li>Contributed to a 25% improvement in operational efficiency.</li><li>Kept 100% SOP compliance in audits.</li><li>Promoted from Team Member to Shift Manager after 12 months.</li></ul>
+  <h3>What carries over</h3>
+  <ul><li>Using operational data, even in a simple spreadsheet, to spot problems and check whether a change worked.</li><li>Planning schedules and workflows around real constraints: people, stock and demand.</li><li>Training people and keeping standards consistent across a large, changing team.</li><li>Staying calm with customers and solving problems within policy.</li><li>Using AI tools like ChatGPT and Claude to speed up routine planning and communication.</li></ul>
+</dialog>
 
-/* availability: matches the CV ("from January 2027") until then, and reads
-   "immediately" from 1 January 2027 (Singapore time) onwards */
-if (Date.now() >= Date.UTC(2026, 11, 31, 16)) $$("[data-avail]").forEach(el => { el.textContent = el.dataset.avail; });
+<dialog id="d-data" class="sheet" aria-labelledby="daTitle">
+  <div class="head"><h2 id="daTitle">Business data analytics</h2><button class="btn quiet" data-close>Close</button></div>
+  <p>I’m completing the Applied AI &amp; Data Intelligence certification from IIT Patna, building on the statistics in my MSc and the Excel reporting I did every week at Popeyes. The goal is to answer the kind of questions I dealt with on the shop floor (where’s the waste, what’s slowing us down) properly, with data.</p>
+  <h3>Finished</h3>
+  <p><b>MSc dissertation, University of Leicester.</b> Impact of technological advancements on the workplace in the UK IT sector. A survey of 100 professionals, analysed with regression, correlation and chi-square tests.</p>
+  <p><b>Weekly KPI reporting at Popeyes.</b> Weekly Excel KPI reports, plus a reusable template that saved about 45 minutes of manual work.</p>
+  <h3>In progress: an orders database in MySQL</h3>
+  <p>I created an <code>amazon_orders</code> database and wrote sample data for more than 250 orders: products, prices, delivery dates and payment status. The orders are practice data I made up, so there are no business findings to report yet.</p>
+  <pre><code>create table orders (
+  order_id      int primary key auto_increment,
+  product_name  varchar(100),
+  amount        float(10,2),
+  delivery_date date,
+  amount_status varchar(20)
+);
 
-/* photo: avatar + About portrait appear only once assets/img/christan.jpg exists */
-const probe = new Image();
-probe.onload = () => document.documentElement.classList.add("has-photo");
-probe.src = "assets/img/christan.jpg";
+alter table orders add column order_date date;
 
-function card(m){
-  const i = MEDIA.indexOf(m), vid = m.type === "video";
-  const thumb = "assets/img/" + (m.thumb || m.id + ".jpg");
-  return `<button class="m" type="button" data-i="${i}" data-tools="${(m.tools || []).join(" ")}" aria-label="${vid ? "Play" : "View"} ${esc(m.title)}, ${esc(kindLine(m))}${m.tools ? ", made with " + toolNames(m) : ""}">
-    <span class="m-frame" style="aspect-ratio:${m.ratio}">
-      <img src="${thumb}" alt="" loading="lazy" decoding="async">
-      ${vid && m.preview !== false ? `<video muted loop playsinline preload="none" data-src="assets/preview/${m.id}.mp4"></video>` : ""}
-      <span class="play${vid ? "" : " img"}" aria-hidden="true">${vid ? "Play" : "View"}</span>
-    </span>
-    <span class="m-cap"><strong>${esc(m.title)}</strong><span>${esc(kindLine(m))}</span>${toolLine(m)}</span>
-  </button>`;
-}
-for (const g of ["films","reels","posters"]) {
-  const el = document.getElementById("g-" + g);
-  if (el) el.innerHTML = MEDIA.filter(m => m.group === g).map(card).join("");
-}
-/* "Made with": tool cards that light up the work made with each tool */
-const creative = $("#creative"), kitRow = $("#kit-row"), kitStatus = $("#kit-status");
-const feat = MEDIA.find(m => m.group === "feature"), player = creative.querySelector(".player");
-if (feat && player && feat.tools) {
-  player.dataset.tools = feat.tools.join(" ");
-  player.querySelector("figcaption").insertAdjacentHTML("beforeend", toolLine(feat));
-}
-const toolCount = t => MEDIA.filter(m => (m.tools || []).includes(t)).length;
-const kitItems = [["all", "All work", "Every piece", logoImg("all-work", 46), MEDIA.length],
-  ...Object.entries(TOOLS).map(([k, t]) => [k, t.name, t.role, toolIcon(t), toolCount(k)]).filter(x => x[4]).sort((a, b) => b[4] - a[4])];
-kitRow.innerHTML = kitItems.map(([k, name, role, icon, n]) =>
-  `<button class="tool" type="button" data-tool="${k}" style="--k:${kitItems.findIndex(x => x[0] === k)}" aria-pressed="${k === "all"}" aria-label="${name}, ${role}, ${n} ${n === 1 ? "piece" : "pieces"}">
-    <span class="ic${icon.startsWith("<img") ? " lg" : ""}" aria-hidden="true">${icon}</span><span class="tx"><b>${name}</b><small>${role}</small></span><span class="n" aria-hidden="true">${n}</span>
-  </button>`).join("");
-let picked = "all";
-function pickTool(t){
-  if (t !== "all" && t === picked) t = "all";
-  picked = t;
-  kitRow.querySelectorAll(".tool").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tool === t)));
-  let n = 0, firstReel = null;
-  creative.querySelectorAll(".m[data-tools], .player[data-tools]").forEach(el => {
-    const has = t === "all" || el.dataset.tools.split(" ").includes(t);
-    el.classList.toggle("dim", !has);
-    el.classList.toggle("hit", has && t !== "all");
-    el.querySelectorAll(".m-tools i").forEach(i => i.classList.toggle("on", i.dataset.t === t));
-    if (has) { n++; if (!firstReel && t !== "all" && el.closest("#g-reels")) firstReel = el; }
-  });
-  kitStatus.innerHTML = t === "all" ? "" : `<b>${n}</b> ${n === 1 ? "piece" : "pieces"} made with ${TOOLS[t].name}. Tap again to see everything.`;
-  const rl = $("#g-reels");
-  if (firstReel && rl) rl.scrollTo({left: firstReel.offsetLeft - rl.firstElementChild.offsetLeft, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"});
-}
-kitRow.addEventListener("click", e => { const b = e.target.closest(".tool"); if (b) pickTool(b.dataset.tool); });
-kitRow.addEventListener("pointermove", e => {
-  const b = e.target.closest(".tool"); if (!b) return;
-  b.style.setProperty("--gx", (e.clientX - b.getBoundingClientRect().left).toFixed(0) + "px");
-});
+update orders
+set    order_date = date_sub(delivery_date, interval 5 day)
+where  order_id &gt; 0;
 
-const swRow = $("#sw-row");
-if (swRow) swRow.innerHTML = SOFTWARE.map((s, i) => `<li style="--k:${i}">${s.logo
-  ? `<span class="lg">${logoImg(s.logo, 52)}</span>`
-  : `<span class="lg swp" aria-hidden="true">${TOOLS[s.tool].icon}</span>`}<span><b>${s.name}</b><small>${s.use}</small></span></li>`).join("");
+select order_id, product_name, amount,
+       datediff(delivery_date, order_date)
+from   orders
+where  order_id in (10, 20, 30, 50);</code></pre>
+  <h3>Next</h3>
+  <ul><li>Python learning journey: exercises and notes as I learn Python for analysis (in progress).</li><li>Business sales analysis in Python (planned).</li><li>Restaurant analytics: a sales and operations dashboard, drawing on my restaurant experience (planned).</li><li>GenAI business assistant (planned).</li></ul>
+  <p><a href="https://github.com/christanofer">Follow progress on GitHub</a></p>
+</dialog>
 
-/* filmstrip: every piece, twice, so the loop is seamless (second copy hidden from screen readers) */
-const strip = MEDIA.map(card).join("");
-$("#track").innerHTML = strip + strip.replaceAll('<button class="m"', '<button class="m" tabindex="-1" aria-hidden="true"');
-
-/* hover previews: short muted loops on devices with a mouse */
-const canPreview = matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches;
-if (canPreview) $$(".m").forEach(b => {
-  const v = b.querySelector("video"); if (!v) return;
-  b.addEventListener("pointerenter", () => { if (!v.src) v.src = v.dataset.src; v.play().then(() => b.classList.add("on")).catch(() => {}); });
-  b.addEventListener("pointerleave", () => { b.classList.remove("on"); v.pause(); try { v.currentTime = 0; } catch (e) {} });
-});
-
-/* reels scroller arrows */
-const reels = $("#g-reels");
-$$("[data-scroll]").forEach(b => b.addEventListener("click", () => {
-  const step = (reels.firstElementChild?.offsetWidth || 220) + 16;
-  reels.scrollBy({left: step * 2 * Number(b.dataset.scroll), behavior: "smooth"});
-}));
-reels.addEventListener("keydown", e => {
-  if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); reels.scrollBy({left:(e.key === "ArrowRight" ? 1 : -1) * 252, behavior:"smooth"}); }
-});
-
-/* lightbox */
-const lb = $("#lb"), stage = $("#lb-stage");
-let cur = 0, opener = null;
-function show(i){
-  cur = (i + MEDIA.length) % MEDIA.length;
-  const m = MEDIA[cur];
-  $$(".player video").forEach(v => v.pause());
-  stage.innerHTML = m.type === "video"
-    ? `<video controls autoplay playsinline poster="assets/img/${m.id}.jpg" src="assets/video/${m.id}.mp4" aria-label="${esc(m.title)}"></video>`
-    : `<img src="assets/img/${m.full}" alt="${esc(m.alt || m.title)}">`;
-  if (motion) stage.animate([{opacity:0, transform:"scale(.985)"}, {opacity:1, transform:"none"}], {duration:450, easing:"cubic-bezier(.16,.8,.2,1)"});
-  $("#lb-t").textContent = m.title;
-  $("#lb-k").textContent = kindLine(m) + (m.tools ? " · Made with " + toolNames(m) : "");
-}
-function openLb(i, from){
-  opener = from || document.activeElement;
-  show(i);
-  if (!lb.open) lb.showModal();
-  document.documentElement.classList.add("locked");
-}
-document.addEventListener("click", e => {
-  const b = e.target.closest(".m[data-i]");
-  if (b) openLb(Number(b.dataset.i), b);
-});
-$("#lb-prev").addEventListener("click", () => show(cur - 1));
-$("#lb-next").addEventListener("click", () => show(cur + 1));
-$("#lb-close").addEventListener("click", () => lb.close());
-lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
-lb.addEventListener("keydown", e => {
-  if (e.target.tagName === "VIDEO") return;
-  if (e.key === "ArrowRight") show(cur + 1);
-  if (e.key === "ArrowLeft") show(cur - 1);
-});
-lb.addEventListener("close", () => {
-  stage.innerHTML = "";
-  document.documentElement.classList.remove("locked");
-  opener?.focus?.();
-});
-
-/* case study modals */
-$$("[data-open]").forEach(b => b.addEventListener("click", () => {
-  const d = document.getElementById(b.dataset.open);
-  d.showModal(); d.scrollTop = 0;
-  document.documentElement.classList.add("locked");
-}));
-$$(".cs").forEach(d => {
-  d.addEventListener("click", e => { if (e.target === d) d.close(); });
-  d.addEventListener("close", () => document.documentElement.classList.remove("locked"));
-  d.querySelectorAll("[data-close]").forEach(c => c.addEventListener("click", () => d.close()));
-  d.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => {
-    e.preventDefault(); d.close();
-    document.querySelector(a.getAttribute("href"))?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"});
-  }));
-});
-
-/* navigation: mobile menu, scrolled state, current section */
-const nav = $("#nav"), menu = $(".menu"), links = $("#links");
-menu.addEventListener("click", () => {
-  const open = links.classList.toggle("open");
-  menu.setAttribute("aria-expanded", open);
-  menu.textContent = open ? "Close" : "Menu";
-});
-links.addEventListener("click", e => {
-  if (e.target.closest("a") && links.classList.contains("open")) { links.classList.remove("open"); menu.setAttribute("aria-expanded","false"); menu.textContent = "Menu"; }
-});
-/* scroll: progress line, nav tuck-away, hero glow and portrait drift (one frame at a time) */
-const root = document.documentElement, motion = root.classList.contains("motion");
-const progress = $(".progress"), hero = $("#home"), portraitEl = $(".portrait");
-let lastY = scrollY, ticking = false;
-function frame(){
-  const y = scrollY, max = root.scrollHeight - innerHeight;
-  progress.style.setProperty("--p", max > 0 ? (y / max).toFixed(4) : 0);
-  nav.classList.toggle("scrolled", y > 8);
-  if (!links.classList.contains("open")) nav.classList.toggle("hide", y > lastY + 2 && y > 520);
-  if (y < lastY - 2) nav.classList.remove("hide");
-  lastY = y;
-  if (motion) {
-    if (y < hero.offsetHeight + 200) hero.style.setProperty("--sy", y.toFixed(1));
-    if (portraitEl && root.classList.contains("has-photo")) {
-      const r = portraitEl.getBoundingClientRect();
-      if (r.bottom > 0 && r.top < innerHeight) {
-        const k = (innerHeight - r.top) / (innerHeight + r.height);
-        portraitEl.style.setProperty("--py", ((k - .5) * -36).toFixed(1) + "px");
-      }
-    }
-  }
-  ticking = false;
-}
-addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, {passive:true});
-frame();
-nav.addEventListener("focusin", () => nav.classList.remove("hide"));
-
-if (motion) {
-  /* soft light that follows the mouse across the opening */
-  if (matchMedia("(hover:hover)").matches) {
-    hero.addEventListener("pointermove", e => {
-      const r = hero.getBoundingClientRect();
-      hero.style.setProperty("--mx", (e.clientX - r.left).toFixed(0) + "px");
-      hero.style.setProperty("--my", (e.clientY - r.top).toFixed(0) + "px");
-    });
-  }
-  /* headings: words rise from behind a mask */
-  const splitWords = (el, by = /\s+/) => {
-    const text = el.textContent.trim();
-    const parts = by === "" ? [...text] : text.split(by);
-    el.setAttribute("aria-label", text);
-    el.innerHTML = parts.map((w, i) => `<span class="w" aria-hidden="true"><span style="--i:${i}">${esc(w)}</span></span>`).join(by === "" ? "" : " ");
-    el.classList.add("sh");
-  };
-  $$("main section:not(.hero) h2").forEach(h => splitWords(h));
-  const sign = $(".sign"); if (sign) { splitWords(sign, ""); sign.classList.remove("sh"); }
-
-  /* everything else glides in, a beat apart, as it reaches the screen */
-  const groups = [".sec-head p, .sec-head .cr-facts", ".about-intro .lead, .about-body > p, .facts", ".principle", ".job",
-    ".card", ".side-list .m", "#g-reels .m", "#g-posters .m", ".block-head", ".sk", ".sg-text, .sg-text + p",
-    ".beyond h3, .beyond > p, .interests li", ".contact .intro, .mail, .clinks li", ".proof > div, .proof-note",
-    ".band-head", ".player figcaption", ".kit-head", ".sw > h3"];
-  const revealSpy = new IntersectionObserver(entries => {
-    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); revealSpy.unobserve(en.target); } });
-  }, {threshold: 0.12, rootMargin: "0px 0px -6% 0px"});
-  groups.forEach(sel => $$(sel).forEach((el, i) => {
-    el.classList.add("rv"); el.style.setProperty("--dl", Math.min(i * 0.08, 0.48) + "s"); revealSpy.observe(el);
-  }));
-  $$(".sh, .clip").forEach(el => revealSpy.observe(el));
-  revealSpy.observe(kitRow);
-  if (swRow) revealSpy.observe(swRow);
-  if (sign) revealSpy.observe(sign);
-  /* the opening curtain leaves the page once it has lifted */
-  const curtain = $(".curtain");
-  if (curtain) curtain.addEventListener("animationend", e => { if (e.animationName === "cUp") curtain.remove(); });
-}
-const navLinks = $$("#links a");
-const sectionSpy = new IntersectionObserver(entries => {
-  entries.forEach(en => {
-    if (!en.isIntersecting) return;
-    const id = en.target.id === "approach" ? "about" : en.target.id === "singapore" ? "contact" : en.target.id;
-    navLinks.forEach(a => a.getAttribute("href") === "#" + id ? a.setAttribute("aria-current","true") : a.removeAttribute("aria-current"));
-  });
-}, {rootMargin: "-45% 0px -50% 0px"});
-$$("main section[id]").forEach(s => sectionSpy.observe(s));
-
-/* results count up once when they scroll into view */
-const counters = $$("[data-count]");
-if (counters.length && matchMedia("(prefers-reduced-motion:no-preference)").matches) {
-  const paint = (el, n) => { el.textContent = (el.dataset.pre || "") + n + (el.dataset.suf || ""); };
-  counters.forEach(el => paint(el, 0));
-  const countSpy = new IntersectionObserver(entries => {
-    if (!entries.some(e => e.isIntersecting)) return;
-    countSpy.disconnect();
-    $("#proof").classList.add("in");
-    const t0 = performance.now();
-    const tick = t => {
-      const k = Math.min(1, (t - t0) / 1600), ease = 1 - (1 - k) ** 3;
-      counters.forEach(el => paint(el, Math.round(Number(el.dataset.count) * ease)));
-      if (k < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  }, {threshold: 0.4});
-  countSpy.observe($("#proof"));
-}
-
-/* copy email */
-const EMAIL = "christanchristofera@gmail.com", copyBtn = $("#copy"), status = $("#copied");
-copyBtn.addEventListener("click", async () => {
-  let ok = false;
-  try { await navigator.clipboard.writeText(EMAIL); ok = true; }
-  catch (e) {
-    try {
-      const ta = document.createElement("textarea");
-      ta.value = EMAIL; ta.setAttribute("readonly",""); ta.style.cssText = "position:fixed;opacity:0";
-      document.body.append(ta); ta.select(); ok = document.execCommand("copy"); ta.remove();
-    } catch (e2) {}
-  }
-  status.textContent = ok ? "Email address copied to your clipboard." : "Copying isn’t allowed here. Select the address above and copy it.";
-  copyBtn.textContent = ok ? "Copied" : "Copy email";
-  clearTimeout(copyBtn.t); copyBtn.t = setTimeout(() => { copyBtn.textContent = "Copy email"; }, 2600);
-});
-
-}
-</script>
+<script type="module" src="js/main.js"></script>
 </body>
 </html>
